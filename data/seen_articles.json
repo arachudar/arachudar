@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T18:22:17.606765+00:00",
-  "count": 783,
+  "last_updated": "2026-11-28T19:32:49.594680+00:00",
+  "count": 784,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4700,6 +4700,12 @@
       "url": "https://www.dinamani.com/sports/sports-news/2026/Nov/28/asian-champions-trophy-hockey-indian-womens-team-are-champions-for-the-third-time-in-a-row",
       "title": "ஆசிய சாம்பியன்ஸ் கோப்பை ஹாக்கி: இந்திய மகளிர் அணி ஹாட்ரிக் சாம்பியன்!",
       "source_id": "dinamani"
+    },
+    "39f9b2d187280069a6ca7e8b818cc3f2223d65ccb59f63bbe0dcdc2d75563437": {
+      "timestamp": "2026-11-28T19:32:49.594666+00:00",
+      "url": "https://www.dailythanthi.com/news/india/stubborn-to-marry-boyfriend-father-arrested-for-killing-sleeping-daughter-and-burning-her-body",
+      "title": "காதலனை திருமணம் செய்ய பிடிவாதம்: தூங்கிக்கொண்டிருந்த மகளை கொன்று உடலை எரித்த தந்தை கைது",
+      "source_id": "daily_thanthi"
     }
   }
 }

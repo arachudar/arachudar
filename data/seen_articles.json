@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T21:26:39.957406+00:00",
-  "count": 786,
+  "last_updated": "2026-11-28T22:23:32.025527+00:00",
+  "count": 787,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4717,6 +4717,12 @@
       "timestamp": "2026-11-28T21:26:39.957385+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/anna-university-special-exam-for-aryan-students-applications-can-be-made-till-december-10",
       "title": "அண்ணா பல்கலைக்கழக அரியர் மாணவர்களுக்கு சிறப்பு தேர்வு: டிசம்பர் 10-ந் தேதி வரை விண்ணப்பிக்கலாம்",
+      "source_id": "daily_thanthi"
+    },
+    "5457d9c0ca532b4bfcfd3092ac4d696d77d00695e31d385b125e41176a7bf7a7": {
+      "timestamp": "2026-11-28T22:23:32.025513+00:00",
+      "url": "https://www.dailythanthi.com/news/sirappukatturaigal/stones-on-the-railway-track-concrete-on-the-metro-track-whats-the-background",
+      "title": "ரெயில் பாதையில் கற்கள்... மெட்ரோ பாதையில் கான்கிரீட்.. பின்னணி என்ன?",
       "source_id": "daily_thanthi"
     }
   }

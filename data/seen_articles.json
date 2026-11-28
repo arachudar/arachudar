@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T22:23:32.025527+00:00",
-  "count": 787,
+  "last_updated": "2026-11-28T23:20:55.291008+00:00",
+  "count": 788,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4724,6 +4724,12 @@
       "url": "https://www.dailythanthi.com/news/sirappukatturaigal/stones-on-the-railway-track-concrete-on-the-metro-track-whats-the-background",
       "title": "ரெயில் பாதையில் கற்கள்... மெட்ரோ பாதையில் கான்கிரீட்.. பின்னணி என்ன?",
       "source_id": "daily_thanthi"
+    },
+    "42327d01f8b2edb0c0ecabfd1c7757030cddfa6ee70d1e7f5235efd1dc1eb834": {
+      "timestamp": "2026-11-28T23:20:55.290987+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkdUck9pbXFQYVEzVjhyaHNMOTVNUXE5QXJfU0tOMmtoSjNWWW5SQ2kyTWw4NW1OLVFzalRWbDRtZFFTWl80M3VvMndMZzZtVXRXMFdCajBiNWNQS2F3MFE0aUdhM3Z6eFlubU1zZVF6SVcwMnB4SHhCTTFlY0Q0UW1OWDJieGhrdU1lQ2ZLVmNucWJOeXd1SlNxRHc?oc=5",
+      "title": "முதல்வர் விஜய் தலைமையில் அவசர ஆலோசனை - Hindu Tamil Thisai",
+      "source_id": "google_news_tamil"
     }
   }
 }

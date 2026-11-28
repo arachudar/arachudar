@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T17:25:49.546974+00:00",
-  "count": 782,
+  "last_updated": "2026-11-28T18:22:17.606765+00:00",
+  "count": 783,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4694,6 +4694,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/voter-enrolment-special-camp-in-chennai-for-3-more-days",
       "title": "சென்னையில் மேலும் 3 நாட்களுக்கு வாக்காளர் சேர்க்கை சிறப்பு முகாம்",
       "source_id": "daily_thanthi"
+    },
+    "2f49385aba1e9a9092a4497b679480ad9f9796315407e67777f5b57ce62ec530": {
+      "timestamp": "2026-11-28T18:22:17.606743+00:00",
+      "url": "https://www.dinamani.com/sports/sports-news/2026/Nov/28/asian-champions-trophy-hockey-indian-womens-team-are-champions-for-the-third-time-in-a-row",
+      "title": "ஆசிய சாம்பியன்ஸ் கோப்பை ஹாக்கி: இந்திய மகளிர் அணி ஹாட்ரிக் சாம்பியன்!",
+      "source_id": "dinamani"
     }
   }
 }

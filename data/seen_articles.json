@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T19:32:49.594680+00:00",
-  "count": 784,
+  "last_updated": "2026-11-28T20:26:45.807626+00:00",
+  "count": 785,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4705,6 +4705,12 @@
       "timestamp": "2026-11-28T19:32:49.594666+00:00",
       "url": "https://www.dailythanthi.com/news/india/stubborn-to-marry-boyfriend-father-arrested-for-killing-sleeping-daughter-and-burning-her-body",
       "title": "காதலனை திருமணம் செய்ய பிடிவாதம்: தூங்கிக்கொண்டிருந்த மகளை கொன்று உடலை எரித்த தந்தை கைது",
+      "source_id": "daily_thanthi"
+    },
+    "6e44e25e0451c0c5a7b675af2e1cd618606b7bfad64526ec1ab4c4e3b7c3930c": {
+      "timestamp": "2026-11-28T20:26:45.807604+00:00",
+      "url": "https://www.dailythanthi.com/news/india/sudden-twist-in-siddaramaiah-secret-video-case",
+      "title": "சித்தராமையா ரகசிய வீடியோ வழக்கில் திடீர் திருப்பம்:கேரள நபருக்கு தொடர்பு இருப்பது அம்பலம்",
       "source_id": "daily_thanthi"
     }
   }

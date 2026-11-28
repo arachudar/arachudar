@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T20:26:45.807626+00:00",
-  "count": 785,
+  "last_updated": "2026-11-28T21:26:39.957406+00:00",
+  "count": 786,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4711,6 +4711,12 @@
       "timestamp": "2026-11-28T20:26:45.807604+00:00",
       "url": "https://www.dailythanthi.com/news/india/sudden-twist-in-siddaramaiah-secret-video-case",
       "title": "சித்தராமையா ரகசிய வீடியோ வழக்கில் திடீர் திருப்பம்:கேரள நபருக்கு தொடர்பு இருப்பது அம்பலம்",
+      "source_id": "daily_thanthi"
+    },
+    "ce6e03b938ad507983f6fbe2752f239c92e9c94de94d34f035e3cce4efec2f2c": {
+      "timestamp": "2026-11-28T21:26:39.957385+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/anna-university-special-exam-for-aryan-students-applications-can-be-made-till-december-10",
+      "title": "அண்ணா பல்கலைக்கழக அரியர் மாணவர்களுக்கு சிறப்பு தேர்வு: டிசம்பர் 10-ந் தேதி வரை விண்ணப்பிக்கலாம்",
       "source_id": "daily_thanthi"
     }
   }

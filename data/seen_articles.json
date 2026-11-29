@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T04:42:33.992965+00:00",
-  "count": 793,
+  "last_updated": "2026-11-29T05:50:38.977683+00:00",
+  "count": 794,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4759,6 +4759,12 @@
       "timestamp": "2026-11-29T04:42:33.992933+00:00",
       "url": "https://www.dailythanthi.com/news/india/gold-drugs-worth-rs-3975-crore-seized-at-mumbai-airport-9-arrested",
       "title": "மும்பை விமான நிலையத்தில் ரூ.39.75 கோடி மதிப்பிலான தங்கம், போதைப்பொருள் பறிமுதல் - 9 பேர் கைது",
+      "source_id": "daily_thanthi"
+    },
+    "3163be8e3a63d468c996704b38aecad79c259897e374fa78cb01b8b440dfbe10": {
+      "timestamp": "2026-11-29T05:50:38.977660+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/dmk-mla-vasantham-karthikeyan-has-gone-into-hiding",
+      "title": "திமுக எம்.எல்.ஏ. வசந்தம் கார்த்திகேயன் தலைமறைவு",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T22:27:03.176188+00:00",
-  "count": 810,
+  "last_updated": "2026-11-29T23:25:07.761575+00:00",
+  "count": 811,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4862,6 +4862,12 @@
       "url": "https://www.bbc.com/tamil/articles/cmgrewx05ledo?at_medium=RSS&at_campaign=rss",
       "title": "அதிரடி ரன் குவிப்பால் கவனம் ஈர்க்கும் 'ஆர்யவீர் சேவாக்':  பேட்டிங்கில் தந்தையின் சாயலும் மாறுபடும் அணுகுமுறையும்",
       "source_id": "bbc_tamil"
+    },
+    "ce7d143da743b0b4d2c6aff4c15cf9e501c1496763da679db9a3bef62ef83f97": {
+      "timestamp": "2026-11-29T23:25:07.761555+00:00",
+      "url": "https://www.hindutamil.in/news/tamilnadu/annamalai-says-dmk-will-not-support-constituency-delimitation-bill-without-gain-in-return",
+      "title": "தொகுதி மறுவரையறை மசோதா ஆதாயம் இல்லாமல் திமுக ஆதரவு அளிக்காது: அண்ணாமலை கருத்து",
+      "source_id": "hindu_tamil"
     }
   }
 }

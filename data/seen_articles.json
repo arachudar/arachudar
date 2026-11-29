@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T19:34:46.259481+00:00",
-  "count": 807,
+  "last_updated": "2026-11-29T20:28:07.979838+00:00",
+  "count": 808,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4844,6 +4844,12 @@
       "url": "https://www.vikatan.com/horoscope/weekly-rasipalan",
       "title": "வார ராசிபலன்",
       "source_id": "vikatan"
+    },
+    "28365198f58700a2d56a3e519eb94322a7413ddec5449a5d0d741f4874f87d54": {
+      "timestamp": "2026-11-29T20:28:07.979817+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/retired-bell-employee-defrauded-of-rs-94-lakh-cybercrime-police-investigating",
+      "title": "ஓய்வுபெற்ற பெல் ஊழியரிடம் ரூ.94 லட்சம் மோசடி: சைபர் கிரைம் போலீசார் விசாரணை",
+      "source_id": "daily_thanthi"
     }
   }
 }

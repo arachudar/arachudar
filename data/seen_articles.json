@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T03:32:29.742447+00:00",
-  "count": 792,
+  "last_updated": "2026-11-29T04:42:33.992965+00:00",
+  "count": 793,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4754,6 +4754,12 @@
       "url": "https://www.hindutamil.in/news/tamilnadu/chennai-hc-cancel-tiruvallur-collector-order",
       "title": "ஏரியின் குறுக்கே பாதை அமைக்க அனுமதி: திருவள்ளூர் ஆட்சியரின் உத்தரவை ரத்து செய்தது உயர் நீதிமன்றம்",
       "source_id": "hindu_tamil"
+    },
+    "6037640d26fc0151a114554d30529e567d3920173851c30ba5afbfe89a598d0e": {
+      "timestamp": "2026-11-29T04:42:33.992933+00:00",
+      "url": "https://www.dailythanthi.com/news/india/gold-drugs-worth-rs-3975-crore-seized-at-mumbai-airport-9-arrested",
+      "title": "மும்பை விமான நிலையத்தில் ரூ.39.75 கோடி மதிப்பிலான தங்கம், போதைப்பொருள் பறிமுதல் - 9 பேர் கைது",
+      "source_id": "daily_thanthi"
     }
   }
 }

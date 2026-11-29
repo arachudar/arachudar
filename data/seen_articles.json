@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T23:20:55.291008+00:00",
-  "count": 788,
+  "last_updated": "2026-11-29T00:04:15.371405+00:00",
+  "count": 789,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4730,6 +4730,12 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkdUck9pbXFQYVEzVjhyaHNMOTVNUXE5QXJfU0tOMmtoSjNWWW5SQ2kyTWw4NW1OLVFzalRWbDRtZFFTWl80M3VvMndMZzZtVXRXMFdCajBiNWNQS2F3MFE0aUdhM3Z6eFlubU1zZVF6SVcwMnB4SHhCTTFlY0Q0UW1OWDJieGhrdU1lQ2ZLVmNucWJOeXd1SlNxRHc?oc=5",
       "title": "முதல்வர் விஜய் தலைமையில் அவசர ஆலோசனை - Hindu Tamil Thisai",
       "source_id": "google_news_tamil"
+    },
+    "f2747f96c9e9720a361eed7d8241ecc2a37a596097de94448e0133c33767cafd": {
+      "timestamp": "2026-11-29T00:04:15.371378+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cmvg21p28neqo?at_medium=RSS&at_campaign=rss",
+      "title": "'பனி, விசித்திரமான பள்ளங்கள்' - புதன் கிரகத்தை ஆய்வு செய்யும் புதிய விண்கலம்",
+      "source_id": "bbc_tamil"
     }
   }
 }

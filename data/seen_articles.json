@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T12:03:47.112366+00:00",
-  "count": 800,
+  "last_updated": "2026-11-29T13:23:14.834280+00:00",
+  "count": 801,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4802,6 +4802,12 @@
       "url": "https://www.bbc.com/tamil/articles/c8qlqz1zzd2go?at_medium=RSS&at_campaign=rss",
       "title": "தொகுதி மறுவரையறை மசோதா: சென்னையில் ஸ்டாலினுடன் சோனியா, ராகுல் காந்தி உள்ளிட்ட தலைவர்கள்  சந்திப்பு - சமீபத்திய தகவல்கள்",
       "source_id": "bbc_tamil"
+    },
+    "07b078eb0dc4f5e68e4308f49e2e4be7de8105dda458c8c7cc064f36998f0bf9": {
+      "timestamp": "2026-11-29T13:23:14.834260+00:00",
+      "url": "https://www.hindutamil.in/news/tamilnadu/india-alliance-leaders-meet-mk-stalin",
+      "title": "மு.க.ஸ்டாலினுடன் இண்டியா கூட்டணியின் 21 தலைவர்கள் சந்திப்பு",
+      "source_id": "hindu_tamil"
     }
   }
 }

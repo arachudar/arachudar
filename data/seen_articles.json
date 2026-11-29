@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T13:23:14.834280+00:00",
-  "count": 801,
+  "last_updated": "2026-11-29T14:27:34.304192+00:00",
+  "count": 802,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4808,6 +4808,12 @@
       "url": "https://www.hindutamil.in/news/tamilnadu/india-alliance-leaders-meet-mk-stalin",
       "title": "மு.க.ஸ்டாலினுடன் இண்டியா கூட்டணியின் 21 தலைவர்கள் சந்திப்பு",
       "source_id": "hindu_tamil"
+    },
+    "abdf2b912823467aed71066c71552834094f30d54a39ef751085badf37f657b1": {
+      "timestamp": "2026-11-29T14:27:34.304170+00:00",
+      "url": "https://www.dailythanthi.com/news/india/you-have-intimidated-the-opposition-parties-and-forced-them-to-submit-prakash-rajs-accusation-against-pm-modi",
+      "title": "எதிர்க்கட்சிகளை மிரட்டி அடிபணிய வைத்துவிட்டீர்கள்: பிரதமர் மோடி மீது பிரகாஷ்ராஜ் குற்றச்சாட்டு",
+      "source_id": "daily_thanthi"
     }
   }
 }

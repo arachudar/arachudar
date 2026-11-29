@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T05:50:38.977683+00:00",
-  "count": 794,
+  "last_updated": "2026-11-29T06:53:44.740449+00:00",
+  "count": 795,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4765,6 +4765,12 @@
       "timestamp": "2026-11-29T05:50:38.977660+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/dmk-mla-vasantham-karthikeyan-has-gone-into-hiding",
       "title": "திமுக எம்.எல்.ஏ. வசந்தம் கார்த்திகேயன் தலைமறைவு",
+      "source_id": "daily_thanthi"
+    },
+    "5052b52067c64813e1efa63410630a759bfe8ed2d74e3974b38049a2ae74855c": {
+      "timestamp": "2026-11-29T06:53:44.740437+00:00",
+      "url": "https://www.dailythanthi.com/devotional/karthigai-deepam-festival-concluded-devotees-throng-the-arunachaleswarar-temple",
+      "title": "கார்த்திகை தீபத் திருவிழா நிறைவு: அருணாசலேஸ்வரர் கோவிலில் அலைமோதிய பக்தர்கள் கூட்டம்",
       "source_id": "daily_thanthi"
     }
   }

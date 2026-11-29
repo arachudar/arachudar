@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T21:27:55.374170+00:00",
-  "count": 809,
+  "last_updated": "2026-11-29T22:27:03.176188+00:00",
+  "count": 810,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4856,6 +4856,12 @@
       "url": "https://www.dailythanthi.com/news/india/special-session-of-parliament-begins-today",
       "title": "நாடாளுமன்ற சிறப்பு கூட்டத்தொடர் இன்று தொடங்குகிறது",
       "source_id": "daily_thanthi"
+    },
+    "d63ae6f4568b377c15bde816ac443ae515201bd027fb027d4ce2c2ec6f800932": {
+      "timestamp": "2026-11-29T22:27:03.176169+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cmgrewx05ledo?at_medium=RSS&at_campaign=rss",
+      "title": "அதிரடி ரன் குவிப்பால் கவனம் ஈர்க்கும் 'ஆர்யவீர் சேவாக்':  பேட்டிங்கில் தந்தையின் சாயலும் மாறுபடும் அணுகுமுறையும்",
+      "source_id": "bbc_tamil"
     }
   }
 }

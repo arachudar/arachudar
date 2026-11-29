@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T20:28:07.979838+00:00",
-  "count": 808,
+  "last_updated": "2026-11-29T21:27:55.374170+00:00",
+  "count": 809,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4849,6 +4849,12 @@
       "timestamp": "2026-11-29T20:28:07.979817+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/retired-bell-employee-defrauded-of-rs-94-lakh-cybercrime-police-investigating",
       "title": "ஓய்வுபெற்ற பெல் ஊழியரிடம் ரூ.94 லட்சம் மோசடி: சைபர் கிரைம் போலீசார் விசாரணை",
+      "source_id": "daily_thanthi"
+    },
+    "2db56ddedc13b3bae5fd73f52bdc6e18e682c6a118bdea11eb07423e01dab1d6": {
+      "timestamp": "2026-11-29T21:27:55.374152+00:00",
+      "url": "https://www.dailythanthi.com/news/india/special-session-of-parliament-begins-today",
+      "title": "நாடாளுமன்ற சிறப்பு கூட்டத்தொடர் இன்று தொடங்குகிறது",
       "source_id": "daily_thanthi"
     }
   }

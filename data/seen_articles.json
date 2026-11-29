@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T00:04:15.371405+00:00",
-  "count": 789,
+  "last_updated": "2026-11-29T01:34:36.558511+00:00",
+  "count": 790,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4736,6 +4736,12 @@
       "url": "https://www.bbc.com/tamil/articles/cmvg21p28neqo?at_medium=RSS&at_campaign=rss",
       "title": "'பனி, விசித்திரமான பள்ளங்கள்' - புதன் கிரகத்தை ஆய்வு செய்யும் புதிய விண்கலம்",
       "source_id": "bbc_tamil"
+    },
+    "5deedb624e469ce63aeb03a9242002098fad53b4456829ba926737d9d7fc7af8": {
+      "timestamp": "2026-11-29T01:34:36.558487+00:00",
+      "url": "https://www.dailythanthi.com/news/india/free-trade-agreement-central-governments-call-to-exporters",
+      "title": "தடையற்ற வர்த்தக ஒப்பந்தம்; ஏற்றுமதியாளர்களுக்கு மத்திய அரசு அழைப்பு",
+      "source_id": "daily_thanthi"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T11:08:09.739828+00:00",
-  "count": 799,
+  "last_updated": "2026-11-29T12:03:47.112366+00:00",
+  "count": 800,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4796,6 +4796,12 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNMmVtOVNXeGt5QkVxNHJBYmQxT2VrMUliWXZWdXhPWUNxRVdUYlJuOFJYemFOX3k1ZDZmUlFEU0hVSFF5c0puUTVZSW51ZFRRd0VOWm1vT1ExLTli0gFiQVVfeXFMT09PdVh6YzlVMEFfbGp4d2Z0OHZOX09uU0tka0ltZGM4Y1VkREwtQUxRSHhIZFNDaU9FUm0xdmZ5SE82WDRucUlpVTZtYUg4Mm5ZTGw0aHFqT2pfOGV6eWstSEE?oc=5",
       "title": "தொகுதி மறுவரையறை மசோதா: ஸ்டாலினைச் சந்திக்க சென்னை வரும் சோனியா, ராகுல் காந்தி - BBC",
       "source_id": "google_news_tamil"
+    },
+    "4766389327c50f393100b2eeb0cbc3158fea5f756a616b303fd7c3a9272c1e26": {
+      "timestamp": "2026-11-29T12:03:47.112339+00:00",
+      "url": "https://www.bbc.com/tamil/articles/c8qlqz1zzd2go?at_medium=RSS&at_campaign=rss",
+      "title": "தொகுதி மறுவரையறை மசோதா: சென்னையில் ஸ்டாலினுடன் சோனியா, ராகுல் காந்தி உள்ளிட்ட தலைவர்கள்  சந்திப்பு - சமீபத்திய தகவல்கள்",
+      "source_id": "bbc_tamil"
     }
   }
 }

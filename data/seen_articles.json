@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T15:22:05.599308+00:00",
-  "count": 803,
+  "last_updated": "2026-11-29T16:26:33.007325+00:00",
+  "count": 804,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4820,6 +4820,12 @@
       "url": "https://www.hindutamil.in/news/cinema/bollywood/sai-pallavi-share-is-opinion-about-bad-comments-sita-role-play-in-ramayana",
       "title": "‘ராமாயணா’ படத்​தில் சீதையாக நடித்தது பற்றி விமர்​சனம்: சாய் பல்லவி கருத்து",
       "source_id": "hindu_tamil"
+    },
+    "19f6cdb5d86605dfd7557a2c44cec130681b0a91407f3925d70043f461166a6d": {
+      "timestamp": "2026-11-29T16:26:33.007301+00:00",
+      "url": "https://www.dailythanthi.com/news/india/grooms-family-demands-dowry-brides-father-calls-off-the-wedding-by-gifting-them-a-toy-car",
+      "title": "வரதட்சணை கேட்ட மாப்பிள்ளை வீட்டார்; பொம்மை கார் பரிசளித்து கல்யாணத்தை நிறுத்திய தந்தை",
+      "source_id": "daily_thanthi"
     }
   }
 }

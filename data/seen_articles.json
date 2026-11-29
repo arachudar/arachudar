@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T09:08:41.563327+00:00",
-  "count": 797,
+  "last_updated": "2026-11-29T10:10:03.203917+00:00",
+  "count": 798,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4783,6 +4783,12 @@
       "timestamp": "2026-11-29T09:08:41.563308+00:00",
       "url": "https://www.dailythanthi.com/news/world/myanmar-airstrike-kills-70",
       "title": "மியான்மர்: ராணுவம் நடத்திய வான்வழி தாக்குதலில் 70 பேர் பலி",
+      "source_id": "daily_thanthi"
+    },
+    "1286488c8f7a088bce080a459d60650d7960ffd6d00efa941b0918a7fc38343d": {
+      "timestamp": "2026-11-29T10:10:03.203896+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/sam-curran-half-century-england-sets-182-target-australia",
+      "title": "சாம் கர்ரன் அரைசதம் - ஆஸ்திரேலியாவுக்கு 182 ரன்கள் இலக்கு நிர்ணயித்த இங்கிலாந்து",
       "source_id": "daily_thanthi"
     }
   }

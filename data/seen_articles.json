@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T08:09:21.261911+00:00",
-  "count": 796,
+  "last_updated": "2026-11-29T09:08:41.563327+00:00",
+  "count": 797,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4777,6 +4777,12 @@
       "timestamp": "2026-11-29T08:09:21.261882+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/you-shamelessly-stabbed-that-brother-in-the-back-rahul-dmk-attack",
       "title": "‘அந்த சகோதரரின் முதுகில்தான் வெட்கமே இல்லாமல் குத்தினீர்கள் ராகுல்...’ -  தி.மு.க. தாக்கு",
+      "source_id": "daily_thanthi"
+    },
+    "737db12d741afa7bb0ebb164d5a9731e7223859384d1c7f210ee1045de3581e1": {
+      "timestamp": "2026-11-29T09:08:41.563308+00:00",
+      "url": "https://www.dailythanthi.com/news/world/myanmar-airstrike-kills-70",
+      "title": "மியான்மர்: ராணுவம் நடத்திய வான்வழி தாக்குதலில் 70 பேர் பலி",
       "source_id": "daily_thanthi"
     }
   }

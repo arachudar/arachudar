@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T01:34:36.558511+00:00",
-  "count": 790,
+  "last_updated": "2026-11-29T02:35:04.077579+00:00",
+  "count": 791,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4741,6 +4741,12 @@
       "timestamp": "2026-11-29T01:34:36.558487+00:00",
       "url": "https://www.dailythanthi.com/news/india/free-trade-agreement-central-governments-call-to-exporters",
       "title": "தடையற்ற வர்த்தக ஒப்பந்தம்; ஏற்றுமதியாளர்களுக்கு மத்திய அரசு அழைப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "2620218dc489615f8c01d43fbbb68116cba6d9d9a7f89d0b55e537579c428440": {
+      "timestamp": "2026-11-29T02:35:04.077557+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/women-can-apply-to-start-their-own-business-under-the-singapen-loan-scheme",
+      "title": "சிங்கப்பெண் கடன் திட்டத்தில் சுயதொழில் தொடங்க பெண்கள் விண்ணப்பிக்கலாம்..!",
       "source_id": "daily_thanthi"
     }
   }

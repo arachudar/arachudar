@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T17:22:38.717679+00:00",
-  "count": 825,
+  "last_updated": "2026-11-30T18:34:44.085982+00:00",
+  "count": 826,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4952,6 +4952,12 @@
       "url": "https://tamil.asianetnews.com/gallery/sports-cricket/new-zealand-recovers-against-india-in-christchurch-test-day-1-highlights-27q8lfb",
       "title": "NZ vs IND : 2வது டெஸ்டிலும் அதே மிஸ்டேக் செய்த இந்தியா... முதல் நாள் முடிவில் நியூசிலாந்து ஸ்கோர் எவ்வளவு தெரியுமா?",
       "source_id": "asianet_tamil"
+    },
+    "c31b95b838243a61e78bda425b779ef3d9ba1b0279cb387e4de21089411ae3f4": {
+      "timestamp": "2026-11-30T18:34:44.085960+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/wife-commits-suicide-over-diwali-order-dispute-shock-when-husband-returns",
+      "title": "தீபாவளி சீர்வரிசை தகராறில் மனைவி தற்கொலை: கணவர் திரும்பி வந்தபோது அதிர்ச்சி",
+      "source_id": "daily_thanthi"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T21:35:19.848105+00:00",
-  "count": 829,
+  "last_updated": "2026-11-30T22:44:49.179339+00:00",
+  "count": 830,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4976,6 +4976,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/insurance-for-rabi-season-crops-agricultural-officers-appeal-to-farmers",
       "title": "ராபி பருவ பயிர்களுக்கு காப்பீடு: விவசாயிகளுக்கு, வேளாண் அதிகாரி அழைப்பு",
       "source_id": "daily_thanthi"
+    },
+    "dffa0807cf58b209631c3884e3f8b8d6c3238eb2707da6c04acc48ab531cd8aa": {
+      "timestamp": "2026-11-30T22:44:49.179319+00:00",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
+      "title": "Odisha Assembly adjourned sine die 24 days ahead of schedule after passage of Appropriation Bill",
+      "source_id": "the_hindu"
     }
   }
 }

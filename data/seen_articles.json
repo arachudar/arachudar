@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T02:59:29.540999+00:00",
-  "count": 814,
+  "last_updated": "2026-11-30T04:05:30.006865+00:00",
+  "count": 815,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4885,6 +4885,12 @@
       "timestamp": "2026-11-30T02:59:29.540983+00:00",
       "url": "https://www.dailythanthi.com/sports/cricket/new-zealand-sets-418-target-for-india-final-test",
       "title": "கடைசி டெஸ்ட்: இந்தியாவுக்கு 418 ரன்கள் இலக்கு நிர்ணயித்த நியூசிலாந்து",
+      "source_id": "daily_thanthi"
+    },
+    "e39ea2d2c1f0c3373d51855512b990dc820e4bf55a010da28fd5e42f06976cbb": {
+      "timestamp": "2026-11-30T04:05:30.006848+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/anushka-shetty-to-sell-her-house-worth-rs-12-crore-is-she-planning-to-settle-abroad",
+      "title": "ரூ.12 கோடி மதிப்புள்ள வீட்டை விற்கும் அனுஷ்கா ஷெட்டி.. வெளிநாட்டில் குடியேறத் திட்டமா?",
       "source_id": "daily_thanthi"
     }
   }

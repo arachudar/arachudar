@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T16:02:56.226162+00:00",
-  "count": 824,
+  "last_updated": "2026-11-30T17:22:38.717679+00:00",
+  "count": 825,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4946,6 +4946,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/change-in-madurai-rameswaram-train-service",
       "title": "மதுரை - ராமேஸ்வரம் ரெயில் சேவையில் மாற்றம்",
       "source_id": "daily_thanthi"
+    },
+    "af21bad22b8b70f0b0b17923ee4b6ecf1d9e95f24df2d093a6422d5a0111ebd0": {
+      "timestamp": "2026-11-30T17:22:38.717655+00:00",
+      "url": "https://tamil.asianetnews.com/gallery/sports-cricket/new-zealand-recovers-against-india-in-christchurch-test-day-1-highlights-27q8lfb",
+      "title": "NZ vs IND : 2வது டெஸ்டிலும் அதே மிஸ்டேக் செய்த இந்தியா... முதல் நாள் முடிவில் நியூசிலாந்து ஸ்கோர் எவ்வளவு தெரியுமா?",
+      "source_id": "asianet_tamil"
     }
   }
 }

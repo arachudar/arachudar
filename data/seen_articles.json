@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T06:55:13.751434+00:00",
-  "count": 817,
+  "last_updated": "2026-11-30T08:33:57.506319+00:00",
+  "count": 818,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4903,6 +4903,12 @@
       "timestamp": "2026-11-30T06:55:13.751416+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/fire-near-ernavur-flyover-pipes-worth-rs-3-lakhs-destroyed",
       "title": "எர்ணாவூர் மேம்பாலம் அருகே தீ விபத்து: ரூ.3 லட்சம் மதிப்பிலான பைபர் குழாய்கள் எரிந்து நாசம்",
+      "source_id": "daily_thanthi"
+    },
+    "844b3e6299d781a173dd1241f39ff63e3edf988e6c4f8388ef324353c1cc8eea": {
+      "timestamp": "2026-11-30T08:33:57.506273+00:00",
+      "url": "https://www.dailythanthi.com/devotional/muthupet-special-yagam-held-at-mantrapureeswarar-temple",
+      "title": "முத்துப்பேட்டை: மழை வேண்டி மந்திரபுரீஸ்வரர் கோவிலில் சிறப்பு யாகம்",
       "source_id": "daily_thanthi"
     }
   }

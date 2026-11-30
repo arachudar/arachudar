@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T23:25:07.761575+00:00",
-  "count": 811,
+  "last_updated": "2026-11-30T00:26:35.444113+00:00",
+  "count": 812,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4868,6 +4868,12 @@
       "url": "https://www.hindutamil.in/news/tamilnadu/annamalai-says-dmk-will-not-support-constituency-delimitation-bill-without-gain-in-return",
       "title": "தொகுதி மறுவரையறை மசோதா ஆதாயம் இல்லாமல் திமுக ஆதரவு அளிக்காது: அண்ணாமலை கருத்து",
       "source_id": "hindu_tamil"
+    },
+    "ec5f0792b89a0e341e39cc07a47aa40e530650983856d9a4381ba4e52f9b9a88": {
+      "timestamp": "2026-11-30T00:26:35.444095+00:00",
+      "url": "https://www.dailythanthi.com/others/thalayangam/voters-are-ready-when-are-the-local-body-elections",
+      "title": "வாக்காளர்கள் தயார்: உள்ளாட்சி தேர்தல் எப்போது?",
+      "source_id": "daily_thanthi"
     }
   }
 }

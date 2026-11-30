@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T22:44:49.179339+00:00",
-  "count": 830,
+  "last_updated": "2026-11-30T23:53:10.993577+00:00",
+  "count": 831,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4982,6 +4982,12 @@
       "url": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
       "title": "Odisha Assembly adjourned sine die 24 days ahead of schedule after passage of Appropriation Bill",
       "source_id": "the_hindu"
+    },
+    "deddbdf9e22606571791cc00374e6bd9cf959d3ef44ef8de7e6237ccfc8a6d7b": {
+      "timestamp": "2026-11-30T23:53:10.993559+00:00",
+      "url": "https://www.bbc.com/tamil/articles/crjwj99488nwo?at_medium=RSS&at_campaign=rss",
+      "title": "தொகுதி மறுவரையறை: தங்கள் ஆட்சியில் நியமிக்கப்பட்ட குரியன் ஜோசப் குழுவின் பரிந்துரைகளுக்கு மாறாக திமுக நிலைப்பாடு ஏன்?",
+      "source_id": "bbc_tamil"
     }
   }
 }

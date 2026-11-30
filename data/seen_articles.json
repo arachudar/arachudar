@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T02:01:00.976135+00:00",
-  "count": 813,
+  "last_updated": "2026-11-30T02:59:29.540999+00:00",
+  "count": 814,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4879,6 +4879,12 @@
       "timestamp": "2026-11-30T02:01:00.976112+00:00",
       "url": "https://www.dailythanthi.com/news/world/did-iran-use-starlink-internet-service-for-drone-attacks-elon-musk-denies",
       "title": "‘ஸ்டார்லிங்க்’ இணைய சேவையை டிரோன் தாக்குதலுக்கு பயன்படுத்தியதா ஈரான்? - எலான் மஸ்க் மறுப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "e20f2aee5e5dfb3de3fac3336172dc4f6c4cbac7599abcd70efb71e7d2643c64": {
+      "timestamp": "2026-11-30T02:59:29.540983+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/new-zealand-sets-418-target-for-india-final-test",
+      "title": "கடைசி டெஸ்ட்: இந்தியாவுக்கு 418 ரன்கள் இலக்கு நிர்ணயித்த நியூசிலாந்து",
       "source_id": "daily_thanthi"
     }
   }

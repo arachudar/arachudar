@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T09:56:53.596588+00:00",
-  "count": 819,
+  "last_updated": "2026-11-30T11:05:26.769179+00:00",
+  "count": 820,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4916,6 +4916,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/tamil-nadu-government-orders-double-readers-allowance-for-visually-impaired-students",
       "title": "பார்வைத்திறன் குறைபாடுடைய மாணவர்களுக்கு வாசிப்பாளர் உதவித்தொகை இரட்டிப்பு - தமிழக அரசு உத்தரவு",
       "source_id": "daily_thanthi"
+    },
+    "17c544c5e77dd40fc4b8d8959dee6da8af17d53b6d26af3f414332d718075396": {
+      "timestamp": "2026-11-30T11:05:26.769157+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUYlJlWjI2N0FlRDZzMmFRMkhCaEdObWNpSFpEbjdydUQzUVh2M0lCMEZfMXk5dS1QV3BkZDFnWHBheWVqeHZ0ZXJsbkRGaW1TdU5xZGxFQmpJNXhm0gFiQVVfeXFMTkVhRjBXcXZ6dmk0c2hMUDkxUk51OGd2akhhNFlZWjVhdjk3NnlSWVVpaVdfWnVlSVlaN256Y0lzVWYtUFdZRGxlMmFFcGFXM05jRE1GOGR5cDRHU202Zk1hZEE?oc=5",
+      "title": "தொகுதி மறுவரையறையில் திமுக எடுத்த முடிவு என்ன மாதிரியான தாக்கத்தை ஏற்படுத்தும்? - BBC",
+      "source_id": "google_news_tamil"
     }
   }
 }

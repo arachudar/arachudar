@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T21:39:03.673856+00:00",
-  "count": 841,
+  "last_updated": "2026-12-01T23:22:30.417909+00:00",
+  "count": 842,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5048,6 +5048,12 @@
       "url": "https://www.dinamani.com/india/2026/Dec/01/direct-flight-service-between-india-and-taiwan-resumes-after-6-years",
       "title": "இந்தியா - தைவான் இடையே 6 ஆண்டுகளுக்குப் பிறகு நேரடி விமான சேவை",
       "source_id": "dinamani"
+    },
+    "4360aebbfb139dc7ad268341201453be3ef17ed1fc6ed229eba0ae073bb20bc5": {
+      "timestamp": "2026-12-01T23:22:30.417895+00:00",
+      "url": "https://www.bbc.com/tamil/articles/ckvg2w7wz458o?at_medium=RSS&at_campaign=rss",
+      "title": "தொகுதி மறுவரையறை மசோதா மக்களவையில் நிறைவேறியது - ஆதரவு வாக்குகள் எவ்வளவு?",
+      "source_id": "bbc_tamil"
     }
   }
 }

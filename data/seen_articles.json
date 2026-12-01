@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T19:27:29.469648+00:00",
-  "count": 840,
+  "last_updated": "2026-12-01T21:39:03.673856+00:00",
+  "count": 841,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5042,6 +5042,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/tunnelling-work-completed-between-royapettah-and-aiyaram-vilkauli",
       "title": "ராயப்பேட்டை - ஆயிரம் விளக்கு இடையே சுரங்கம் தோண்டும் பணி நிறைவு",
       "source_id": "daily_thanthi"
+    },
+    "f35c8af6f64b47059e60d3eeb6a23cea67938f31818be33c883ffd4f71d75bd2": {
+      "timestamp": "2026-12-01T21:39:03.673833+00:00",
+      "url": "https://www.dinamani.com/india/2026/Dec/01/direct-flight-service-between-india-and-taiwan-resumes-after-6-years",
+      "title": "இந்தியா - தைவான் இடையே 6 ஆண்டுகளுக்குப் பிறகு நேரடி விமான சேவை",
+      "source_id": "dinamani"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T23:53:10.993577+00:00",
-  "count": 831,
+  "last_updated": "2026-12-01T01:12:57.512240+00:00",
+  "count": 832,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4988,6 +4988,12 @@
       "url": "https://www.bbc.com/tamil/articles/crjwj99488nwo?at_medium=RSS&at_campaign=rss",
       "title": "தொகுதி மறுவரையறை: தங்கள் ஆட்சியில் நியமிக்கப்பட்ட குரியன் ஜோசப் குழுவின் பரிந்துரைகளுக்கு மாறாக திமுக நிலைப்பாடு ஏன்?",
       "source_id": "bbc_tamil"
+    },
+    "b1d71c9762f300cae35e1e5430c48732f87e9eb599469f20331e8a372e8a3929": {
+      "timestamp": "2026-12-01T01:12:57.512218+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/tamil-nadu-government-announces-15-days-paternity-leave-for-men",
+      "title": "அரசு ஆண் ஊழியர்களுக்குப் பேறுகால விடுப்பு... தமிழக அரசின் முக்கிய முன்னெடுப்பு!",
+      "source_id": "vikatan"
     }
   }
 }

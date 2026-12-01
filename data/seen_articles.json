@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T10:53:56.474287+00:00",
-  "count": 836,
+  "last_updated": "2026-12-01T13:03:55.434353+00:00",
+  "count": 837,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5017,6 +5017,12 @@
       "timestamp": "2026-12-01T10:53:56.474273+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/tamil-nadu-government-organizes-training-camp-on-18th-to-start-maritime-adventure-business",
       "title": "கடல்சார் சாகசத் தொழில் தொடங்க 18-ந்தேதி பயிற்சி முகாம் - தமிழக அரசு ஏற்பாடு",
+      "source_id": "daily_thanthi"
+    },
+    "fa08f83675d28bbb2b4d06ed015896ac27d1b16afb414cbd4afda0eaaa6377b0": {
+      "timestamp": "2026-12-01T13:03:55.434330+00:00",
+      "url": "https://www.dailythanthi.com/news/india/discussion-on-womens-quota-delimitation-bills-govt-vs-opposition-congress",
+      "title": "நிறைவேறுமா தொகுதி மறுவரையறை மசோதா..? டிவிசன் முறையில் வாக்கெடுப்பு தொடங்கியது",
       "source_id": "daily_thanthi"
     }
   }

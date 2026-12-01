@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T08:11:43.172477+00:00",
-  "count": 835,
+  "last_updated": "2026-12-01T10:53:56.474287+00:00",
+  "count": 836,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5011,6 +5011,12 @@
       "timestamp": "2026-12-01T08:11:43.172454+00:00",
       "url": "https://www.dailythanthi.com/news/india/brothers-arrested-for-creating-fake-app-using-ai-and-defrauding-rs-630-crore",
       "title": "ஏஐ மூலம் போலி ஆப் உருவாக்கி ரூ.6.30 கோடி சைபர் மோசடி: சகோதரர்கள் கைது",
+      "source_id": "daily_thanthi"
+    },
+    "a8415536273c56abb264fc7af9a73aed776aea0bc283b6bf70b6aa01a24d3990": {
+      "timestamp": "2026-12-01T10:53:56.474273+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/tamil-nadu-government-organizes-training-camp-on-18th-to-start-maritime-adventure-business",
+      "title": "கடல்சார் சாகசத் தொழில் தொடங்க 18-ந்தேதி பயிற்சி முகாம் - தமிழக அரசு ஏற்பாடு",
       "source_id": "daily_thanthi"
     }
   }

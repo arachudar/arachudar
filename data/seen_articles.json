@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T03:23:52.634012+00:00",
-  "count": 833,
+  "last_updated": "2026-12-01T05:47:14.907879+00:00",
+  "count": 834,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4999,6 +4999,12 @@
       "timestamp": "2026-12-01T03:23:52.633992+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/woman-killed-after-being-hit-by-car-carrying-actor-yogi-babus-wife-driver-arrested",
       "title": "நடிகர் யோகி பாபு மனைவி சென்ற கார் மோதி பெண் பலி - டிரைவர் கைது",
+      "source_id": "daily_thanthi"
+    },
+    "d27d9adc3096f20e2d42f1a6b9fdf3ea34432db4da5bb777ecfbdeb157573db1": {
+      "timestamp": "2026-12-01T05:47:14.907867+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/chennai-2-arrested-with-327-grams-of-methamphetamine",
+      "title": "சென்னை: 327 கிராம் மெத்தபெட்டமைன் போதைப்பொருளுடன் 2 பேர் கைது",
       "source_id": "daily_thanthi"
     }
   }

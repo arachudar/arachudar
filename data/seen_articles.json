@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T01:12:57.512240+00:00",
-  "count": 832,
+  "last_updated": "2026-12-01T03:23:52.634012+00:00",
+  "count": 833,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -4994,6 +4994,12 @@
       "url": "https://www.vikatan.com/government-and-politics/tamil-nadu-government-announces-15-days-paternity-leave-for-men",
       "title": "அரசு ஆண் ஊழியர்களுக்குப் பேறுகால விடுப்பு... தமிழக அரசின் முக்கிய முன்னெடுப்பு!",
       "source_id": "vikatan"
+    },
+    "68485fad1b45154e677ceebe72586fb502d9b113a034db733d42e092c0214ae1": {
+      "timestamp": "2026-12-01T03:23:52.633992+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/woman-killed-after-being-hit-by-car-carrying-actor-yogi-babus-wife-driver-arrested",
+      "title": "நடிகர் யோகி பாபு மனைவி சென்ற கார் மோதி பெண் பலி - டிரைவர் கைது",
+      "source_id": "daily_thanthi"
     }
   }
 }

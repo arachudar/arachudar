@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T23:22:30.417909+00:00",
-  "count": 842,
+  "last_updated": "2026-12-02T01:16:48.250179+00:00",
+  "count": 843,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5054,6 +5054,12 @@
       "url": "https://www.bbc.com/tamil/articles/ckvg2w7wz458o?at_medium=RSS&at_campaign=rss",
       "title": "தொகுதி மறுவரையறை மசோதா மக்களவையில் நிறைவேறியது - ஆதரவு வாக்குகள் எவ்வளவு?",
       "source_id": "bbc_tamil"
+    },
+    "280ac9725117d4320cf33d87fda4c3ed9707a2d0f6b388c656f10c2ff1bc1b70": {
+      "timestamp": "2026-12-02T01:16:48.250158+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/no-right-to-question-my-intent",
+      "title": "எனது நோக்கத்தை கேள்வி கேட்க யாருக்கும் உரிமை இல்லை: கம்பீர் பதிலடி",
+      "source_id": "daily_thanthi"
     }
   }
 }

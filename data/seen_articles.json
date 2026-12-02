@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T05:49:31.593038+00:00",
-  "count": 845,
+  "last_updated": "2026-12-02T08:06:05.001814+00:00",
+  "count": 846,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5072,6 +5072,12 @@
       "url": "https://www.hindutamil.in/news/technology/lets-learn-ai-40",
       "title": "கருப்பு - வெள்ளைப் படங்களுக்கு உயிரூட்டலாம் | எளிதில் கற்கலாம் ஏஐ 40",
       "source_id": "hindu_tamil"
+    },
+    "a05bbb546478110b96126ea98594de1c27919118438ae5413557b70d43596ea7": {
+      "timestamp": "2026-12-02T08:06:05.001794+00:00",
+      "url": "https://www.thehindu.com/sport/cricket/players-are-compensated-very-well-ashwin-backs-ipl-pay-model/article71768049.ece",
+      "title": "Players are compensated very well: Ashwin backs IPL pay model",
+      "source_id": "the_hindu"
     }
   }
 }

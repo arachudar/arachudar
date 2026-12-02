@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T19:18:10.673302+00:00",
-  "count": 851,
+  "last_updated": "2026-12-02T21:22:22.305721+00:00",
+  "count": 852,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5108,6 +5108,12 @@
       "url": "https://www.dailythanthi.com/news/india/delimitation-bill-introduced-in-the-rajya-sabha-voting-today",
       "title": "மாநிலங்களவையில் தொகுதி மறுவரையறை மசோதா தாக்கல்: இன்று வாக்கெடுப்பு",
       "source_id": "daily_thanthi"
+    },
+    "3dd2beda270d2cd6df48563fc462e7b1123fbd0b557e51cb8131f7fb1dc3f153": {
+      "timestamp": "2026-12-02T21:22:22.305702+00:00",
+      "url": "https://www.dinamani.com/all-editions/edition-new-delhi/newdelhi/2026/Dec/02/bill-passed-in-lok-sabha-celebrations-at-delhi-bjp-office",
+      "title": "மக்களவையில் மசோதா நிறைவேற்றம்: தில்லி பாஜக அலுவலகத்தில் கொண்டாட்டம்",
+      "source_id": "dinamani"
     }
   }
 }

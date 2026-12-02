@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T21:22:22.305721+00:00",
-  "count": 852,
+  "last_updated": "2026-12-02T23:29:00.655808+00:00",
+  "count": 853,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5114,6 +5114,12 @@
       "url": "https://www.dinamani.com/all-editions/edition-new-delhi/newdelhi/2026/Dec/02/bill-passed-in-lok-sabha-celebrations-at-delhi-bjp-office",
       "title": "மக்களவையில் மசோதா நிறைவேற்றம்: தில்லி பாஜக அலுவலகத்தில் கொண்டாட்டம்",
       "source_id": "dinamani"
+    },
+    "6bedc5d98c6b92e7fa76d2bde9d19a7f28e1fe67195891d089d8d9b360b23284": {
+      "timestamp": "2026-12-02T23:29:00.655793+00:00",
+      "url": "https://www.dinamalar.com/news/latest-tamil-news/india-ranks-high-in-the-world-human-resource-development-index/4392611",
+      "title": "உலக மனிதவள மேம்பாடு குறியீட்டில் உயர் பிரிவில் இடம்பிடித்தது இந்தியா",
+      "source_id": "dinamalar"
     }
   }
 }

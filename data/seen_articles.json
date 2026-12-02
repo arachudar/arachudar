@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T17:18:49.288116+00:00",
-  "count": 850,
+  "last_updated": "2026-12-02T19:18:10.673302+00:00",
+  "count": 851,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5101,6 +5101,12 @@
       "timestamp": "2026-12-02T17:18:49.288103+00:00",
       "url": "https://www.dailythanthi.com/news/weather/rain-likely-in-10-districts-until-1-am",
       "title": "10 மாவட்டங்களில் நள்ளிரவு 1 மணி வரை மழைக்கு வாய்ப்பு..!",
+      "source_id": "daily_thanthi"
+    },
+    "2b1e02d553b7ee72f56035675531a2b5004aa47ad7644ea542bcf1dbf1572d1a": {
+      "timestamp": "2026-12-02T19:18:10.673277+00:00",
+      "url": "https://www.dailythanthi.com/news/india/delimitation-bill-introduced-in-the-rajya-sabha-voting-today",
+      "title": "மாநிலங்களவையில் தொகுதி மறுவரையறை மசோதா தாக்கல்: இன்று வாக்கெடுப்பு",
       "source_id": "daily_thanthi"
     }
   }

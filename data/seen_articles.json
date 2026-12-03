@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T11:59:04.487345+00:00",
-  "count": 858,
+  "last_updated": "2026-12-03T14:01:30.894075+00:00",
+  "count": 859,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5150,6 +5150,12 @@
       "url": "https://tamil.asianetnews.com/gallery/cinema/train-to-makkal-kaavalan-this-week-theatre-release-movies-on-december-04-5e2k4zb",
       "title": "Theatre Releases : ட்ரெயின் முதல் மக்கள் காவலன் வரை... டிசம்பர் 4ந் தேதி தியேட்டர்களை ஆக்கிரமிக்கப்போகும் படங்கள் என்னென்ன? முழு லிஸ்ட் இதோ",
       "source_id": "asianet_tamil"
+    },
+    "db524f2706a1dfddd06d55dfcb558c9f304ce2179239c59feefa5ecc22856f38": {
+      "timestamp": "2026-12-03T14:01:30.894052+00:00",
+      "url": "https://www.dailythanthi.com/news/india/kamal-haasan-speaks-on-delimitation-and-regional-equity-amid-rajya-sabha-interruptions",
+      "title": "நாடாளுமன்ற மாநிலங்களவையில் ஆற்றிய உரையை பகிர்ந்த எம்.பி. கமல்ஹாசன்",
+      "source_id": "daily_thanthi"
     }
   }
 }

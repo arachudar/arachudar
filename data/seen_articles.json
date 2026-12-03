@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T18:37:41.044549+00:00",
-  "count": 861,
+  "last_updated": "2026-12-03T20:42:31.965850+00:00",
+  "count": 862,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5167,6 +5167,12 @@
       "timestamp": "2026-12-03T18:37:41.044524+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/poetry-essay-and-speech-competitions-for-school-and-college-students-minister-rajmohan-invites",
       "title": "பள்ளி, கல்லூரி மாணவர்களுக்கு கவிதை, கட்டுரை, பேச்சுப் போட்டிகள்: அமைச்சர் ராஜ்மோகன் அழைப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "eb648987fb27e6e3334922f59c4dd895019c9e0e7e93d5d92211eb33d2c91ff1": {
+      "timestamp": "2026-12-03T20:42:31.965828+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/tiruppur-7-goats-killed-after-being-mauled-by-stray-dogs",
+      "title": "திருப்பூர்:  தெருநாய்கள் கடித்து குதறியதில் 7 ஆடுகள் சாவு",
       "source_id": "daily_thanthi"
     }
   }

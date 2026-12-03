@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T06:42:21.234845+00:00",
-  "count": 856,
+  "last_updated": "2026-12-03T09:34:32.429342+00:00",
+  "count": 857,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5138,6 +5138,12 @@
       "url": "https://www.dailythanthi.com/business/with-rbi-meeting-to-be-held-tomorrow-stock-markets-plunge",
       "title": "ஆர்.பி.ஐ. கூட்டம் நாளை கூடவுள்ள சூழலில்... சரிவை சந்தித்த பங்கு சந்தைகள்",
       "source_id": "daily_thanthi"
+    },
+    "d80216f642902584b3ec49faa64f52e33ebfd38d83b494f56c1c691c67a92d5c": {
+      "timestamp": "2026-12-03T09:34:32.429320+00:00",
+      "url": "https://www.hindutamil.in/news/sports/cricketer-rinku-singh-becomes-a-gazetted-officer-of-the-up-government",
+      "title": "உ.பி. அரசு அதிகாரி ஆகிறார் கிரிக்கெட் வீரர் ரிங்கு சிங்!",
+      "source_id": "hindu_tamil"
     }
   }
 }

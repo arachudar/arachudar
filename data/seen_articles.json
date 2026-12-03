@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T20:42:31.965850+00:00",
-  "count": 862,
+  "last_updated": "2026-12-03T22:34:35.044828+00:00",
+  "count": 863,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5174,6 +5174,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/tiruppur-7-goats-killed-after-being-mauled-by-stray-dogs",
       "title": "திருப்பூர்:  தெருநாய்கள் கடித்து குதறியதில் 7 ஆடுகள் சாவு",
       "source_id": "daily_thanthi"
+    },
+    "5ca50acbf3442956066a91e0f47a691b9f6d95bdebc189c13b415bbc535f651c": {
+      "timestamp": "2026-12-03T22:34:35.044812+00:00",
+      "url": "https://www.thehindu.com/news/national/maharashtra/powai-police-arrest-man-linked-to-over-28-cyber-fraud-complaints-involving-13-lakh-across-india/article71773393.ece",
+      "title": "Powai Police arrest man linked to over 28 cyber fraud complaints involving ₹13 lakh across India",
+      "source_id": "the_hindu"
     }
   }
 }

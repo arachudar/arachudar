@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T16:39:38.949528+00:00",
-  "count": 860,
+  "last_updated": "2026-12-03T18:37:41.044549+00:00",
+  "count": 861,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5161,6 +5161,12 @@
       "timestamp": "2026-12-03T16:39:38.949509+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/drug-trafficking-central-forces-tamil-nadu-police-failure",
       "title": "போதைப்பொருள் கடத்தலை முறியடிக்கும் மத்தியப் படைகள்: காவல்துறை தூங்குகிறதா? - நயினார் நாகேந்திரன்",
+      "source_id": "daily_thanthi"
+    },
+    "b6aabdfc7467103886b3d5b3e8dcbd8de2509244a81d08c5571d9eed397e1990": {
+      "timestamp": "2026-12-03T18:37:41.044524+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/poetry-essay-and-speech-competitions-for-school-and-college-students-minister-rajmohan-invites",
+      "title": "பள்ளி, கல்லூரி மாணவர்களுக்கு கவிதை, கட்டுரை, பேச்சுப் போட்டிகள்: அமைச்சர் ராஜ்மோகன் அழைப்பு",
       "source_id": "daily_thanthi"
     }
   }

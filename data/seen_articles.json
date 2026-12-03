@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T01:34:05.333813+00:00",
-  "count": 854,
+  "last_updated": "2026-12-03T04:13:53.258106+00:00",
+  "count": 855,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5126,6 +5126,12 @@
       "url": "https://www.vikatan.com/humour-and-satire/jokes-december-09-2026",
       "title": "ஜோக்ஸ்... - பாலத்தில் ஊழல்...",
       "source_id": "vikatan"
+    },
+    "45f32d8d26ac52bd919731e1ac5cb961739f4545d2c396dda6db409348e4d21e": {
+      "timestamp": "2026-12-03T04:13:53.258081+00:00",
+      "url": "https://www.thehindu.com/business/data-entry-clerks-administrative-assistants-to-see-maximum-job-losses-survey/article71771796.ece",
+      "title": "Data entry clerks, administrative assistants to see maximum job losses: Survey",
+      "source_id": "the_hindu"
     }
   }
 }

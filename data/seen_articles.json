@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T14:01:30.894075+00:00",
-  "count": 859,
+  "last_updated": "2026-12-03T16:39:38.949528+00:00",
+  "count": 860,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5155,6 +5155,12 @@
       "timestamp": "2026-12-03T14:01:30.894052+00:00",
       "url": "https://www.dailythanthi.com/news/india/kamal-haasan-speaks-on-delimitation-and-regional-equity-amid-rajya-sabha-interruptions",
       "title": "நாடாளுமன்ற மாநிலங்களவையில் ஆற்றிய உரையை பகிர்ந்த எம்.பி. கமல்ஹாசன்",
+      "source_id": "daily_thanthi"
+    },
+    "cc65f0ac94d19aeb3682cf4a26c963c1005d2d9176065ff066cf17b16b01ba98": {
+      "timestamp": "2026-12-03T16:39:38.949509+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/drug-trafficking-central-forces-tamil-nadu-police-failure",
+      "title": "போதைப்பொருள் கடத்தலை முறியடிக்கும் மத்தியப் படைகள்: காவல்துறை தூங்குகிறதா? - நயினார் நாகேந்திரன்",
       "source_id": "daily_thanthi"
     }
   }

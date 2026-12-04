@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T22:47:42.805410+00:00",
-  "count": 882,
+  "last_updated": "2026-12-04T23:48:38.918704+00:00",
+  "count": 883,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5293,6 +5293,12 @@
       "timestamp": "2026-12-04T22:47:42.805388+00:00",
       "url": "https://www.dailythanthi.com/news/india/irregularity-in-arts-festival-competition-government-school-teacher-arrested-for-accepting-a-bribe-of-rs-25000",
       "title": "கலைவிழா போட்டியில் முறைகேடு: ரூ.25 ஆயிரம் லஞ்சம் வாங்கிய அரசு பள்ளி ஆசிரியர் கைது",
+      "source_id": "daily_thanthi"
+    },
+    "c47c39454c6ba2389c86ac5be53275b8b6b475af63c61f77ca3d7db9abdaa037": {
+      "timestamp": "2026-12-04T23:48:38.918688+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/brisk-sales-of-christmas-stars-in-the-thoothukudi-market",
+      "title": "தூத்துக்குடி பஜாரில் கிறிஸ்துமஸ் நட்சத்திரங்கள் விற்பனை விறுவிறுப்பு",
       "source_id": "daily_thanthi"
     }
   }

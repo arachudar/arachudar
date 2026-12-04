@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T20:43:00.889130+00:00",
-  "count": 880,
+  "last_updated": "2026-12-04T21:45:44.966320+00:00",
+  "count": 881,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5282,6 +5282,12 @@
       "url": "https://tamil.asianetnews.com/gallery/review/hello-kadhal-movie-review-in-tamil-arya-gives-comeback-or-not-0kf7boe",
       "title": "Hello Kadhal Review : ஆர்யா கம்பேக் கொடுத்தாரா? கடுப்பேற்றினாரா? ஹலோ காதல் விமர்சனம் இதோ",
       "source_id": "asianet_tamil"
+    },
+    "247d4ce0cc9bb7efe7fe02027346d47dd8fcfcc8bece05ced9e613439cd65f8f": {
+      "timestamp": "2026-12-04T21:45:44.966301+00:00",
+      "url": "https://www.dailythanthi.com/news/india/wild-elephant-that-wreaked-havoc-in-a-plantation-has-been-captured",
+      "title": "தோட்டத்தில் புகுந்து அட்டகாசம் செய்த காட்டு யானை பிடிபட்டது",
+      "source_id": "daily_thanthi"
     }
   }
 }

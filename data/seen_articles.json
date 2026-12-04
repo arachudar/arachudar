@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T09:32:36.110638+00:00",
-  "count": 870,
+  "last_updated": "2026-12-04T10:36:29.912867+00:00",
+  "count": 871,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5221,6 +5221,12 @@
       "timestamp": "2026-12-04T09:32:36.110626+00:00",
       "url": "https://www.dailythanthi.com/news/india/case-challenging-the-election-result-of-the-perundurai-assembly-constituency-supreme-court-dismisses-it",
       "title": "பெருந்துறை சட்டசபை தொகுதி தேர்தல் முடிவுக்கு எதிரான வழக்கு: சுப்ரீம் கோர்ட் தள்ளுபடி",
+      "source_id": "daily_thanthi"
+    },
+    "7125e9c17b89fb05e925d8a2395d6ae450c303393e420ff0f867d3d4f38f42af": {
+      "timestamp": "2026-12-04T10:36:29.912846+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/engineering-student-online-trade-loss-suicide",
+      "title": "ஆன்லைன் வர்த்தகத்தில் பணத்தை இழந்ததால் விரக்தி: கல்லூரி மாணவி எடுத்த விபரீத முடிவு",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T06:37:47.958395+00:00",
-  "count": 868,
+  "last_updated": "2026-12-04T08:06:05.014486+00:00",
+  "count": 869,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5209,6 +5209,12 @@
       "timestamp": "2026-12-04T06:37:47.958367+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/chief-minister-vijays-road-show-in-tiruvannamalai-people-enthusiastically-welcome-him-as-he-leads-the-way",
       "title": "திருவண்ணாமலையில் முதல்-அமைச்சர் விஜய் ரோடு ஷோ; வழிநெடுக மக்கள் உற்சாக வரவேற்பு",
+      "source_id": "daily_thanthi"
+    },
+    "9dcbd9b4f686040a0e1a11f4c574f1108e0a9064e7559e9d1bb11fd1762ceb66": {
+      "timestamp": "2026-12-04T08:06:05.014463+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/conflict-in-the-bigg-boss-house-sanam-shetty-demands-a-red-card-for-jason",
+      "title": "பிக்பாஸ் வீட்டில் மோதல்... ஜேசனுக்கு ரெட் கார்டு வழங்க வேண்டும் - சனம் ஷெட்டி ஆவேசம்",
       "source_id": "daily_thanthi"
     }
   }

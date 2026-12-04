@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T02:54:45.208890+00:00",
-  "count": 865,
+  "last_updated": "2026-12-04T04:09:29.182587+00:00",
+  "count": 866,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5192,6 +5192,12 @@
       "url": "https://www.vikatan.com/personal-finance/insurance-awareness-program-for-nris",
       "title": "வெளிநாடு வாழ் இந்தியர்களே... நாளை உங்களுக்கு ஏதாவது நேர்ந்தால், உங்கள் குடும்பத்தின் நிலை என்ன?!",
       "source_id": "vikatan"
+    },
+    "749312ac612457984703f5a381beb975437f37e76662715e60bf2940c9ae4242": {
+      "timestamp": "2026-12-04T04:09:29.182575+00:00",
+      "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+      "title": "RBI MPC Meeting LIVE updates: Repo rate decision today, economists expect 25 or 50 basis point hike",
+      "source_id": "the_hindu"
     }
   }
 }

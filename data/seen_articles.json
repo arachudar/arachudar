@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T21:45:44.966320+00:00",
-  "count": 881,
+  "last_updated": "2026-12-04T22:47:42.805410+00:00",
+  "count": 882,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5287,6 +5287,12 @@
       "timestamp": "2026-12-04T21:45:44.966301+00:00",
       "url": "https://www.dailythanthi.com/news/india/wild-elephant-that-wreaked-havoc-in-a-plantation-has-been-captured",
       "title": "தோட்டத்தில் புகுந்து அட்டகாசம் செய்த காட்டு யானை பிடிபட்டது",
+      "source_id": "daily_thanthi"
+    },
+    "0074222554bcc5e0ca5ccdec8d1624c7a4da5a33653770245dfe80d03e23a33c": {
+      "timestamp": "2026-12-04T22:47:42.805388+00:00",
+      "url": "https://www.dailythanthi.com/news/india/irregularity-in-arts-festival-competition-government-school-teacher-arrested-for-accepting-a-bribe-of-rs-25000",
+      "title": "கலைவிழா போட்டியில் முறைகேடு: ரூ.25 ஆயிரம் லஞ்சம் வாங்கிய அரசு பள்ளி ஆசிரியர் கைது",
       "source_id": "daily_thanthi"
     }
   }

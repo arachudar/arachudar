@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T19:45:49.482332+00:00",
-  "count": 879,
+  "last_updated": "2026-12-04T20:43:00.889130+00:00",
+  "count": 880,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5276,6 +5276,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/persistent-delays-of-electric-trains-passengers-stage-sudden-rail-blockade-in-chengalpattu",
       "title": "மின்சார ரெயில்கள் தொடர் காலதாமதம்: செங்கல்பட்டில் பயணிகள் திடீர் ரெயில் மறியல்",
       "source_id": "daily_thanthi"
+    },
+    "6d0c54663419e0a8c2ae42a57732bb2a39075ba3b57423eb8edaeef589bda09e": {
+      "timestamp": "2026-12-04T20:43:00.889111+00:00",
+      "url": "https://tamil.asianetnews.com/gallery/review/hello-kadhal-movie-review-in-tamil-arya-gives-comeback-or-not-0kf7boe",
+      "title": "Hello Kadhal Review : ஆர்யா கம்பேக் கொடுத்தாரா? கடுப்பேற்றினாரா? ஹலோ காதல் விமர்சனம் இதோ",
+      "source_id": "asianet_tamil"
     }
   }
 }

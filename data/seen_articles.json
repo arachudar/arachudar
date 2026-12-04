@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T15:26:08.456297+00:00",
-  "count": 875,
+  "last_updated": "2026-12-04T16:36:35.082804+00:00",
+  "count": 876,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5252,6 +5252,12 @@
       "url": "https://www.bbc.com/tamil/articles/c3vg2nqy8rj2o?at_medium=RSS&at_campaign=rss",
       "title": "திருப்பரங்குன்றம் மலை உச்சியில் அடுத்த சர்ச்சை: கல்லத்தி மரத்தில் பிறை கொடியேற்ற இந்து அமைப்பினர் எதிர்ப்பு",
       "source_id": "bbc_tamil"
+    },
+    "4ff535b91d3abb9d66a8f3d8a92f2bc944639e6ff634105b941c6f2f14131d3f": {
+      "timestamp": "2026-12-04T16:36:35.082787+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/thangam-thennarasu-questions-311-crore-project-near-archaeological-site",
+      "title": "தூத்துக்குடி அகழாய்வுத் தளம் அருகே ரூ.311 கோடி மீன்வளர்ப்புத் திட்டம்; தங்கம் தென்னரசு எதிர்ப்பு",
+      "source_id": "vikatan"
     }
   }
 }

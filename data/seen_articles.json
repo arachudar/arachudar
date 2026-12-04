@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T17:34:43.145893+00:00",
-  "count": 877,
+  "last_updated": "2026-12-04T18:33:30.174516+00:00",
+  "count": 878,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5263,6 +5263,12 @@
       "timestamp": "2026-12-04T17:34:43.145866+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/were-selling-our-farmland-and-moving-to-kerala-farmer-confronts-a-minister",
       "title": "விவசாய நிலத்தை விற்றுவிட்டு கேரளா போறோம்! – அமைச்சரிடம் மல்லுக்கட்டிய விவசாயி",
+      "source_id": "daily_thanthi"
+    },
+    "9eef24e2ffa3911a5a3a2e9c43a4b9d24066bd5c3944247c43db46c8de3fc243": {
+      "timestamp": "2026-12-04T18:33:30.174492+00:00",
+      "url": "https://www.dailythanthi.com/news/world/earthquake-in-afghanistan-registered-at-42-on-the-richter-scale",
+      "title": "ஆப்கானிஸ்தானில் நிலநடுக்கம்: ரிக்டர் அளவில் 4.2 ஆக பதிவு",
       "source_id": "daily_thanthi"
     }
   }

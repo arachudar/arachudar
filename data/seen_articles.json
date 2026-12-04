@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T18:33:30.174516+00:00",
-  "count": 878,
+  "last_updated": "2026-12-04T19:45:49.482332+00:00",
+  "count": 879,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5269,6 +5269,12 @@
       "timestamp": "2026-12-04T18:33:30.174492+00:00",
       "url": "https://www.dailythanthi.com/news/world/earthquake-in-afghanistan-registered-at-42-on-the-richter-scale",
       "title": "ஆப்கானிஸ்தானில் நிலநடுக்கம்: ரிக்டர் அளவில் 4.2 ஆக பதிவு",
+      "source_id": "daily_thanthi"
+    },
+    "e4fb14fb883d92c363da6bf95d783ae3139e88a5975da0c84a81ab48c93e20e9": {
+      "timestamp": "2026-12-04T19:45:49.482309+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/persistent-delays-of-electric-trains-passengers-stage-sudden-rail-blockade-in-chengalpattu",
+      "title": "மின்சார ரெயில்கள் தொடர் காலதாமதம்: செங்கல்பட்டில் பயணிகள் திடீர் ரெயில் மறியல்",
       "source_id": "daily_thanthi"
     }
   }

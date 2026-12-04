@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T11:37:33.543486+00:00",
-  "count": 872,
+  "last_updated": "2026-12-04T12:46:12.139114+00:00",
+  "count": 873,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5233,6 +5233,12 @@
       "timestamp": "2026-12-04T11:37:33.543467+00:00",
       "url": "https://www.dailythanthi.com/news/india/death-count-in-odisha-liquor-tragedy-rises-to-25-over-50-hospitalised",
       "title": "ஒடிசா: கள்ளச்சாராயம் குடித்து உயிரிழந்தோர் எண்ணிக்கை 25 ஆக உயர்வு",
+      "source_id": "daily_thanthi"
+    },
+    "e09c30231bb977a601f3bee945c2d3aeccdd7ae6d30b2598f01e9254148d13c9": {
+      "timestamp": "2026-12-04T12:46:12.139091+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/union-home-minister-amit-shah-to-visit-chennai-on-the-12th-possibility-of-a-meeting-with-mk-stalin",
+      "title": "மத்திய உள்துறை மந்திரி அமித்ஷா 12-ம் தேதி  சென்னை வருகை: மு.க.ஸ்டாலினை சந்திக்க வாய்ப்பு",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T12:46:12.139114+00:00",
-  "count": 873,
+  "last_updated": "2026-12-04T14:07:07.161876+00:00",
+  "count": 874,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5240,6 +5240,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/union-home-minister-amit-shah-to-visit-chennai-on-the-12th-possibility-of-a-meeting-with-mk-stalin",
       "title": "மத்திய உள்துறை மந்திரி அமித்ஷா 12-ம் தேதி  சென்னை வருகை: மு.க.ஸ்டாலினை சந்திக்க வாய்ப்பு",
       "source_id": "daily_thanthi"
+    },
+    "e4b86d5e0805bb4b6bba0ca28b26a5cbf34a7b62cc3313bff50a6917bbe479b6": {
+      "timestamp": "2026-12-04T14:07:07.161840+00:00",
+      "url": "https://www.dinamani.com/trade/2026/Dec/04/india-forex-reserves-drop-to-69939-bn",
+      "title": "இந்தியாவின் அந்நியச் செலாவணி கையிருப்பு 69,939 கோடி டாலராக சரிவு!",
+      "source_id": "dinamani"
     }
   }
 }

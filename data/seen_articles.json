@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T22:34:35.044828+00:00",
-  "count": 863,
+  "last_updated": "2026-12-04T00:23:06.539850+00:00",
+  "count": 864,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5180,6 +5180,12 @@
       "url": "https://www.thehindu.com/news/national/maharashtra/powai-police-arrest-man-linked-to-over-28-cyber-fraud-complaints-involving-13-lakh-across-india/article71773393.ece",
       "title": "Powai Police arrest man linked to over 28 cyber fraud complaints involving ₹13 lakh across India",
       "source_id": "the_hindu"
+    },
+    "ab1165178629821ad19a6cbb781a9ca812e5d967554545777e6683c06de1b007": {
+      "timestamp": "2026-12-04T00:23:06.539829+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cmd71zel4e9jo?at_medium=RSS&at_campaign=rss",
+      "title": "திமுகவுடனான உறவு மீண்டும் சீராகுமா? ஸ்டாலின், இந்தியா கூட்டணி குறித்து ராகுல் காந்தி கூறியது என்ன?",
+      "source_id": "bbc_tamil"
     }
   }
 }

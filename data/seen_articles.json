@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T14:07:07.161876+00:00",
-  "count": 874,
+  "last_updated": "2026-12-04T15:26:08.456297+00:00",
+  "count": 875,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5246,6 +5246,12 @@
       "url": "https://www.dinamani.com/trade/2026/Dec/04/india-forex-reserves-drop-to-69939-bn",
       "title": "இந்தியாவின் அந்நியச் செலாவணி கையிருப்பு 69,939 கோடி டாலராக சரிவு!",
       "source_id": "dinamani"
+    },
+    "a080298b880cd49ee93b1a9b888e645c8bf90d718732b4ec18ea47c928b7f461": {
+      "timestamp": "2026-12-04T15:26:08.456279+00:00",
+      "url": "https://www.bbc.com/tamil/articles/c3vg2nqy8rj2o?at_medium=RSS&at_campaign=rss",
+      "title": "திருப்பரங்குன்றம் மலை உச்சியில் அடுத்த சர்ச்சை: கல்லத்தி மரத்தில் பிறை கொடியேற்ற இந்து அமைப்பினர் எதிர்ப்பு",
+      "source_id": "bbc_tamil"
     }
   }
 }

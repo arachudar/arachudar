@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T05:29:59.567497+00:00",
-  "count": 867,
+  "last_updated": "2026-12-04T06:37:47.958395+00:00",
+  "count": 868,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5204,6 +5204,12 @@
       "url": "https://www.thehindu.com/sci-tech/science/former-nasa-contractor-admits-to-stealing-lunar-rover-wheel-and-listing-it-on-facebook-marketplace/article71775882.ece",
       "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it onFacebookMarketplace",
       "source_id": "the_hindu"
+    },
+    "efb58482363daf376e87c777d436670ab163b9c98cfedd40309e43febed4c2b2": {
+      "timestamp": "2026-12-04T06:37:47.958367+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/chief-minister-vijays-road-show-in-tiruvannamalai-people-enthusiastically-welcome-him-as-he-leads-the-way",
+      "title": "திருவண்ணாமலையில் முதல்-அமைச்சர் விஜய் ரோடு ஷோ; வழிநெடுக மக்கள் உற்சாக வரவேற்பு",
+      "source_id": "daily_thanthi"
     }
   }
 }

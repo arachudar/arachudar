@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T10:36:29.912867+00:00",
-  "count": 871,
+  "last_updated": "2026-12-04T11:37:33.543486+00:00",
+  "count": 872,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5227,6 +5227,12 @@
       "timestamp": "2026-12-04T10:36:29.912846+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/engineering-student-online-trade-loss-suicide",
       "title": "ஆன்லைன் வர்த்தகத்தில் பணத்தை இழந்ததால் விரக்தி: கல்லூரி மாணவி எடுத்த விபரீத முடிவு",
+      "source_id": "daily_thanthi"
+    },
+    "08ae9ed9d7dac3c7bc0e182f5c27c2cc701563d9bdfe98e7707d6ee9821c3ffc": {
+      "timestamp": "2026-12-04T11:37:33.543467+00:00",
+      "url": "https://www.dailythanthi.com/news/india/death-count-in-odisha-liquor-tragedy-rises-to-25-over-50-hospitalised",
+      "title": "ஒடிசா: கள்ளச்சாராயம் குடித்து உயிரிழந்தோர் எண்ணிக்கை 25 ஆக உயர்வு",
       "source_id": "daily_thanthi"
     }
   }

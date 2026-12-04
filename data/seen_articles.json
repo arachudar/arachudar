@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T00:23:06.539850+00:00",
-  "count": 864,
+  "last_updated": "2026-12-04T02:54:45.208890+00:00",
+  "count": 865,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5186,6 +5186,12 @@
       "url": "https://www.bbc.com/tamil/articles/cmd71zel4e9jo?at_medium=RSS&at_campaign=rss",
       "title": "திமுகவுடனான உறவு மீண்டும் சீராகுமா? ஸ்டாலின், இந்தியா கூட்டணி குறித்து ராகுல் காந்தி கூறியது என்ன?",
       "source_id": "bbc_tamil"
+    },
+    "2e294939740540689bc2f76dc51d86e0a75e4b18ad277ea978aae0f1a849ed83": {
+      "timestamp": "2026-12-04T02:54:45.208867+00:00",
+      "url": "https://www.vikatan.com/personal-finance/insurance-awareness-program-for-nris",
+      "title": "வெளிநாடு வாழ் இந்தியர்களே... நாளை உங்களுக்கு ஏதாவது நேர்ந்தால், உங்கள் குடும்பத்தின் நிலை என்ன?!",
+      "source_id": "vikatan"
     }
   }
 }

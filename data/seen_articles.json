@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T02:31:46.874006+00:00",
-  "count": 885,
+  "last_updated": "2026-12-05T03:40:49.104522+00:00",
+  "count": 886,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5312,6 +5312,12 @@
       "url": "https://www.bbc.com/tamil/articles/cqn70j8p80pdo?at_medium=RSS&at_campaign=rss",
       "title": "அந்தரங்க புகைப்படம், வீடியோ இணையத்தில் கசிந்தால் அதை உடனே நீக்க முடியுமா? எப்படி, எங்கே புகார் அளிப்பது?",
       "source_id": "bbc_tamil"
+    },
+    "646178cf60876808d6828298a0ab84e772d7ebd08cfab3a72bb08ca9d1e1bec3": {
+      "timestamp": "2026-12-05T03:40:49.104503+00:00",
+      "url": "https://www.vikatan.com/spiritual/tiruvannamalai-maha-deepam-journey-from-hill-base-to-the-deepam-spot",
+      "title": "திருவண்ணாமலையில் ஜொலித்த மகா தீபம் – அடிவாரம் முதல் தீபம் ஏற்றும் இடம் வரை... ஒர் அழகிய பயணம்!",
+      "source_id": "vikatan"
     }
   }
 }

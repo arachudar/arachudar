@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T05:38:45.401046+00:00",
-  "count": 888,
+  "last_updated": "2026-12-05T06:32:46.837335+00:00",
+  "count": 889,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5329,6 +5329,12 @@
       "timestamp": "2026-12-05T05:38:45.401024+00:00",
       "url": "https://www.dailythanthi.com/sports/cricket/south-africa-bangladesh-odi-match-recap",
       "title": "இரண்டு வீரர்கள் விளையாடிய விதம் சிறப்பாக இருந்தது: தென் ஆப்பிரிக்கா கேப்டன்",
+      "source_id": "daily_thanthi"
+    },
+    "4936f358a141a175041a3ad34cc85b3e3c7947feacdb7312d12ee2964fa74915": {
+      "timestamp": "2026-12-05T06:32:46.837314+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/dmk-mla-vasantham-karthikeyan-court-custody-till-18th",
+      "title": "திமுக எம்.எல்.ஏ. வசந்தம் கார்த்திகேயனுக்கு 18ம் தேதி வரை நீதிமன்ற காவல்",
       "source_id": "daily_thanthi"
     }
   }

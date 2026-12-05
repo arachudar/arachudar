@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T23:48:38.918704+00:00",
-  "count": 883,
+  "last_updated": "2026-12-05T01:00:29.303084+00:00",
+  "count": 884,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5300,6 +5300,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/brisk-sales-of-christmas-stars-in-the-thoothukudi-market",
       "title": "தூத்துக்குடி பஜாரில் கிறிஸ்துமஸ் நட்சத்திரங்கள் விற்பனை விறுவிறுப்பு",
       "source_id": "daily_thanthi"
+    },
+    "982ba90dfb787ef99a36028dd2fcceac03065acfcbc33960e5fe3d681e07caf7": {
+      "timestamp": "2026-12-05T01:00:29.303062+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOZE5aTFlCY0lDWWZpd1RtZE5TS1VBc1FPd05lV1BKSjd0d0picTAzY0pWYUxJQkdwTUZhbzVPNVMtUWprQWwwa1gzRHBSUmtUSDhRNERHN1BxQXpkVjVhUGlmTTdoeGFuTnRONk01NjdVS2hRSEwxQmJVT2MzXzFVdlVCMlVhdzFmQmVkZl9aU2lGUDdSUGtGT3lyNnFXT1pkS183SUpmOGx1dndybTljaEdnWDVoQXJnVDg4MGlQel9leGZZSjJWRGlqRmM5Z3BzeVlUTHctbTE5Vk0tVjRoV21UZ1B6elhTYmlpX3pHVUZQdFdvaWNtZWZPS1lkY2VKSmlEaEZKU01UNk1TN3ZiR3Fnb3Y0R2l3TFFmVm01MXNFYXduSHp5TEhRR1lycnI4dlJ2UzAzbTZDbWl6akFPTEFHWG9IMG8?oc=5",
+      "title": "தொகுதி மறுவரையறை மசோதா மாநிலங்களவையிலும் நிறைவேறியது - Viduthalai.in",
+      "source_id": "google_news_tamil"
     }
   }
 }

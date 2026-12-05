@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T14:47:04.057970+00:00",
-  "count": 897,
+  "last_updated": "2026-12-05T15:38:45.497872+00:00",
+  "count": 898,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5384,6 +5384,12 @@
       "url": "https://cinema.vikatan.com/mollywood/kalidas-jayaram-reply-on-negative-comments-about-father-jayaram-tamil",
       "title": "\"அப்பா மொபைல் பயன்படுத்தமாட்டார்; அதனால் அந்த கமெண்ட்கள் அவருக்குத் தெரியாது\" - காளிதாஸ் ஜெயராம்",
       "source_id": "vikatan"
+    },
+    "f2cfce2b523e7ed2b352203e5871b7979f10ea73945917ddd3ba8ae9d90695ca": {
+      "timestamp": "2026-12-05T15:38:45.497847+00:00",
+      "url": "https://www.dailythanthi.com/news/india/bjp-is-attempting-to-establish-an-authoritarian-regime-in-india-kharges-attack",
+      "title": "இந்தியாவில் சர்வாதிகார ஆட்சியை நிறுவ பா.ஜ.க.  முயற்சிக்கிறது: கார்கே தாக்கு",
+      "source_id": "daily_thanthi"
     }
   }
 }

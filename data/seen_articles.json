@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T20:27:49.515377+00:00",
-  "count": 903,
+  "last_updated": "2026-12-05T21:26:30.461840+00:00",
+  "count": 904,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5419,6 +5419,12 @@
       "timestamp": "2026-12-05T20:27:49.515357+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/metro-rail-work-traffic-diversions-in-the-t-nagar-area",
       "title": "மெட்ரோ ரெயில் பணி: தியாகராயநகர் பகுதியில் போக்குவரத்து மாற்றம்..!",
+      "source_id": "daily_thanthi"
+    },
+    "e9723d8882ac8bc6f67735cd983d5b37418ba4381c3b3b4d418557a1a9f785ac": {
+      "timestamp": "2026-12-05T21:26:30.461826+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/constituency-delimitation-bill-is-the-tamil-nadu-legislative-assembly-convening",
+      "title": "தொகுதி மறுவரையறை மசோதா: தமிழக சட்டசபை கூடுகிறதா?",
       "source_id": "daily_thanthi"
     }
   }

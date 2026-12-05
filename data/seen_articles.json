@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T03:40:49.104522+00:00",
-  "count": 886,
+  "last_updated": "2026-12-05T04:39:57.564209+00:00",
+  "count": 887,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5318,6 +5318,12 @@
       "url": "https://www.vikatan.com/spiritual/tiruvannamalai-maha-deepam-journey-from-hill-base-to-the-deepam-spot",
       "title": "திருவண்ணாமலையில் ஜொலித்த மகா தீபம் – அடிவாரம் முதல் தீபம் ஏற்றும் இடம் வரை... ஒர் அழகிய பயணம்!",
       "source_id": "vikatan"
+    },
+    "982fdbeb7afcf0520109edb757d8534856048dfad3e95580d9ec81b7ac929b53": {
+      "timestamp": "2026-12-05T04:39:57.564193+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/vasantham-karthikeyans-arrest-a-blatant-act-of-revenge-by-the-thaweka-government-mk-stalin",
+      "title": "வசந்தம் கார்த்திகேயன் கைது: தவெக அரசின் அப்பட்டமான பழிவாங்கல் நடவடிக்கை - மு.க.ஸ்டாலின் கண்டனம்",
+      "source_id": "daily_thanthi"
     }
   }
 }

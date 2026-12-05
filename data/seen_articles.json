@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T04:39:57.564209+00:00",
-  "count": 887,
+  "last_updated": "2026-12-05T05:38:45.401046+00:00",
+  "count": 888,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5323,6 +5323,12 @@
       "timestamp": "2026-12-05T04:39:57.564193+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/vasantham-karthikeyans-arrest-a-blatant-act-of-revenge-by-the-thaweka-government-mk-stalin",
       "title": "வசந்தம் கார்த்திகேயன் கைது: தவெக அரசின் அப்பட்டமான பழிவாங்கல் நடவடிக்கை - மு.க.ஸ்டாலின் கண்டனம்",
+      "source_id": "daily_thanthi"
+    },
+    "e48edf65902caf466b97181583937d799f7b190f227a9bc86fc1fcead92f542b": {
+      "timestamp": "2026-12-05T05:38:45.401024+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/south-africa-bangladesh-odi-match-recap",
+      "title": "இரண்டு வீரர்கள் விளையாடிய விதம் சிறப்பாக இருந்தது: தென் ஆப்பிரிக்கா கேப்டன்",
       "source_id": "daily_thanthi"
     }
   }

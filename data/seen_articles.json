@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T19:36:29.303801+00:00",
-  "count": 902,
+  "last_updated": "2026-12-05T20:27:49.515377+00:00",
+  "count": 903,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5413,6 +5413,12 @@
       "timestamp": "2026-12-05T19:36:29.303782+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/speed-governors-are-mandatory-in-private-buses-failure-to-comply-will-lead-to-legal-action",
       "title": "தனியார் பேருந்துகளில் வேகக் கட்டுப்பாட்டுக் கருவி கட்டாயம்! - தவறினால் சட்ட நடவடிக்கை..!",
+      "source_id": "daily_thanthi"
+    },
+    "42d9c7030c25eecc40847349efff5e809e7e88fb3e8a9356be09d846b4f8b6a5": {
+      "timestamp": "2026-12-05T20:27:49.515357+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/metro-rail-work-traffic-diversions-in-the-t-nagar-area",
+      "title": "மெட்ரோ ரெயில் பணி: தியாகராயநகர் பகுதியில் போக்குவரத்து மாற்றம்..!",
       "source_id": "daily_thanthi"
     }
   }

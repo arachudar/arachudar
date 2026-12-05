@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T06:32:46.837335+00:00",
-  "count": 889,
+  "last_updated": "2026-12-05T07:53:11.688638+00:00",
+  "count": 890,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5336,6 +5336,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/dmk-mla-vasantham-karthikeyan-court-custody-till-18th",
       "title": "திமுக எம்.எல்.ஏ. வசந்தம் கார்த்திகேயனுக்கு 18ம் தேதி வரை நீதிமன்ற காவல்",
       "source_id": "daily_thanthi"
+    },
+    "7c275190e4d392637a5fc5050d75e03a7db7ad438d5841f2dd7a0b789ae527ee": {
+      "timestamp": "2026-12-05T07:53:11.688621+00:00",
+      "url": "https://www.maalaimalar.com/news/tamilnadu/district-sp-conducts-surprise-inspection-of-explosive-storage-facilities",
+      "title": "நிலக்கோட்டை வெடிமருந்து தொழிற்சாலைகளில் மாவட்ட எஸ்.பி. அதிரடி ஆய்வு",
+      "source_id": "maalai_malar"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T15:38:45.497872+00:00",
-  "count": 898,
+  "last_updated": "2026-12-05T16:29:10.180531+00:00",
+  "count": 899,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5389,6 +5389,12 @@
       "timestamp": "2026-12-05T15:38:45.497847+00:00",
       "url": "https://www.dailythanthi.com/news/india/bjp-is-attempting-to-establish-an-authoritarian-regime-in-india-kharges-attack",
       "title": "இந்தியாவில் சர்வாதிகார ஆட்சியை நிறுவ பா.ஜ.க.  முயற்சிக்கிறது: கார்கே தாக்கு",
+      "source_id": "daily_thanthi"
+    },
+    "99a87f6546c0af6be096e9d9132293154af7f0eb19f4979dbe9caa3a4fc74b91": {
+      "timestamp": "2026-12-05T16:29:10.180503+00:00",
+      "url": "https://www.dailythanthi.com/news/india/winter-session-president-approves-convening-of-both-houses-of-parliament",
+      "title": "குளிர்கால கூட்டத்தொடர்: நாடாளுமன்றத்தின் இரு அவைகளையும் கூட்டுவதற்கு ஜனாதிபதி ஒப்புதல்",
       "source_id": "daily_thanthi"
     }
   }

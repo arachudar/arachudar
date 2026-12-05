@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T22:24:34.405572+00:00",
-  "count": 905,
+  "last_updated": "2026-12-05T23:22:13.470090+00:00",
+  "count": 906,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5432,6 +5432,12 @@
       "url": "https://www.dinamani.com/india/2026/Dec/05/uspekistaannnil-tvikkum-71-intiy-tolllilaallaakll-mnnnit-urimaikll-aannaiym-noottttiis",
       "title": "உஸ்பெகிஸ்தானில் தவிக்கும் 71 இந்திய தொழிலாளா்கள்: மனித உரிமைகள் ஆணையம் நோட்டீஸ்",
       "source_id": "dinamani"
+    },
+    "b90935c8b2d7ba09debcd14a77ad88421d924b4b763d93288d27db35eb4ed25f": {
+      "timestamp": "2026-12-05T23:22:13.470068+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cr894k0d42edo?at_medium=RSS&at_campaign=rss",
+      "title": "வண்டலூரில் புலி காணாமல் போன அடுத்த 12 மணி நேரத்தில் என்ன நடந்தது? 8 முக்கிய விஷயங்கள்",
+      "source_id": "bbc_tamil"
     }
   }
 }

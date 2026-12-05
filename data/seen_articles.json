@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T13:59:34.519861+00:00",
-  "count": 896,
+  "last_updated": "2026-12-05T14:47:04.057970+00:00",
+  "count": 897,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5378,6 +5378,12 @@
       "url": "https://www.bbc.com/tamil/articles/ck9d7njy292qo?at_medium=RSS&at_campaign=rss",
       "title": "காணாமல் போன புலியை தேடும் பணி குறித்து வண்டலூர் பூங்கா நிர்வாகம் புதிய தகவல் - என்ன நடக்கிறது?",
       "source_id": "bbc_tamil"
+    },
+    "1c5e1d7f5c1c5723c2a566fe2a2eb8719f1ba72fee26adf4b72074793c98c47d": {
+      "timestamp": "2026-12-05T14:47:04.057950+00:00",
+      "url": "https://cinema.vikatan.com/mollywood/kalidas-jayaram-reply-on-negative-comments-about-father-jayaram-tamil",
+      "title": "\"அப்பா மொபைல் பயன்படுத்தமாட்டார்; அதனால் அந்த கமெண்ட்கள் அவருக்குத் தெரியாது\" - காளிதாஸ் ஜெயராம்",
+      "source_id": "vikatan"
     }
   }
 }

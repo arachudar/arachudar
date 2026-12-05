@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T09:45:17.071774+00:00",
-  "count": 892,
+  "last_updated": "2026-12-05T10:47:08.640869+00:00",
+  "count": 893,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5353,6 +5353,12 @@
       "timestamp": "2026-12-05T09:45:17.071758+00:00",
       "url": "https://www.dailythanthi.com/news/world/usa-can-finished-iran-president",
       "title": "அமெரிக்கா நினைத்தால் ஈரானை ஒழித்து கட்ட முடியும்: டிரம்ப் மீண்டும் எச்சரிக்கை",
+      "source_id": "daily_thanthi"
+    },
+    "44ebadece30579dcf0a9dd991921f75d7af2cecdd91260cae536a01c241a53c2": {
+      "timestamp": "2026-12-05T10:47:08.640845+00:00",
+      "url": "https://www.dailythanthi.com/news/india/new-facility-for-devotees-at-sabarimala-additional-lighting-at-ayyappa-shrine",
+      "title": "சபரிமலையில் பக்தர்களுக்கு புதிய வசதி: அய்யப்பன் சன்னதியில் கூடுதல் வெளிச்சம்",
       "source_id": "daily_thanthi"
     }
   }

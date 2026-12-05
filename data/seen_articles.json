@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T16:29:10.180531+00:00",
-  "count": 899,
+  "last_updated": "2026-12-05T17:27:54.871299+00:00",
+  "count": 900,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5396,6 +5396,12 @@
       "url": "https://www.dailythanthi.com/news/india/winter-session-president-approves-convening-of-both-houses-of-parliament",
       "title": "குளிர்கால கூட்டத்தொடர்: நாடாளுமன்றத்தின் இரு அவைகளையும் கூட்டுவதற்கு ஜனாதிபதி ஒப்புதல்",
       "source_id": "daily_thanthi"
+    },
+    "7fbe80c95edb6873c920bc94ac8b87eb8efe3efbae0cbb64c501665d7106a029": {
+      "timestamp": "2026-12-05T17:27:54.871274+00:00",
+      "url": "https://www.hindutamil.in/news/sports/number-of-indian-players-participating-in-ipl-auction-statewise",
+      "title": "ஐபிஎல் ஏலத்தில் பங்கேற்கும் இந்திய வீரர்களின் எண்ணிக்கை விவரம்",
+      "source_id": "hindu_tamil"
     }
   }
 }

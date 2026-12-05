@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T17:27:54.871299+00:00",
-  "count": 900,
+  "last_updated": "2026-12-05T18:23:46.960286+00:00",
+  "count": 901,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5402,6 +5402,12 @@
       "url": "https://www.hindutamil.in/news/sports/number-of-indian-players-participating-in-ipl-auction-statewise",
       "title": "ஐபிஎல் ஏலத்தில் பங்கேற்கும் இந்திய வீரர்களின் எண்ணிக்கை விவரம்",
       "source_id": "hindu_tamil"
+    },
+    "b1307ee77d5c47aa51983ffd6c8da0d2f4798372d7936c86df2a326648c4ed50": {
+      "timestamp": "2026-12-05T18:23:46.960263+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/forest-department-intensifies-efforts-to-capture-the-tiger-thermal-sensor-surveys-detect-heat-signals-in-8-to-10-locations",
+      "title": "புலியைப் பிடிக்க வனத்துறையினர் தீவிரம்: தெர்மல் சென்சார் ஆய்வில் 8 முதல் 10 இடங்களில் வெப்ப சிக்னல்கள் பதிவு..!",
+      "source_id": "daily_thanthi"
     }
   }
 }

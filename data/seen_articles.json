@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T21:26:30.461840+00:00",
-  "count": 904,
+  "last_updated": "2026-12-05T22:24:34.405572+00:00",
+  "count": 905,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5426,6 +5426,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/constituency-delimitation-bill-is-the-tamil-nadu-legislative-assembly-convening",
       "title": "தொகுதி மறுவரையறை மசோதா: தமிழக சட்டசபை கூடுகிறதா?",
       "source_id": "daily_thanthi"
+    },
+    "7341e2af0e23eeef4ed7f4fbc33ab4bb9dd1a89e276ac761e62f9a66cac8f1b4": {
+      "timestamp": "2026-12-05T22:24:34.405548+00:00",
+      "url": "https://www.dinamani.com/india/2026/Dec/05/uspekistaannnil-tvikkum-71-intiy-tolllilaallaakll-mnnnit-urimaikll-aannaiym-noottttiis",
+      "title": "உஸ்பெகிஸ்தானில் தவிக்கும் 71 இந்திய தொழிலாளா்கள்: மனித உரிமைகள் ஆணையம் நோட்டீஸ்",
+      "source_id": "dinamani"
     }
   }
 }

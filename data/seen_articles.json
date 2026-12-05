@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T11:44:48.791035+00:00",
-  "count": 894,
+  "last_updated": "2026-12-05T12:49:47.977489+00:00",
+  "count": 895,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5366,6 +5366,12 @@
       "url": "https://www.dailythanthi.com/news/india/will-rudraksha-bring-life-back-to-villages-where-people-have-left-a-new-agricultural-initiative",
       "title": "மக்கள் வெளியேறிய கிராமங்களுக்கு மீண்டும் உயிர் கொடுக்குமா ருத்ராட்சம்? புதிய விவசாய முயற்சி!",
       "source_id": "daily_thanthi"
+    },
+    "b30930ba70fa3cc9c0ced93dc65294a380fd1e9a01dba5808ed21beb5b97ff09": {
+      "timestamp": "2026-12-05T12:49:47.977465+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PMXNGZE9JVVZ3bTlfNms1Wm4wNDhMYmQ4TFl1d0cweURfYTEwY29ZTmVCOWhDUWg4Q09wM0dqNE1Gczh3WkxoeWdmaEpjejZPWFlIWHIwcVVHbDJ30gFiQVVfeXFMTzdyYkxXVS1vRFV4T0lqNnE2a1l5SGNsM0pVYVZseVBlVjhwb1R3U1BRc0YwMUdocGYxUGtvcmdpMm15dk9vN18zemFlRG83QWs5clRaNl96ZVJGZEFXUUZJd2c?oc=5",
+      "title": "வண்டலூரில் இருந்து தப்பிய ஆண் புலி: பொது மக்களுக்கு எச்சரிக்கை - நிலவரம் என்ன? - BBC",
+      "source_id": "google_news_tamil"
     }
   }
 }

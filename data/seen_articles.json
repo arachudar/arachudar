@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T12:49:47.977489+00:00",
-  "count": 895,
+  "last_updated": "2026-12-05T13:59:34.519861+00:00",
+  "count": 896,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5372,6 +5372,12 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PMXNGZE9JVVZ3bTlfNms1Wm4wNDhMYmQ4TFl1d0cweURfYTEwY29ZTmVCOWhDUWg4Q09wM0dqNE1Gczh3WkxoeWdmaEpjejZPWFlIWHIwcVVHbDJ30gFiQVVfeXFMTzdyYkxXVS1vRFV4T0lqNnE2a1l5SGNsM0pVYVZseVBlVjhwb1R3U1BRc0YwMUdocGYxUGtvcmdpMm15dk9vN18zemFlRG83QWs5clRaNl96ZVJGZEFXUUZJd2c?oc=5",
       "title": "வண்டலூரில் இருந்து தப்பிய ஆண் புலி: பொது மக்களுக்கு எச்சரிக்கை - நிலவரம் என்ன? - BBC",
       "source_id": "google_news_tamil"
+    },
+    "1a7967cc7ff2e86d1e41cbb3a2d0f58f0cb0d8994c9dbe9af25a7ca160eaf7ad": {
+      "timestamp": "2026-12-05T13:59:34.519847+00:00",
+      "url": "https://www.bbc.com/tamil/articles/ck9d7njy292qo?at_medium=RSS&at_campaign=rss",
+      "title": "காணாமல் போன புலியை தேடும் பணி குறித்து வண்டலூர் பூங்கா நிர்வாகம் புதிய தகவல் - என்ன நடக்கிறது?",
+      "source_id": "bbc_tamil"
     }
   }
 }

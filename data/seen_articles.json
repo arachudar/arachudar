@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T07:53:11.688638+00:00",
-  "count": 890,
+  "last_updated": "2026-12-05T08:44:28.556208+00:00",
+  "count": 891,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5342,6 +5342,12 @@
       "url": "https://www.maalaimalar.com/news/tamilnadu/district-sp-conducts-surprise-inspection-of-explosive-storage-facilities",
       "title": "நிலக்கோட்டை வெடிமருந்து தொழிற்சாலைகளில் மாவட்ட எஸ்.பி. அதிரடி ஆய்வு",
       "source_id": "maalai_malar"
+    },
+    "54605002a446422bbbf104e7f2b6541d766c6f0a13efa1783d0625a7d6f1173f": {
+      "timestamp": "2026-12-05T08:44:28.556187+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/avengers-doomsday-nears-rs-100-crore-in-pre-sales-in-india",
+      "title": "இந்தியாவில் முன்பதிவிலேயே ரூ.100 கோடியை நெருங்கிய 'அவெஞ்சர்ஸ்: டூம்ஸ்டே'",
+      "source_id": "daily_thanthi"
     }
   }
 }

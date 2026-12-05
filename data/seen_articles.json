@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T08:44:28.556208+00:00",
-  "count": 891,
+  "last_updated": "2026-12-05T09:45:17.071774+00:00",
+  "count": 892,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5347,6 +5347,12 @@
       "timestamp": "2026-12-05T08:44:28.556187+00:00",
       "url": "https://www.dailythanthi.com/cinema/cinemanews/avengers-doomsday-nears-rs-100-crore-in-pre-sales-in-india",
       "title": "இந்தியாவில் முன்பதிவிலேயே ரூ.100 கோடியை நெருங்கிய 'அவெஞ்சர்ஸ்: டூம்ஸ்டே'",
+      "source_id": "daily_thanthi"
+    },
+    "7fca7143915386236e4406b33c5657867390a8b7ac689791ed069595da164ac5": {
+      "timestamp": "2026-12-05T09:45:17.071758+00:00",
+      "url": "https://www.dailythanthi.com/news/world/usa-can-finished-iran-president",
+      "title": "அமெரிக்கா நினைத்தால் ஈரானை ஒழித்து கட்ட முடியும்: டிரம்ப் மீண்டும் எச்சரிக்கை",
       "source_id": "daily_thanthi"
     }
   }

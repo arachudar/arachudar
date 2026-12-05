@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T10:47:08.640869+00:00",
-  "count": 893,
+  "last_updated": "2026-12-05T11:44:48.791035+00:00",
+  "count": 894,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5359,6 +5359,12 @@
       "timestamp": "2026-12-05T10:47:08.640845+00:00",
       "url": "https://www.dailythanthi.com/news/india/new-facility-for-devotees-at-sabarimala-additional-lighting-at-ayyappa-shrine",
       "title": "சபரிமலையில் பக்தர்களுக்கு புதிய வசதி: அய்யப்பன் சன்னதியில் கூடுதல் வெளிச்சம்",
+      "source_id": "daily_thanthi"
+    },
+    "f3b90eebdcbfb9a998ba3d5da47a9c5d5616a5016aa21e443589ad5ecea7613a": {
+      "timestamp": "2026-12-05T11:44:48.791012+00:00",
+      "url": "https://www.dailythanthi.com/news/india/will-rudraksha-bring-life-back-to-villages-where-people-have-left-a-new-agricultural-initiative",
+      "title": "மக்கள் வெளியேறிய கிராமங்களுக்கு மீண்டும் உயிர் கொடுக்குமா ருத்ராட்சம்? புதிய விவசாய முயற்சி!",
       "source_id": "daily_thanthi"
     }
   }

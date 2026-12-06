@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T03:50:37.013858+00:00",
-  "count": 910,
+  "last_updated": "2026-12-06T04:55:57.982296+00:00",
+  "count": 911,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5461,6 +5461,12 @@
       "timestamp": "2026-12-06T03:50:37.013835+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/thoothukudi-2-murder-convicts-sentenced-to-life-imprisonment",
       "title": "தூத்துக்குடி: கொலை வழக்கு குற்றவாளிகள் 2 பேருக்கு ஆயுள் தண்டனை",
+      "source_id": "daily_thanthi"
+    },
+    "14a3656c9fa186c00b5913989ff0c4406b777b67e46796015b4c29a4bfb45f78": {
+      "timestamp": "2026-12-06T04:55:57.982272+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/may-the-fame-of-dr-ambedkar-live-on-chief-minister-vijays-post",
+      "title": "அண்ணல் அம்பேத்கரின் புகழ் நிலைத்தோங்கட்டும்: முதல்-அமைச்சர் விஜய் பதிவு",
       "source_id": "daily_thanthi"
     }
   }

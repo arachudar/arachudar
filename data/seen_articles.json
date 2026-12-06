@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T01:54:43.291937+00:00",
-  "count": 908,
+  "last_updated": "2026-12-06T02:46:20.948731+00:00",
+  "count": 909,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5449,6 +5449,12 @@
       "timestamp": "2026-12-06T01:54:43.291922+00:00",
       "url": "https://www.dailythanthi.com/sports/cricket/vijay-hazare-trophy-vaibhav-surya-bihar-captain",
       "title": "விஜய் ஹசாரே டிராபி: பீகார் அணிக்கு கேப்டனாகும் வைபவ் சூர்யவன்ஷி?",
+      "source_id": "daily_thanthi"
+    },
+    "a05103f86fcb73ba9c06aadeef31f01ab059168d98673205b10d84bb93bd80b0": {
+      "timestamp": "2026-12-06T02:46:20.948709+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/a-saltwater-crocodile-spotted-in-the-sea-near-the-kudankulam-nuclear-power-plant",
+      "title": "கூடங்குளம் அணுமின் நிலையம் அருகே கடலில் தென்பட்ட உப்புநீர் முதலை",
       "source_id": "daily_thanthi"
     }
   }

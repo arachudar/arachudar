@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T15:24:57.505367+00:00",
-  "count": 921,
+  "last_updated": "2026-12-06T16:26:42.144220+00:00",
+  "count": 922,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5528,6 +5528,12 @@
       "url": "https://www.dailythanthi.com/sports/cricket/theyve-got-zero-fear-travis-head-warns-australia-of-jaiswal-gill-and-co-ahead-of-bgt",
       "title": "“அவர்களிடம் பயமே இல்லை” - இந்திய இளம் வீரர்களை பாராட்டிய டிராவிஸ் ஹெட்",
       "source_id": "daily_thanthi"
+    },
+    "8892b8a9668cfbae4ea39c64774c0814a72523ab20daa24cfc576fd0dc193a4f": {
+      "timestamp": "2026-12-06T16:26:42.144198+00:00",
+      "url": "https://www.hindutamil.in/news/cinema/tamil-cinema/makkal-kaavalan-movie-review",
+      "title": "மக்கள் காவலன்: விமர்சனம் - ஆதிக்க எதிர்ப்பு போராட்டமும், ‘அந்த’ ஒரு பெயரும்!",
+      "source_id": "hindu_tamil"
     }
   }
 }

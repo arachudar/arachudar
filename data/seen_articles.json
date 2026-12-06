@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T00:23:11.796098+00:00",
-  "count": 907,
+  "last_updated": "2026-12-06T01:54:43.291937+00:00",
+  "count": 908,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5443,6 +5443,12 @@
       "timestamp": "2026-12-06T00:23:11.796076+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/protect-soil-health-by-using-organic-fertilizers-minister-vinoths-appeal",
       "title": "இயற்கை உரங்களை பயன்படுத்தி மண்வளத்தை பாதுகாக்க வேண்டும் - அமைச்சர் வினோத் வேண்டுகோள்",
+      "source_id": "daily_thanthi"
+    },
+    "c7d9986893966145ccd4d364025e9ccc712a14b2f6154f54bdb037c1bc2f6b84": {
+      "timestamp": "2026-12-06T01:54:43.291922+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/vijay-hazare-trophy-vaibhav-surya-bihar-captain",
+      "title": "விஜய் ஹசாரே டிராபி: பீகார் அணிக்கு கேப்டனாகும் வைபவ் சூர்யவன்ஷி?",
       "source_id": "daily_thanthi"
     }
   }

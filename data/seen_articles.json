@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T20:28:16.765419+00:00",
-  "count": 926,
+  "last_updated": "2026-12-06T21:28:12.872398+00:00",
+  "count": 927,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5558,6 +5558,12 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54OHFBY1lyMkRFTng4aWw0bGkxeUh6RzlLMlp4c0wzc3UzZ0haY3dDQ3JkbG9xalF1Rm9sX0ROUlJQVmZmczdHRjZoTmJRbFlQVURKN2NyUUoxTm960gFiQVVfeXFMUFd5bTgxSXdwSTQxVHNFbGJEZlFOT21TY19iaHFoRFJvWlJraW1QaVRzZ2VuR3BOM0JGck4wckxxVGx0dW9IOFJIVUZwNXBIUTFMOUR3bzE4MVB6NUpMYjY3WHc?oc=5",
       "title": "மோதியின் திருப்பரங்குன்றம் வருகையில் என்ன நடந்தது? ஒரு புகைப்படத் தொகுப்பு - BBC",
       "source_id": "google_news_tamil"
+    },
+    "8127594ed748198af8d3cd077d31b19acd5d160effc9ed14d0fbf5489bb96dff": {
+      "timestamp": "2026-12-06T21:28:12.872381+00:00",
+      "url": "https://www.maalaimalar.com/sports/gukesh-lets-winning-advantage-slip-against-sindarov-falls-further-behind-in-title-race",
+      "title": "சிண்டரோவுக்கு எதிரான ஆட்டத்தில் வெற்றி வாய்ப்பை தவறவிட்ட குகேஷ்: 10-ஆவது ஆட்டமும் டிரா",
+      "source_id": "maalai_malar"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T23:22:13.470090+00:00",
-  "count": 906,
+  "last_updated": "2026-12-06T00:23:11.796098+00:00",
+  "count": 907,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5438,6 +5438,12 @@
       "url": "https://www.bbc.com/tamil/articles/cr894k0d42edo?at_medium=RSS&at_campaign=rss",
       "title": "வண்டலூரில் புலி காணாமல் போன அடுத்த 12 மணி நேரத்தில் என்ன நடந்தது? 8 முக்கிய விஷயங்கள்",
       "source_id": "bbc_tamil"
+    },
+    "06ba539b772700ff3345a4f0b4e154f3e4ba0f59344c855e021ac8261a420c23": {
+      "timestamp": "2026-12-06T00:23:11.796076+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/protect-soil-health-by-using-organic-fertilizers-minister-vinoths-appeal",
+      "title": "இயற்கை உரங்களை பயன்படுத்தி மண்வளத்தை பாதுகாக்க வேண்டும் - அமைச்சர் வினோத் வேண்டுகோள்",
+      "source_id": "daily_thanthi"
     }
   }
 }

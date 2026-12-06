@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T09:10:16.842920+00:00",
-  "count": 915,
+  "last_updated": "2026-12-06T10:11:23.699911+00:00",
+  "count": 916,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5492,6 +5492,12 @@
       "url": "https://www.dailythanthi.com/news/world/vijay-features-on-the-list-of-celebrities-most-searched-for-on-google-globally",
       "title": "உலக அளவில் கூகுளில் அதிகம் தேடப்பட்ட  பிரபலங்கள் பட்டியலில்  இடம் பிடித்த விஜய்",
       "source_id": "daily_thanthi"
+    },
+    "6050292b9f681a5c3b208b6fd0cc8536afac20007a5c41687b1e32f8de06d164": {
+      "timestamp": "2026-12-06T10:11:23.699893+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWm5NUV9IVzh2S1hfZWYwQnY1OUtiWDFWS3NMTUNkOXVUdVNmMm1IV0NPVFk0TXFiTTFhUmM4SjNlTXg3cm8xd0FTaVY1YkZBSGJJNnJVdnZ0RVc0NmRBandNQ0JmSWdDWDNsOUR5NTZ6ZFpSQ0lfV1FiWDI2eFZoVTZ4ZHVCS2V0dXBQcmlzc0Nta09SV2RkSW9oeUFZdDkwUXlHTnhtWEllTVFaUm9jM2lQaXEtOXdhaFRqdzdscEExZw?oc=5",
+      "title": "தொகுதி மறுவரையறை மசோதாவை நிறைவேற்ற பேரவையை கூட்டும் பாஜக ஆளும் மாநிலங்கள் - Hindu Tamil Thisai",
+      "source_id": "google_news_tamil"
     }
   }
 }

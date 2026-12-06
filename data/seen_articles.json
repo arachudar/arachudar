@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T05:52:05.008230+00:00",
-  "count": 912,
+  "last_updated": "2026-12-06T06:56:01.974871+00:00",
+  "count": 913,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5473,6 +5473,12 @@
       "timestamp": "2026-12-06T05:52:05.008213+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/tiruvannamalai-worker-gets-20-years-in-prison-for-raping-minor-girl",
       "title": "திருவண்ணாமலை: சிறுமி பாலியல் பலாத்காரம்; தொழிலாளிக்கு 20 ஆண்டுகள் சிறை",
+      "source_id": "daily_thanthi"
+    },
+    "c0037366864b70f0d42690b1caec2274aa4a1351d8d70204fc755d943ac3f9ec": {
+      "timestamp": "2026-12-06T06:56:01.974848+00:00",
+      "url": "https://www.dailythanthi.com/news/india/people-havent-stopped-eating-biryani-despite-rising-rice-prices-karnataka-ministers-controversial-comment",
+      "title": "அரிசி விலை உயர்ந்தாலும் மக்கள் பிரியாணி சாப்பிடுவதை நிறுத்தவில்லை: கர்நாடக மந்திரி சர்ச்சை கருத்து",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T17:25:57.065435+00:00",
-  "count": 923,
+  "last_updated": "2026-12-06T18:23:01.348392+00:00",
+  "count": 924,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5539,6 +5539,12 @@
       "timestamp": "2026-12-06T17:25:57.065415+00:00",
       "url": "https://www.dailythanthi.com/news/world/no-ballot-papers-or-machines-people-in-the-gambia-cast-their-votes-using-marbles-in-the-presidential-election",
       "title": "வாக்குச்சீட்டு, எந்திரம் கிடையாது: காம்பியா அதிபர் தேர்தலில் கோலிக்குண்டு போட்டு மக்கள் வாக்களிப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "64cf7269c6f0fdce06f64e134a2334e116ff6dfb58653f7c13fbbdd80648779b": {
+      "timestamp": "2026-12-06T18:23:01.348373+00:00",
+      "url": "https://www.dailythanthi.com/news/world/surgery-for-brazilian-president-lula-skin-cancer-growth-removed-from-his-hand",
+      "title": "பிரேசில் அதிபர் லூலாவுக்கு அறுவை சிகிச்சை! கையில் இருந்த தோல் புற்றுநோய் கட்டி அகற்றம்",
       "source_id": "daily_thanthi"
     }
   }

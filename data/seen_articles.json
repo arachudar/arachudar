@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T04:55:57.982296+00:00",
-  "count": 911,
+  "last_updated": "2026-12-06T05:52:05.008230+00:00",
+  "count": 912,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5467,6 +5467,12 @@
       "timestamp": "2026-12-06T04:55:57.982272+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/may-the-fame-of-dr-ambedkar-live-on-chief-minister-vijays-post",
       "title": "அண்ணல் அம்பேத்கரின் புகழ் நிலைத்தோங்கட்டும்: முதல்-அமைச்சர் விஜய் பதிவு",
+      "source_id": "daily_thanthi"
+    },
+    "fc8e015512146ce6e5c1300f350b64de0e8adb2ce864b1e96e348370db9e8ec0": {
+      "timestamp": "2026-12-06T05:52:05.008213+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/tiruvannamalai-worker-gets-20-years-in-prison-for-raping-minor-girl",
+      "title": "திருவண்ணாமலை: சிறுமி பாலியல் பலாத்காரம்; தொழிலாளிக்கு 20 ஆண்டுகள் சிறை",
       "source_id": "daily_thanthi"
     }
   }

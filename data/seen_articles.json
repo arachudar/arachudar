@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T08:14:59.683693+00:00",
-  "count": 914,
+  "last_updated": "2026-12-06T09:10:16.842920+00:00",
+  "count": 915,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5485,6 +5485,12 @@
       "timestamp": "2026-12-06T08:14:59.683672+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/monthly-maintenance-work-power-outage-in-tenkasi-the-day-after-tomorrow-22",
       "title": "மாதாந்திர பராமரிப்பு பணி: தென்காசியில் நாளை மறுநாள் மின்தடை",
+      "source_id": "daily_thanthi"
+    },
+    "c6f2e54ebba9114fec5596a52d82d97ee5556b133547fc8c5c1d23e6ce0db89c": {
+      "timestamp": "2026-12-06T09:10:16.842886+00:00",
+      "url": "https://www.dailythanthi.com/news/world/vijay-features-on-the-list-of-celebrities-most-searched-for-on-google-globally",
+      "title": "உலக அளவில் கூகுளில் அதிகம் தேடப்பட்ட  பிரபலங்கள் பட்டியலில்  இடம் பிடித்த விஜய்",
       "source_id": "daily_thanthi"
     }
   }

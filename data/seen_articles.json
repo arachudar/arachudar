@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T10:11:23.699911+00:00",
-  "count": 916,
+  "last_updated": "2026-12-06T11:09:11.195202+00:00",
+  "count": 917,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5498,6 +5498,12 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWm5NUV9IVzh2S1hfZWYwQnY1OUtiWDFWS3NMTUNkOXVUdVNmMm1IV0NPVFk0TXFiTTFhUmM4SjNlTXg3cm8xd0FTaVY1YkZBSGJJNnJVdnZ0RVc0NmRBandNQ0JmSWdDWDNsOUR5NTZ6ZFpSQ0lfV1FiWDI2eFZoVTZ4ZHVCS2V0dXBQcmlzc0Nta09SV2RkSW9oeUFZdDkwUXlHTnhtWEllTVFaUm9jM2lQaXEtOXdhaFRqdzdscEExZw?oc=5",
       "title": "தொகுதி மறுவரையறை மசோதாவை நிறைவேற்ற பேரவையை கூட்டும் பாஜக ஆளும் மாநிலங்கள் - Hindu Tamil Thisai",
       "source_id": "google_news_tamil"
+    },
+    "3ee224ed4220a3027c3305707b60cafe58c3f5c5ff87edd37cdba7979154782a": {
+      "timestamp": "2026-12-06T11:09:11.195180+00:00",
+      "url": "https://www.bbc.com/tamil/articles/c6qj59xejyrlo?at_medium=RSS&at_campaign=rss",
+      "title": "தொகுதி மறுவரையறையால் வட இந்தியா - தென் இந்தியா அரசியல் சமநிலை மாறுமா? ஒரு பகுப்பாய்வு",
+      "source_id": "bbc_tamil"
     }
   }
 }

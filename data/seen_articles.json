@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T21:28:12.872398+00:00",
-  "count": 927,
+  "last_updated": "2026-12-06T22:26:17.067291+00:00",
+  "count": 928,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5564,6 +5564,12 @@
       "url": "https://www.maalaimalar.com/sports/gukesh-lets-winning-advantage-slip-against-sindarov-falls-further-behind-in-title-race",
       "title": "சிண்டரோவுக்கு எதிரான ஆட்டத்தில் வெற்றி வாய்ப்பை தவறவிட்ட குகேஷ்: 10-ஆவது ஆட்டமும் டிரா",
       "source_id": "maalai_malar"
+    },
+    "355d28ccbdf5177c18188422cf9efb2bc4d98dee59860c608c76734aeff77df8": {
+      "timestamp": "2026-12-06T22:26:17.067274+00:00",
+      "url": "https://www.hindutamil.in/news/tamilnadu/pm-modi-slams-congress-in-thirupparankundram",
+      "title": "“தமிழக எம்.பி.க்கள் எண்ணிக்கையை குறைக்க காங்கிரஸ் விரும்புகிறது” - பிரதமர் மோடி குற்றச்சாட்டு",
+      "source_id": "hindu_tamil"
     }
   }
 }

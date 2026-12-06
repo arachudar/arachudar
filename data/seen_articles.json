@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T11:09:11.195202+00:00",
-  "count": 917,
+  "last_updated": "2026-12-06T12:04:39.047294+00:00",
+  "count": 918,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5504,6 +5504,12 @@
       "url": "https://www.bbc.com/tamil/articles/c6qj59xejyrlo?at_medium=RSS&at_campaign=rss",
       "title": "தொகுதி மறுவரையறையால் வட இந்தியா - தென் இந்தியா அரசியல் சமநிலை மாறுமா? ஒரு பகுப்பாய்வு",
       "source_id": "bbc_tamil"
+    },
+    "a4bb62d856a4f5c536b3bff589c1192e7a8b56a9bb5369897ad9652851294bd3": {
+      "timestamp": "2026-12-06T12:04:39.047273+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/pm-modi-visit-to-tirupparankundram-modi-showers-flowers-from-helicopter-onto-pillar",
+      "title": "பிரதமர் மோடியின் திருப்பரங்குன்ற விசிட்; ஹெலிகாப்டரிலிருந்து தூண் மீது பூக்களைத் தூவும் மோடி",
+      "source_id": "vikatan"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T19:33:47.813767+00:00",
-  "count": 925,
+  "last_updated": "2026-12-06T20:28:16.765419+00:00",
+  "count": 926,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5552,6 +5552,12 @@
       "url": "https://www.dailythanthi.com/news/india/permission-granted-for-sand-mining-in-keralas-rivers-after-10-years",
       "title": "10 ஆண்டுகளுக்கு பிறகு கேரள ஆறுகளில் மணல் அள்ள அனுமதி..!",
       "source_id": "daily_thanthi"
+    },
+    "f0136eb8ecd2fbfb5bed2d1c598b9c0dc4d37586c74ec137e4e7eedb7b863d8c": {
+      "timestamp": "2026-12-06T20:28:16.765406+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54OHFBY1lyMkRFTng4aWw0bGkxeUh6RzlLMlp4c0wzc3UzZ0haY3dDQ3JkbG9xalF1Rm9sX0ROUlJQVmZmczdHRjZoTmJRbFlQVURKN2NyUUoxTm960gFiQVVfeXFMUFd5bTgxSXdwSTQxVHNFbGJEZlFOT21TY19iaHFoRFJvWlJraW1QaVRzZ2VuR3BOM0JGck4wckxxVGx0dW9IOFJIVUZwNXBIUTFMOUR3bzE4MVB6NUpMYjY3WHc?oc=5",
+      "title": "மோதியின் திருப்பரங்குன்றம் வருகையில் என்ன நடந்தது? ஒரு புகைப்படத் தொகுப்பு - BBC",
+      "source_id": "google_news_tamil"
     }
   }
 }

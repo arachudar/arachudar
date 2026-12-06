@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T14:26:07.508040+00:00",
-  "count": 920,
+  "last_updated": "2026-12-06T15:24:57.505367+00:00",
+  "count": 921,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5522,6 +5522,12 @@
       "url": "https://www.vikatan.com/government-and-politics/p-modi-showered-flowers-from-helicopter-onto-pillar-at-tirupparankundram",
       "title": "திருப்பரங்குன்றம்: ஹெலிகாப்டரிலிருந்து மலை தூண் மீது பூக்களைத் தூவிய பிரதமர் மோடி",
       "source_id": "vikatan"
+    },
+    "b2b598e1ca171f82fdc5ca47ce8454628ed65e9df3253e74ab0f95e8f75ee506": {
+      "timestamp": "2026-12-06T15:24:57.505338+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/theyve-got-zero-fear-travis-head-warns-australia-of-jaiswal-gill-and-co-ahead-of-bgt",
+      "title": "“அவர்களிடம் பயமே இல்லை” - இந்திய இளம் வீரர்களை பாராட்டிய டிராவிஸ் ஹெட்",
+      "source_id": "daily_thanthi"
     }
   }
 }

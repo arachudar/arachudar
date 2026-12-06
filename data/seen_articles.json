@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T18:23:01.348392+00:00",
-  "count": 924,
+  "last_updated": "2026-12-06T19:33:47.813767+00:00",
+  "count": 925,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5545,6 +5545,12 @@
       "timestamp": "2026-12-06T18:23:01.348373+00:00",
       "url": "https://www.dailythanthi.com/news/world/surgery-for-brazilian-president-lula-skin-cancer-growth-removed-from-his-hand",
       "title": "பிரேசில் அதிபர் லூலாவுக்கு அறுவை சிகிச்சை! கையில் இருந்த தோல் புற்றுநோய் கட்டி அகற்றம்",
+      "source_id": "daily_thanthi"
+    },
+    "e5a53e673c00b6f4b29bc0daeadfc0ffcea1838cf86adce9c901b68f372b5c70": {
+      "timestamp": "2026-12-06T19:33:47.813733+00:00",
+      "url": "https://www.dailythanthi.com/news/india/permission-granted-for-sand-mining-in-keralas-rivers-after-10-years",
+      "title": "10 ஆண்டுகளுக்கு பிறகு கேரள ஆறுகளில் மணல் அள்ள அனுமதி..!",
       "source_id": "daily_thanthi"
     }
   }

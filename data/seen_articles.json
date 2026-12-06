@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T06:56:01.974871+00:00",
-  "count": 913,
+  "last_updated": "2026-12-06T08:14:59.683693+00:00",
+  "count": 914,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5479,6 +5479,12 @@
       "timestamp": "2026-12-06T06:56:01.974848+00:00",
       "url": "https://www.dailythanthi.com/news/india/people-havent-stopped-eating-biryani-despite-rising-rice-prices-karnataka-ministers-controversial-comment",
       "title": "அரிசி விலை உயர்ந்தாலும் மக்கள் பிரியாணி சாப்பிடுவதை நிறுத்தவில்லை: கர்நாடக மந்திரி சர்ச்சை கருத்து",
+      "source_id": "daily_thanthi"
+    },
+    "e0e700b27c294e13c9b334e230be31bec358582d9185d72819e1cd22a36ae330": {
+      "timestamp": "2026-12-06T08:14:59.683672+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/monthly-maintenance-work-power-outage-in-tenkasi-the-day-after-tomorrow-22",
+      "title": "மாதாந்திர பராமரிப்பு பணி: தென்காசியில் நாளை மறுநாள் மின்தடை",
       "source_id": "daily_thanthi"
     }
   }

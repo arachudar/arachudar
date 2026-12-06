@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T02:46:20.948731+00:00",
-  "count": 909,
+  "last_updated": "2026-12-06T03:50:37.013858+00:00",
+  "count": 910,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5455,6 +5455,12 @@
       "timestamp": "2026-12-06T02:46:20.948709+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/a-saltwater-crocodile-spotted-in-the-sea-near-the-kudankulam-nuclear-power-plant",
       "title": "கூடங்குளம் அணுமின் நிலையம் அருகே கடலில் தென்பட்ட உப்புநீர் முதலை",
+      "source_id": "daily_thanthi"
+    },
+    "385749a44eafdc8e99fd468587e19abe3f2dbb7cf3c9d4b1294e12609853807d": {
+      "timestamp": "2026-12-06T03:50:37.013835+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/thoothukudi-2-murder-convicts-sentenced-to-life-imprisonment",
+      "title": "தூத்துக்குடி: கொலை வழக்கு குற்றவாளிகள் 2 பேருக்கு ஆயுள் தண்டனை",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T13:59:29.425623+00:00",
-  "count": 940,
+  "last_updated": "2026-12-07T15:00:34.060184+00:00",
+  "count": 941,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5642,6 +5642,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/court-verdicts-that-trigger-conflict-over-places-of-worship-a-critique-by-pe-shanmugam",
       "title": "வழிபாட்டுத்தலங்களை முன்வைத்து மோதலை உருவாக்கும் நீதிமன்ற தீர்ப்புகள்: பெ.சண்முகம் விமர்சனம்",
       "source_id": "daily_thanthi"
+    },
+    "21f713538e50234a12d5ea38d5a31b9e882b2bf0380d90dbd794b5f0eb774b6d": {
+      "timestamp": "2026-12-07T15:00:34.060160+00:00",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/established-arts-and-science-colleges-make-a-case-for-policy-intervention-to-transition-into-brownfield-universities/article71787559.ece",
+      "title": "Established arts and science colleges make a case for policy-intervention to transition into Brownfield universities",
+      "source_id": "the_hindu"
     }
   }
 }

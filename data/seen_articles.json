@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T18:35:02.073656+00:00",
-  "count": 944,
+  "last_updated": "2026-12-07T20:09:48.810641+00:00",
+  "count": 945,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5665,6 +5665,12 @@
       "timestamp": "2026-12-07T18:35:02.073632+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/feed-shortage-for-cattle-in-kerala-hay-being-sent-from-theni",
       "title": "கேரளாவில் கால்நடைகளுக்கு தீவனப்பற்றாக்குறை: தேனியில் இருந்து அனுப்பப்படும் வைக்கோல்",
+      "source_id": "daily_thanthi"
+    },
+    "91f66e5e13ebe5fd12fce70461d291bc3f4a9b8489a2150235cac92e98773e0e": {
+      "timestamp": "2026-12-07T20:09:48.810620+00:00",
+      "url": "https://www.dailythanthi.com/news/india/the-cruelty-inflicted-on-a-mouthless-animal-youths-throw-a-dog-into-a-burning-tandoor-oven",
+      "title": "வாயில்லா ஜீவனுக்கு நேர்ந்த கொடூரம்; எரியும் தந்தூரி அடுப்பில் நாயை வீசிய இளைஞர்கள்",
       "source_id": "daily_thanthi"
     }
   }

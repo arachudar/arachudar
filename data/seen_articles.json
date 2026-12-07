@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T12:22:54.887496+00:00",
-  "count": 939,
+  "last_updated": "2026-12-07T13:59:29.425623+00:00",
+  "count": 940,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5636,6 +5636,12 @@
       "url": "https://www.vikatan.com/government-and-politics/manikkam-tagore-about-dhayanidhi-maran-illegal-telephone-exchange-case",
       "title": "தயாநிதி மாறன் வழக்கு: ``இன்று உச்ச நீதிமன்றம்  அம்பலப்படுத்திவிட்டது\" - மாணிக்கம் தாகூர் தாக்கு",
       "source_id": "vikatan"
+    },
+    "bd7fb0e54df0266a5b69d713ae4dede983cb717073aa193a7d7d9616c779262a": {
+      "timestamp": "2026-12-07T13:59:29.425600+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/court-verdicts-that-trigger-conflict-over-places-of-worship-a-critique-by-pe-shanmugam",
+      "title": "வழிபாட்டுத்தலங்களை முன்வைத்து மோதலை உருவாக்கும் நீதிமன்ற தீர்ப்புகள்: பெ.சண்முகம் விமர்சனம்",
+      "source_id": "daily_thanthi"
     }
   }
 }

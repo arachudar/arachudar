@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T05:17:46.999123+00:00",
-  "count": 934,
+  "last_updated": "2026-12-07T06:41:00.193533+00:00",
+  "count": 935,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5605,6 +5605,12 @@
       "timestamp": "2026-12-07T05:17:46.999102+00:00",
       "url": "https://www.dailythanthi.com/videos/tamil-nadu-politics-political-parties-strengthen-their-it-wings",
       "title": "ஐ.டி. விங்க்கை பலப்படுத்தும் அரசியல் கட்சிகள்",
+      "source_id": "daily_thanthi"
+    },
+    "4989374cca6eca53465413dd7f809d5c7c64ca58db959fe02e5e3b1c3824bf18": {
+      "timestamp": "2026-12-07T06:41:00.193484+00:00",
+      "url": "https://www.dailythanthi.com/news/world/women-in-iran-can-now-get-driving-licenses",
+      "title": "ஈரானில் பெண்களும் இனி ஓட்டுநர் உரிமம் பெறலாம்!",
       "source_id": "daily_thanthi"
     }
   }

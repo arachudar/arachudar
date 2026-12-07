@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T08:33:51.199566+00:00",
-  "count": 936,
+  "last_updated": "2026-12-07T09:55:51.840770+00:00",
+  "count": 937,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5618,6 +5618,12 @@
       "url": "https://www.dailythanthi.com/news/india/india-has-made-tremendous-progress-in-the-cryogenic-sector-isro-chairman-narayanans-speech",
       "title": "‘கிரையோஜெனிக் துறையில் இந்தியா அபார வளர்ச்சி’ - இஸ்ரோ தலைவர் நாராயணன் பேச்சு",
       "source_id": "daily_thanthi"
+    },
+    "07c36591d0d899a4dad715b5ba4fa0f3bbd2b84c0215b39d076b9475b37ff9de": {
+      "timestamp": "2026-12-07T09:55:51.840756+00:00",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-to-roll-out-digital-address-system-digi-door-linked-to-google-maps-for-precise-house-locations-services/article71786313.ece",
+      "title": "Keralam to roll out digital address system ‘Digi Door’ linked to Google Maps for precise house locations, services",
+      "source_id": "the_hindu"
     }
   }
 }

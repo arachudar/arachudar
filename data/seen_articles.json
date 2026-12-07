@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T15:00:34.060184+00:00",
-  "count": 941,
+  "last_updated": "2026-12-07T16:07:01.880050+00:00",
+  "count": 942,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5648,6 +5648,12 @@
       "url": "https://www.thehindu.com/news/cities/Coimbatore/established-arts-and-science-colleges-make-a-case-for-policy-intervention-to-transition-into-brownfield-universities/article71787559.ece",
       "title": "Established arts and science colleges make a case for policy-intervention to transition into Brownfield universities",
       "source_id": "the_hindu"
+    },
+    "e8766e8f4ede8e22b778a9c3823dafd2d84076ba79926d2a52cd58268a45ef61": {
+      "timestamp": "2026-12-07T16:07:01.880031+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/dog-bites-student-who-left-after-night-shift-police-register-case-against-car-driver",
+      "title": "இரவு பணி முடிந்து சென்ற மாணவியை கடித்த நாய்: கார் டிரைவர் மீது போலீசார் வழக்குப்பதிவு",
+      "source_id": "daily_thanthi"
     }
   }
 }

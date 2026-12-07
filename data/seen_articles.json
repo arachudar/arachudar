@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T00:23:56.736503+00:00",
-  "count": 930,
+  "last_updated": "2026-12-07T01:59:16.675882+00:00",
+  "count": 931,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5582,6 +5582,12 @@
       "url": "https://www.dailythanthi.com/news/india/separated-by-an-accident-pet-dog-tracks-down-its-owner-using-its-sense-of-smell",
       "title": "விபத்தில் பிரிந்த பாசம்: மோப்ப சக்தியால் எஜமானரை தேடி வந்த வளர்ப்பு நாய்",
       "source_id": "daily_thanthi"
+    },
+    "78d5878cdd38fb650c212f1da30523156413b7b8d1a977a4e6b98c262cc964d2": {
+      "timestamp": "2026-12-07T01:59:16.675857+00:00",
+      "url": "https://www.dinamani.com/sports/cricket/2026/Dec/06/womens-t20-series-against-england-a-india-completes-a-3-0-whitewash",
+      "title": "இங்கிலாந்து ஏ-க்கு எதிரான மகளிா் டி20 தொடர்: 3-0 என ஒயிட் வாஷ் செய்தது இந்தியா!",
+      "source_id": "dinamani"
     }
   }
 }

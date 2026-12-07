@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T16:07:01.880050+00:00",
-  "count": 942,
+  "last_updated": "2026-12-07T17:22:06.742702+00:00",
+  "count": 943,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5654,6 +5654,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/dog-bites-student-who-left-after-night-shift-police-register-case-against-car-driver",
       "title": "இரவு பணி முடிந்து சென்ற மாணவியை கடித்த நாய்: கார் டிரைவர் மீது போலீசார் வழக்குப்பதிவு",
       "source_id": "daily_thanthi"
+    },
+    "ed0b3d4b67f1225e4b37583d4d35deb2b00a2d92f3c4b7716dd231d1c34ace7a": {
+      "timestamp": "2026-12-07T17:22:06.742678+00:00",
+      "url": "https://tamil.asianetnews.com/gallery/cinema/celebrity-couples-who-became-parents-in-2026-deepika-ranveer-to-atlee-priya-0f7gf6z",
+      "title": "Year Ender 2026 : தீபிகா-ரன்வீர் முதல் அட்லீ-பிரியா வரை... 2026-ல் பெற்றோரான பிரபல ஜோடிகள்!",
+      "source_id": "asianet_tamil"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T21:17:07.748200+00:00",
-  "count": 946,
+  "last_updated": "2026-12-07T22:24:01.109724+00:00",
+  "count": 947,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5678,6 +5678,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/will-mettupalayam-nellai-train-be-extended-passenger-expectations",
       "title": "மேட்டுப்பாளையம்-நெல்லை ரெயில் நீட்டிக்கப்படுமா? - பயணிகள் எதிர்பார்ப்பு",
       "source_id": "daily_thanthi"
+    },
+    "e06e7d620507a5916b70c502d5b349880046941cbcd06e31272b532995d3ec74": {
+      "timestamp": "2026-12-07T22:24:01.109704+00:00",
+      "url": "https://www.dinamani.com/newdelhi/2026/Dec/07/appeal-against-brij-bhushans-discharge-arguments-on-behalf-of-the-4-female-wrestlers-concluded-in-the-case",
+      "title": "பிரிஜ் பூஷண் விடுதலைக்கு எதிரான மேல்முறையீடு வழக்கில் 4 வீராங்கனைகள் தரப்பு வாதம் நிறைவு",
+      "source_id": "dinamani"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T11:02:45.789274+00:00",
-  "count": 938,
+  "last_updated": "2026-12-07T12:22:54.887496+00:00",
+  "count": 939,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5630,6 +5630,12 @@
       "url": "https://www.bbc.com/tamil/articles/cwrkg1mjjexjo?at_medium=RSS&at_campaign=rss",
       "title": "பாபர் மசூதி இடிப்பு நினைவு நாளில் திருப்பரங்குன்றம் வந்த மோதி - தமிழக அரசியலில் பாஜக 'புதிய வாய்ப்பை' காண்கிறதா?",
       "source_id": "bbc_tamil"
+    },
+    "28902e93ffc1fa042e78e0e5023d5f6c2ee9068a34563f16ee35d5111c7fdd64": {
+      "timestamp": "2026-12-07T12:22:54.887479+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/manikkam-tagore-about-dhayanidhi-maran-illegal-telephone-exchange-case",
+      "title": "தயாநிதி மாறன் வழக்கு: ``இன்று உச்ச நீதிமன்றம்  அம்பலப்படுத்திவிட்டது\" - மாணிக்கம் தாகூர் தாக்கு",
+      "source_id": "vikatan"
     }
   }
 }

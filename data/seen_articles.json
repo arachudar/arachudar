@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T23:24:11.922025+00:00",
-  "count": 929,
+  "last_updated": "2026-12-07T00:23:56.736503+00:00",
+  "count": 930,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5575,6 +5575,12 @@
       "timestamp": "2026-12-06T23:24:11.922006+00:00",
       "url": "https://www.dailythanthi.com/others/thalayangam/bills-passed-no-to-gerrymandering",
       "title": "மசோதாக்கள் நிறைவேறின; ஜெர்ரிமாண்டரிங் வேண்டாம்",
+      "source_id": "daily_thanthi"
+    },
+    "b7a3876941001d02dd33899947b105c4975df2ecb6849ec2a7a71991ac203e6d": {
+      "timestamp": "2026-12-07T00:23:56.736483+00:00",
+      "url": "https://www.dailythanthi.com/news/india/separated-by-an-accident-pet-dog-tracks-down-its-owner-using-its-sense-of-smell",
+      "title": "விபத்தில் பிரிந்த பாசம்: மோப்ப சக்தியால் எஜமானரை தேடி வந்த வளர்ப்பு நாய்",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T09:55:51.840770+00:00",
-  "count": 937,
+  "last_updated": "2026-12-07T11:02:45.789274+00:00",
+  "count": 938,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5624,6 +5624,12 @@
       "url": "https://www.thehindu.com/news/national/kerala/keralam-to-roll-out-digital-address-system-digi-door-linked-to-google-maps-for-precise-house-locations-services/article71786313.ece",
       "title": "Keralam to roll out digital address system ‘Digi Door’ linked to Google Maps for precise house locations, services",
       "source_id": "the_hindu"
+    },
+    "581530aa36cc458de3619f72d5809daeff7e4c5a33f94b510707df5f2475b068": {
+      "timestamp": "2026-12-07T11:02:45.789257+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cwrkg1mjjexjo?at_medium=RSS&at_campaign=rss",
+      "title": "பாபர் மசூதி இடிப்பு நினைவு நாளில் திருப்பரங்குன்றம் வந்த மோதி - தமிழக அரசியலில் பாஜக 'புதிய வாய்ப்பை' காண்கிறதா?",
+      "source_id": "bbc_tamil"
     }
   }
 }

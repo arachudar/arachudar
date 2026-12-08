@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T11:57:54.420430+00:00",
-  "count": 959,
+  "last_updated": "2026-12-08T13:08:15.717183+00:00",
+  "count": 960,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5756,6 +5756,12 @@
       "url": "https://www.bbc.com/tamil/articles/c3j4r07k09wno?at_medium=RSS&at_campaign=rss",
       "title": "கமாண்டோ வீரர்கள் வருகை: புலியை சுட்டுப் பிடிக்க உயர் நீதிமன்றம் தடை - நான்காவது நாளில் என்ன நடக்கிறது?",
       "source_id": "bbc_tamil"
+    },
+    "c1ecfcffedd6dc52ea699a9f2727b635ca0e97ff60ad879e8a5d428eff24febd": {
+      "timestamp": "2026-12-08T13:08:15.717163+00:00",
+      "url": "https://www.vikatan.com/health/solutions-for-children-who-refuse-to-wake-up-early",
+      "title": "காலையில் எழும்ப அடம் பிடிக்கும் குழந்தை... காரணம் இதுவாகவும் இருக்கலாம்!",
+      "source_id": "vikatan"
     }
   }
 }

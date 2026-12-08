@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T21:46:33.265962+00:00",
-  "count": 968,
+  "last_updated": "2026-12-08T22:49:31.864008+00:00",
+  "count": 969,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5810,6 +5810,12 @@
       "url": "https://www.dinamani.com/newdelhi/2026/Dec/08/surgery-performed-on-a-patientbrought-by-flight-from-thailandfor-a-rare-fungal-infection",
       "title": "தாய்லாந்தில் இருந்து விமானத்தில் கொண்டு வரப்பட்ட நோயாளிக்கு அரிய பூஞ்சைத் தொற்று அறுவை சிகிச்சை",
       "source_id": "dinamani"
+    },
+    "c3b3c77242f9f7323481507c81126b2b98e31b941087e08f4ac422f55c81d1f4": {
+      "timestamp": "2026-12-08T22:49:31.863967+00:00",
+      "url": "https://www.maalaimalar.com/sports/sindarov-crushes-gukesh-in-game-12-moves-within-a-draw-of-world-championship-crown",
+      "title": "உலக சாம்பியன் பட்டத்தை நெருங்கிய சிண்டரோவ்: 12-ஆவது ஆட்டத்தில் குகேஷை வீழ்த்தி வெற்றி",
+      "source_id": "maalai_malar"
     }
   }
 }

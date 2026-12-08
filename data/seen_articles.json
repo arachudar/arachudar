@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T18:51:08.936937+00:00",
-  "count": 965,
+  "last_updated": "2026-12-08T19:59:20.573699+00:00",
+  "count": 966,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5791,6 +5791,12 @@
       "timestamp": "2026-12-08T18:51:08.936914+00:00",
       "url": "https://www.dailythanthi.com/news/india/khushbu-gupta-is-the-first-woman-officer-to-command-a-helicopter-squadron",
       "title": "ஹெலிகாப்டர் படைப்பிரிவுக்கு தலைமை தாங்கும் முதல் பெண் அதிகாரி குஷ்பு குப்தா",
+      "source_id": "daily_thanthi"
+    },
+    "ee1a73b92755a2b87ace1dcc8d08c1e74c582e3f65fda882d101b0171dfb5c2a": {
+      "timestamp": "2026-12-08T19:59:20.573675+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/government-buses-plying-on-the-coonoor-mettupalayam-mountain-road",
+      "title": "குன்னூர்-மேட்டுப்பாளையம் மலைப்பாதையில் அரசு பஸ்கள் இயக்கம்",
       "source_id": "daily_thanthi"
     }
   }

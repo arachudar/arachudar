@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T17:50:30.149754+00:00",
-  "count": 964,
+  "last_updated": "2026-12-08T18:51:08.936937+00:00",
+  "count": 965,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5786,6 +5786,12 @@
       "url": "https://www.dinamani.com/galleries/photo-cinema/2026/Dec/08/black-knight-boys-at-the-shoot",
       "title": "படப்பிடிப்பில் ப்ளாக் நைட் பாய்ஸ் - புகைப்படங்கள்",
       "source_id": "dinamani"
+    },
+    "34b1f2f372d89c2e60903559ad1c647023e02a8c5dad46b0a2d803959dd41375": {
+      "timestamp": "2026-12-08T18:51:08.936914+00:00",
+      "url": "https://www.dailythanthi.com/news/india/khushbu-gupta-is-the-first-woman-officer-to-command-a-helicopter-squadron",
+      "title": "ஹெலிகாப்டர் படைப்பிரிவுக்கு தலைமை தாங்கும் முதல் பெண் அதிகாரி குஷ்பு குப்தா",
+      "source_id": "daily_thanthi"
     }
   }
 }

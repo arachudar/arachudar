@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T19:59:20.573699+00:00",
-  "count": 966,
+  "last_updated": "2026-12-08T20:51:41.132530+00:00",
+  "count": 967,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5797,6 +5797,12 @@
       "timestamp": "2026-12-08T19:59:20.573675+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/government-buses-plying-on-the-coonoor-mettupalayam-mountain-road",
       "title": "குன்னூர்-மேட்டுப்பாளையம் மலைப்பாதையில் அரசு பஸ்கள் இயக்கம்",
+      "source_id": "daily_thanthi"
+    },
+    "0139ecb6548d615d5fab183c570eff5e1b0106767f2e69bf72e907a91b4990e8": {
+      "timestamp": "2026-12-08T20:51:41.132502+00:00",
+      "url": "https://www.dailythanthi.com/news/india/central-government-approves-rs-240-crore-allocation-for-tamil-nadu-to-modernize-vocational-training-institutes",
+      "title": "தொழிற்பயிற்சி நிலையங்களை நவீனப்படுத்த தமிழ்நாட்டிற்கு ரூ.240 கோடி ஒதுக்கீடு- மத்திய அரசு ஒப்புதல்",
       "source_id": "daily_thanthi"
     }
   }

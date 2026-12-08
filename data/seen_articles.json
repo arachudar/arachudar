@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T10:58:30.281798+00:00",
-  "count": 958,
+  "last_updated": "2026-12-08T11:57:54.420430+00:00",
+  "count": 959,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5750,6 +5750,12 @@
       "url": "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece",
       "title": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
       "source_id": "the_hindu"
+    },
+    "311a2b6ecbe619e019675d9d98beb4ef0e42eafd562793ed5c2164c48542710e": {
+      "timestamp": "2026-12-08T11:57:54.420411+00:00",
+      "url": "https://www.bbc.com/tamil/articles/c3j4r07k09wno?at_medium=RSS&at_campaign=rss",
+      "title": "கமாண்டோ வீரர்கள் வருகை: புலியை சுட்டுப் பிடிக்க உயர் நீதிமன்றம் தடை - நான்காவது நாளில் என்ன நடக்கிறது?",
+      "source_id": "bbc_tamil"
     }
   }
 }

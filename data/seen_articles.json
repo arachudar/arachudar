@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T00:29:23.375863+00:00",
-  "count": 949,
+  "last_updated": "2026-12-08T01:58:38.880401+00:00",
+  "count": 950,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5696,6 +5696,12 @@
       "url": "https://www.maalaimalar.com/cinema/cinemanews/kannada-actor-sudeeps-remarks-on-entering-politics-trigger-speculations",
       "title": "அரசியலுக்கு வருவீர்களா? சின்னத்திரை நடிகரின் கேள்விக்கு சுதீப் அளித்த பதில்",
       "source_id": "maalai_malar"
+    },
+    "d24cca8fdbceb67f7cb76a8e39e375dad36ae5429b33177c0e8b53b5e11f7b18": {
+      "timestamp": "2026-12-08T01:58:38.880386+00:00",
+      "url": "https://www.dinamani.com/trade/2026/Dec/08/ipos-of-9-companies-to-be-launched-this-week-plan-to-raise-rs-10248-crore",
+      "title": "நடப்பு வாரத்தில் 9 நிறுவனங்களின் ஐபிஓ வெளியீடு: ரூ. 10,248 கோடி திரட்ட திட்டம்",
+      "source_id": "dinamani"
     }
   }
 }

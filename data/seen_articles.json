@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T10:00:15.824724+00:00",
-  "count": 957,
+  "last_updated": "2026-12-08T10:58:30.281798+00:00",
+  "count": 958,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5744,6 +5744,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/tamil-nadu-on-track-to-become-a-15-trillion-dollar-economy-minister-keerthana-informs",
       "title": "”1.5 டிரில்லியன் டாலர் பொருளாதாரமாக மாறும் பாதையில் தமிழகம்..” - அமைச்சர் கீர்த்தனா தகவல்",
       "source_id": "daily_thanthi"
+    },
+    "d437a51f281591f09d6092c287770e922d32fe1704df3d433438b3cf41ba86de": {
+      "timestamp": "2026-12-08T10:58:30.281780+00:00",
+      "url": "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece",
+      "title": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
+      "source_id": "the_hindu"
     }
   }
 }

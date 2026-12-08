@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T04:57:58.516127+00:00",
-  "count": 953,
+  "last_updated": "2026-12-08T05:56:47.797897+00:00",
+  "count": 954,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5719,6 +5719,12 @@
       "timestamp": "2026-12-08T04:57:58.516104+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/buses-to-operate-on-a-diversion-route-on-vandalur-kelambakkam-road",
       "title": "வண்டலூர் - கேளம்பாக்கம் சாலையில் மாற்றுப்பாதையில் பேருந்துகள் இயக்கம்",
+      "source_id": "daily_thanthi"
+    },
+    "e44e91af45d4cf853446fe8974e20c6317f7aa3d7ae3785aa543ec7eae488975": {
+      "timestamp": "2026-12-08T05:56:47.797882+00:00",
+      "url": "https://www.dailythanthi.com/news/world/michael-jacksons-jacket-was-auctioned-do-you-know-how-much-it-cost",
+      "title": "ஏலத்தில் விடப்பட்ட மைக்கேல் ஜாக்சனின் ஜாக்கெட்; எவ்வளவு விலை போனது தெரியுமா..?",
       "source_id": "daily_thanthi"
     }
   }

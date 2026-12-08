@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T16:43:42.969361+00:00",
-  "count": 963,
+  "last_updated": "2026-12-08T17:50:30.149754+00:00",
+  "count": 964,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5780,6 +5780,12 @@
       "url": "https://www.hindutamil.in/news/sports/fifa-u17-world-cup-spain-senegal-italy-france-to-play-in-semifinals",
       "title": "FIFA U-17 World Cup: அரை இறுதியில் ஸ்பெயின் - செனகல், இத்தாலி - பிரான்ஸ் பலப்பரீட்சை",
       "source_id": "hindu_tamil"
+    },
+    "9fb73ee95d1fceed4e9f36cffcedae842adea306ebd62335687014a687faf059": {
+      "timestamp": "2026-12-08T17:50:30.149736+00:00",
+      "url": "https://www.dinamani.com/galleries/photo-cinema/2026/Dec/08/black-knight-boys-at-the-shoot",
+      "title": "படப்பிடிப்பில் ப்ளாக் நைட் பாய்ஸ் - புகைப்படங்கள்",
+      "source_id": "dinamani"
     }
   }
 }

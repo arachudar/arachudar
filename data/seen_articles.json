@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T22:49:31.864008+00:00",
-  "count": 969,
+  "last_updated": "2026-12-08T23:51:20.491986+00:00",
+  "count": 970,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5816,6 +5816,12 @@
       "url": "https://www.maalaimalar.com/sports/sindarov-crushes-gukesh-in-game-12-moves-within-a-draw-of-world-championship-crown",
       "title": "உலக சாம்பியன் பட்டத்தை நெருங்கிய சிண்டரோவ்: 12-ஆவது ஆட்டத்தில் குகேஷை வீழ்த்தி வெற்றி",
       "source_id": "maalai_malar"
+    },
+    "871495aed8ad4b296086efbb4707229e3822c224a92e5962d2e0563a661b7cb1": {
+      "timestamp": "2026-12-08T23:51:20.491963+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/uncaught-tiger-schools-and-colleges-in-vandalur-are-closed-today",
+      "title": "சிக்காத புலி.. வண்டலூரில் பள்ளி, கல்லூரிகளுக்கு இன்று விடுமுறை",
+      "source_id": "daily_thanthi"
     }
   }
 }

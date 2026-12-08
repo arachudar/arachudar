@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T15:40:06.092368+00:00",
-  "count": 962,
+  "last_updated": "2026-12-08T16:43:42.969361+00:00",
+  "count": 963,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5774,6 +5774,12 @@
       "url": "https://www.dailythanthi.com/sports/cricket/ayush-mhatre-picking-himself-up-again-with-a-little-help-from-sachin-and-dhoni",
       "title": "சச்சின் கொடுத்த ஊக்கம்... தோனி கற்றுக்கொடுத்த பாடம் - கம்பேக் கொடுக்க துடிக்கும் ஆயுஷ் மாத்ரே",
       "source_id": "daily_thanthi"
+    },
+    "bfc18a0a87a167afc4191a36cf5e6febd553a2a8ecc8c8dd3683dda2cb05d52f": {
+      "timestamp": "2026-12-08T16:43:42.969341+00:00",
+      "url": "https://www.hindutamil.in/news/sports/fifa-u17-world-cup-spain-senegal-italy-france-to-play-in-semifinals",
+      "title": "FIFA U-17 World Cup: அரை இறுதியில் ஸ்பெயின் - செனகல், இத்தாலி - பிரான்ஸ் பலப்பரீட்சை",
+      "source_id": "hindu_tamil"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T07:03:53.583288+00:00",
-  "count": 955,
+  "last_updated": "2026-12-08T08:41:06.541353+00:00",
+  "count": 956,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5731,6 +5731,12 @@
       "timestamp": "2026-12-08T07:03:53.583274+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/government-should-not-grant-permission-for-nagapattinam-green-ammonia-plant-project-sdpi-insists",
       "title": "நாகப்பட்டினம் பசுமை அமோனியா ஆலைத் திட்டத்திற்கு அரசு அனுமதி வழங்க கூடாது: எஸ்.டி.பி.ஐ. வலியுறுத்தல்",
+      "source_id": "daily_thanthi"
+    },
+    "91102b64661fa8f9c3c33de80808d3ebc5cb22ecac445596be024e067a203c6b": {
+      "timestamp": "2026-12-08T08:41:06.541334+00:00",
+      "url": "https://www.dailythanthi.com/business/nifty-rises-in-indian-stock-market-dec-8-2026",
+      "title": "இந்திய பங்குச்சந்தையில் நிப்டி ஏற்றம்: இன்றைய நிலவரம்",
       "source_id": "daily_thanthi"
     }
   }

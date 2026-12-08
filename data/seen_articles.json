@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T05:56:47.797897+00:00",
-  "count": 954,
+  "last_updated": "2026-12-08T07:03:53.583288+00:00",
+  "count": 955,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5725,6 +5725,12 @@
       "timestamp": "2026-12-08T05:56:47.797882+00:00",
       "url": "https://www.dailythanthi.com/news/world/michael-jacksons-jacket-was-auctioned-do-you-know-how-much-it-cost",
       "title": "ஏலத்தில் விடப்பட்ட மைக்கேல் ஜாக்சனின் ஜாக்கெட்; எவ்வளவு விலை போனது தெரியுமா..?",
+      "source_id": "daily_thanthi"
+    },
+    "39d0f08932032bc85ffa4b74e94340e093fac9b372d1f8dd6e3806f70bea0697": {
+      "timestamp": "2026-12-08T07:03:53.583274+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/government-should-not-grant-permission-for-nagapattinam-green-ammonia-plant-project-sdpi-insists",
+      "title": "நாகப்பட்டினம் பசுமை அமோனியா ஆலைத் திட்டத்திற்கு அரசு அனுமதி வழங்க கூடாது: எஸ்.டி.பி.ஐ. வலியுறுத்தல்",
       "source_id": "daily_thanthi"
     }
   }

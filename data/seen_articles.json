@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T08:41:06.541353+00:00",
-  "count": 956,
+  "last_updated": "2026-12-08T10:00:15.824724+00:00",
+  "count": 957,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5737,6 +5737,12 @@
       "timestamp": "2026-12-08T08:41:06.541334+00:00",
       "url": "https://www.dailythanthi.com/business/nifty-rises-in-indian-stock-market-dec-8-2026",
       "title": "இந்திய பங்குச்சந்தையில் நிப்டி ஏற்றம்: இன்றைய நிலவரம்",
+      "source_id": "daily_thanthi"
+    },
+    "3c6f7290e4a017e7f2537bb723215ff9bdefaf2f16706882412cfa0dc5a47ea1": {
+      "timestamp": "2026-12-08T10:00:15.824696+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/tamil-nadu-on-track-to-become-a-15-trillion-dollar-economy-minister-keerthana-informs",
+      "title": "”1.5 டிரில்லியன் டாலர் பொருளாதாரமாக மாறும் பாதையில் தமிழகம்..” - அமைச்சர் கீர்த்தனா தகவல்",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T03:54:35.658009+00:00",
-  "count": 952,
+  "last_updated": "2026-12-08T04:57:58.516127+00:00",
+  "count": 953,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5713,6 +5713,12 @@
       "timestamp": "2026-12-08T03:54:35.657980+00:00",
       "url": "https://www.dailythanthi.com/sports/cricket/south-africa-beats-bangladesh-final-odi",
       "title": "கடைசி ஒருநாள் போட்டி: வங்காளதேசத்தை வீழ்த்தி தென் ஆப்பிரிக்கா அபார வெற்றி",
+      "source_id": "daily_thanthi"
+    },
+    "2724866e39a1c5af373e1cb18cd9999d98e8c683814df34b07f0c214ddc38399": {
+      "timestamp": "2026-12-08T04:57:58.516104+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/buses-to-operate-on-a-diversion-route-on-vandalur-kelambakkam-road",
+      "title": "வண்டலூர் - கேளம்பாக்கம் சாலையில் மாற்றுப்பாதையில் பேருந்துகள் இயக்கம்",
       "source_id": "daily_thanthi"
     }
   }

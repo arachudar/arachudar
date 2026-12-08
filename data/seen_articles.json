@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T02:54:18.231356+00:00",
-  "count": 951,
+  "last_updated": "2026-12-08T03:54:35.658009+00:00",
+  "count": 952,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5708,6 +5708,12 @@
       "url": "https://www.vikatan.com/government-and-politics/sri-ramachandra-hospital-issues-vaiko-health-update-on-vaiko",
       "title": "வைகோவுக்கு இதய பைபாஸ் அறுவை சிகிச்சை; இப்போது எப்படி இருக்கிறார்? மருத்துவமனையின் அப்டேட் என்ன?",
       "source_id": "vikatan"
+    },
+    "8a0e745882e77e45f167974f5c1e0e0f1ac619790cb96bc970322fb4d556648c": {
+      "timestamp": "2026-12-08T03:54:35.657980+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/south-africa-beats-bangladesh-final-odi",
+      "title": "கடைசி ஒருநாள் போட்டி: வங்காளதேசத்தை வீழ்த்தி தென் ஆப்பிரிக்கா அபார வெற்றி",
+      "source_id": "daily_thanthi"
     }
   }
 }

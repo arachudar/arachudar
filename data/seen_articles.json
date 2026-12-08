@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T14:34:39.542413+00:00",
-  "count": 961,
+  "last_updated": "2026-12-08T15:40:06.092368+00:00",
+  "count": 962,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5767,6 +5767,12 @@
       "timestamp": "2026-12-08T14:34:39.542388+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/heavy-vehicle-driving-training-for-the-economic-development-of-tribal-youth",
       "title": "பழங்குடியின இளைஞர்களின் பொருளாதார மேம்பாட்டிற்காக கனரக வாகன ஓட்டுநர் பயிற்சி",
+      "source_id": "daily_thanthi"
+    },
+    "d53ceae350be5c4cc8c25b4ede441228b4eae4fa8deba4ecab2b150a369e8196": {
+      "timestamp": "2026-12-08T15:40:06.092345+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/ayush-mhatre-picking-himself-up-again-with-a-little-help-from-sachin-and-dhoni",
+      "title": "சச்சின் கொடுத்த ஊக்கம்... தோனி கற்றுக்கொடுத்த பாடம் - கம்பேக் கொடுக்க துடிக்கும் ஆயுஷ் மாத்ரே",
       "source_id": "daily_thanthi"
     }
   }

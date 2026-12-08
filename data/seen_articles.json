@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T23:34:19.056175+00:00",
-  "count": 948,
+  "last_updated": "2026-12-08T00:29:23.375863+00:00",
+  "count": 949,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5689,6 +5689,12 @@
       "timestamp": "2026-12-07T23:34:19.056153+00:00",
       "url": "https://www.maalaimalar.com/sports/gukesh-strikes-back-cuts-sindarovs-lead-to-6-5-in-world-championship",
       "title": "உலக சாம்பியன்ஷிப்: 11-ஆவது போட்டியில் வெற்றி பெற்ற குகேஷ்; சிண்டரோவுடனான முன்னிலையை குறைத்து அசத்தல்",
+      "source_id": "maalai_malar"
+    },
+    "1a318c7a38542b7ece6f1b48593aaed75ea54028e709af96cd493260683b2b06": {
+      "timestamp": "2026-12-08T00:29:23.375846+00:00",
+      "url": "https://www.maalaimalar.com/cinema/cinemanews/kannada-actor-sudeeps-remarks-on-entering-politics-trigger-speculations",
+      "title": "அரசியலுக்கு வருவீர்களா? சின்னத்திரை நடிகரின் கேள்விக்கு சுதீப் அளித்த பதில்",
       "source_id": "maalai_malar"
     }
   }

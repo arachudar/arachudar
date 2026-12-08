@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T01:58:38.880401+00:00",
-  "count": 950,
+  "last_updated": "2026-12-08T02:54:18.231356+00:00",
+  "count": 951,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5702,6 +5702,12 @@
       "url": "https://www.dinamani.com/trade/2026/Dec/08/ipos-of-9-companies-to-be-launched-this-week-plan-to-raise-rs-10248-crore",
       "title": "நடப்பு வாரத்தில் 9 நிறுவனங்களின் ஐபிஓ வெளியீடு: ரூ. 10,248 கோடி திரட்ட திட்டம்",
       "source_id": "dinamani"
+    },
+    "f066c19d754856932e47e6679f6e1ab2c311b391ad64910d85e1ffc7bcf0d6c5": {
+      "timestamp": "2026-12-08T02:54:18.231334+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/sri-ramachandra-hospital-issues-vaiko-health-update-on-vaiko",
+      "title": "வைகோவுக்கு இதய பைபாஸ் அறுவை சிகிச்சை; இப்போது எப்படி இருக்கிறார்? மருத்துவமனையின் அப்டேட் என்ன?",
+      "source_id": "vikatan"
     }
   }
 }

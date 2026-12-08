@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T13:08:15.717183+00:00",
-  "count": 960,
+  "last_updated": "2026-12-08T14:34:39.542413+00:00",
+  "count": 961,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5762,6 +5762,12 @@
       "url": "https://www.vikatan.com/health/solutions-for-children-who-refuse-to-wake-up-early",
       "title": "காலையில் எழும்ப அடம் பிடிக்கும் குழந்தை... காரணம் இதுவாகவும் இருக்கலாம்!",
       "source_id": "vikatan"
+    },
+    "a3b55efc21bddee46c6c29259339e39707f8e6975632e31f35b67eee494f7b88": {
+      "timestamp": "2026-12-08T14:34:39.542388+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/heavy-vehicle-driving-training-for-the-economic-development-of-tribal-youth",
+      "title": "பழங்குடியின இளைஞர்களின் பொருளாதார மேம்பாட்டிற்காக கனரக வாகன ஓட்டுநர் பயிற்சி",
+      "source_id": "daily_thanthi"
     }
   }
 }

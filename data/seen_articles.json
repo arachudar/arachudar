@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T11:21:08.043111+00:00",
-  "count": 977,
+  "last_updated": "2026-12-09T13:04:27.109080+00:00",
+  "count": 978,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5863,6 +5863,12 @@
       "timestamp": "2026-12-09T11:21:08.043089+00:00",
       "url": "https://www.dailythanthi.com/news/india/andhra-pradesh-family-gifts-26-gram-gold-chain-to-pet-dog-leo-pics-goes-viral",
       "title": "மகன் இல்லாததால்  செல்ல நாய்க்கு 26 கிராம் தங்க செயின் அணிவித்த குடும்பத்தினர்",
+      "source_id": "daily_thanthi"
+    },
+    "03e10f86a79262b5613fdbe78d7b9d1b525fc17f17a313ea8a2849ab1159f03e": {
+      "timestamp": "2026-12-09T13:04:27.109057+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/dmk-mla-vasantham-karthikeyan-refuses-to-be-discharged-police-file-complaint-in-high-court",
+      "title": "டிஸ்சார்ஜ் ஆக மறுக்கிறார் திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன்: ஐகோர்ட்டில் காவல்துறை புகார்",
       "source_id": "daily_thanthi"
     }
   }

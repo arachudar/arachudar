@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T15:08:13.327357+00:00",
-  "count": 979,
+  "last_updated": "2026-12-09T16:58:51.540037+00:00",
+  "count": 980,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5876,6 +5876,12 @@
       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQeEJXMjhvRjFReFIzSFhOVTBhWlAtaTBEcjV4T0xTZW5yZUxkdlljbGdsVnZER291eGRaVlVBQnV2ckRLMVF4YzlYUzRRTF9yak5vRk9hNG1ORXFVenU3R2s1REE1RlJSeHI3c0pFcE1VZGZ1NkdfZDU3Z1JBbTE3X2RxVzNqTVA2cVEyakRYXzVBMFhYamJBUEN4aE1nLTNwWWNqY0p4Zkx0OHRVRUtnSmFxNzhhZ1RyWjVDRWw0SlZLQ3FWM1cteVJ4WEx5VmFRZDRZVHR6Q0drVWZ6c01RdkRXcWstMFBrWnExbE9PUjZneDAzR2ZXdi1sTDdHOVdPSW1LcDJjcVptWmlvU0tvWEU1NkFZSk9ET0p1ZUpaTm83VEdQWDFaZEZnQlloUUNXQ0pna2FaQkJJQUw0UlJUYm9wb0NQTzNU?oc=5",
       "title": "ஏரிகளில் தண்ணீர் இருப்பு குறைந்ததால் சென்னை மாநகரில் நாளை முதல் ஒரு நாள் விட்டு ஒரு நாள் குடிநீர் வினியோகம் - Makkal Kural",
       "source_id": "google_news_tamil"
+    },
+    "6cd563ab351a03c14d9a4352f44048f1532a056d185056bb74831b5f6d5115ed": {
+      "timestamp": "2026-12-09T16:58:51.540019+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cmlydpqxn6y3o?at_medium=RSS&at_campaign=rss",
+      "title": "வண்டலூர்: புலியை நேரில் பார்த்ததாக கூறிய பெண்ணுக்கு விலகாத அச்சம் - ஐந்தாவது நாளில் என்ன நடந்தது?",
+      "source_id": "bbc_tamil"
     }
   }
 }

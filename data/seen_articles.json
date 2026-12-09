@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T20:48:06.127079+00:00",
-  "count": 983,
+  "last_updated": "2026-12-09T21:59:35.836642+00:00",
+  "count": 984,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5899,6 +5899,12 @@
       "timestamp": "2026-12-09T20:48:06.127030+00:00",
       "url": "https://www.dailythanthi.com/news/world/princess-dianas-famous-revenge-dress-auctioned-for-rs-53-crore",
       "title": "இளவரசி டயானாவின் புகழ்பெற்ற ரிவெஞ்ச் டிரஸ் ரூ.53 கோடிக்கு ஏலம்",
+      "source_id": "daily_thanthi"
+    },
+    "5b456df23ce2c9c774f739dac40c2c80870c79d09de2f67a1cac72a0c0d53751": {
+      "timestamp": "2026-12-09T21:59:35.836625+00:00",
+      "url": "https://www.dailythanthi.com/news/india/sardines-piled-up-on-the-beach-people-competing-to-catch-them",
+      "title": "கடற்கரையில் குவிந்த மத்தி மீன்கள் - போட்டி போட்டு அள்ளி சென்ற மக்கள்",
       "source_id": "daily_thanthi"
     }
   }

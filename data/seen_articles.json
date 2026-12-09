@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T03:59:44.850664+00:00",
-  "count": 973,
+  "last_updated": "2026-12-09T05:27:47.460460+00:00",
+  "count": 974,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5840,6 +5840,12 @@
       "url": "https://tamil.asianetnews.com/gallery/sports-cricket/ipl-2027-auction-tamil-nadu-punjab-and-delhi-dominate-indian-player-list-1xcutr1",
       "title": "IPL 2027 Auction: ஐபிஎல் 2027 ஏலத்தில் தமிழகத்தைச் சேர்ந்த 14 வீரர்கள்... மாநில வாரியான பட்டியல் வெளியீடு",
       "source_id": "asianet_tamil"
+    },
+    "0a8cf0bea86337bf736b32a7f262956ca0fb27eed7f7a8f6d15c0697c80fec34": {
+      "timestamp": "2026-12-09T05:27:47.460439+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/ipl-comeback-target-ayush-mathre",
+      "title": "ஐபிஎல் தொடருக்கு முன்பாக கம்பேக் கொடுக்க இலக்கு - ஆயுஷ் மாத்ரே",
+      "source_id": "daily_thanthi"
     }
   }
 }

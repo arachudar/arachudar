@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T18:16:21.131852+00:00",
-  "count": 981,
+  "last_updated": "2026-12-09T19:28:51.838241+00:00",
+  "count": 982,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5887,6 +5887,12 @@
       "timestamp": "2026-12-09T18:16:21.131830+00:00",
       "url": "https://www.dailythanthi.com/news/world/chief-minister-vijay-at-the-norwegian-parliament-speaker-masood-qarakhani-gives-him-a-warm-welcome",
       "title": "நார்வே நாடாளுமன்றத்தில் முதல்-அமைச்சர் விஜய்க்கு உற்சாக வரவேற்பு",
+      "source_id": "daily_thanthi"
+    },
+    "69e6e0977a4e92f774b02ed21b5ccc4b180264a94fde726920b8b93e7e7c225d": {
+      "timestamp": "2026-12-09T19:28:51.838219+00:00",
+      "url": "https://www.dailythanthi.com/news/sirappukatturaigal/gold-price-trends-2026-analysis",
+      "title": "ப்ளாஷ்பேக் 2026: மக்களுக்கு அதிர்ச்சியும், மகிழ்ச்சியும் கொடுத்த தங்கம் விலை - ஒரு அலசல்",
       "source_id": "daily_thanthi"
     }
   }

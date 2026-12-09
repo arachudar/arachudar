@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T19:28:51.838241+00:00",
-  "count": 982,
+  "last_updated": "2026-12-09T20:48:06.127079+00:00",
+  "count": 983,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5893,6 +5893,12 @@
       "timestamp": "2026-12-09T19:28:51.838219+00:00",
       "url": "https://www.dailythanthi.com/news/sirappukatturaigal/gold-price-trends-2026-analysis",
       "title": "ப்ளாஷ்பேக் 2026: மக்களுக்கு அதிர்ச்சியும், மகிழ்ச்சியும் கொடுத்த தங்கம் விலை - ஒரு அலசல்",
+      "source_id": "daily_thanthi"
+    },
+    "280ab3ce3bdc436157922978665eee8be955c7477129d0bdf91aeef8ebb0a3b4": {
+      "timestamp": "2026-12-09T20:48:06.127030+00:00",
+      "url": "https://www.dailythanthi.com/news/world/princess-dianas-famous-revenge-dress-auctioned-for-rs-53-crore",
+      "title": "இளவரசி டயானாவின் புகழ்பெற்ற ரிவெஞ்ச் டிரஸ் ரூ.53 கோடிக்கு ஏலம்",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T23:51:20.491986+00:00",
-  "count": 970,
+  "last_updated": "2026-12-09T01:01:02.915777+00:00",
+  "count": 971,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5822,6 +5822,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/uncaught-tiger-schools-and-colleges-in-vandalur-are-closed-today",
       "title": "சிக்காத புலி.. வண்டலூரில் பள்ளி, கல்லூரிகளுக்கு இன்று விடுமுறை",
       "source_id": "daily_thanthi"
+    },
+    "ee58a559c93e2754b0683c5c5b511b06ac115a72cc298c387510c04af137cc12": {
+      "timestamp": "2026-12-09T01:01:02.915757+00:00",
+      "url": "https://www.dinamani.com/trade/2026/Dec/09/vehicle-sales-grew-by-2123-in-november",
+      "title": "நவம்பரில் புதிய சாதனை: வாகன விற்பனை 21.23% வளா்ச்சி",
+      "source_id": "dinamani"
     }
   }
 }

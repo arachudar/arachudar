@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T16:58:51.540037+00:00",
-  "count": 980,
+  "last_updated": "2026-12-09T18:16:21.131852+00:00",
+  "count": 981,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5882,6 +5882,12 @@
       "url": "https://www.bbc.com/tamil/articles/cmlydpqxn6y3o?at_medium=RSS&at_campaign=rss",
       "title": "வண்டலூர்: புலியை நேரில் பார்த்ததாக கூறிய பெண்ணுக்கு விலகாத அச்சம் - ஐந்தாவது நாளில் என்ன நடந்தது?",
       "source_id": "bbc_tamil"
+    },
+    "e801070b5756cdc2d3e69736bda0a67bfbac49a2bb78bdad744c367a0f89246c": {
+      "timestamp": "2026-12-09T18:16:21.131830+00:00",
+      "url": "https://www.dailythanthi.com/news/world/chief-minister-vijay-at-the-norwegian-parliament-speaker-masood-qarakhani-gives-him-a-warm-welcome",
+      "title": "நார்வே நாடாளுமன்றத்தில் முதல்-அமைச்சர் விஜய்க்கு உற்சாக வரவேற்பு",
+      "source_id": "daily_thanthi"
     }
   }
 }

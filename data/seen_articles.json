@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T02:22:38.776989+00:00",
-  "count": 972,
+  "last_updated": "2026-12-09T03:59:44.850664+00:00",
+  "count": 973,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5834,6 +5834,12 @@
       "url": "https://www.dailythanthi.com/ampstories/photo-story/rachitha-mahalakshmi-latest-clicks",
       "title": "நடிகை ரச்சிதா மகாலட்சுமியின் லேட்டஸ்ட் கிளிக்ஸ்..!",
       "source_id": "daily_thanthi"
+    },
+    "a9ef9a5f49412fc4b4a103f4e0960cac975ec435c6eb0aee545faa2c3c37b966": {
+      "timestamp": "2026-12-09T03:59:44.850638+00:00",
+      "url": "https://tamil.asianetnews.com/gallery/sports-cricket/ipl-2027-auction-tamil-nadu-punjab-and-delhi-dominate-indian-player-list-1xcutr1",
+      "title": "IPL 2027 Auction: ஐபிஎல் 2027 ஏலத்தில் தமிழகத்தைச் சேர்ந்த 14 வீரர்கள்... மாநில வாரியான பட்டியல் வெளியீடு",
+      "source_id": "asianet_tamil"
     }
   }
 }

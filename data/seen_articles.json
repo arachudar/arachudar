@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T09:23:21.623907+00:00",
-  "count": 976,
+  "last_updated": "2026-12-09T11:21:08.043111+00:00",
+  "count": 977,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5857,6 +5857,12 @@
       "timestamp": "2026-12-09T09:23:21.623881+00:00",
       "url": "https://www.dailythanthi.com/news/world/deer-stuck-in-sewer-multiple-rescue-teams-work-together-to-rescue-it-safely",
       "title": "சாக்கடை குழிக்குள் சிக்கிய மான்: பல மீட்பு குழுக்கள் இணைந்து பத்திரமாக மீட்பு",
+      "source_id": "daily_thanthi"
+    },
+    "c0b5d32dc7e069c34526ee21ffebd82ca9b3e5cfd213c37a4a7d7a9b279efb7c": {
+      "timestamp": "2026-12-09T11:21:08.043089+00:00",
+      "url": "https://www.dailythanthi.com/news/india/andhra-pradesh-family-gifts-26-gram-gold-chain-to-pet-dog-leo-pics-goes-viral",
+      "title": "மகன் இல்லாததால்  செல்ல நாய்க்கு 26 கிராம் தங்க செயின் அணிவித்த குடும்பத்தினர்",
       "source_id": "daily_thanthi"
     }
   }

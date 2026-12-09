@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T07:16:36.114492+00:00",
-  "count": 975,
+  "last_updated": "2026-12-09T09:23:21.623907+00:00",
+  "count": 976,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5851,6 +5851,12 @@
       "timestamp": "2026-12-09T07:16:36.114470+00:00",
       "url": "https://www.dailythanthi.com/news/india/will-the-kandoori-flag-be-hoisted-on-the-kallathi-tree-supreme-court-to-pass-an-order-tomorrow",
       "title": "கல்லத்தி மரத்தில் கந்தூரி கொடி ஏற்றப்படுமா? - சுப்ரீம் கோர்ட்டு நாளை உத்தரவு",
+      "source_id": "daily_thanthi"
+    },
+    "bc7ba11357c919a3de84ceb4da452880ed160d988d817bc8ee5db20f27a26cfa": {
+      "timestamp": "2026-12-09T09:23:21.623881+00:00",
+      "url": "https://www.dailythanthi.com/news/world/deer-stuck-in-sewer-multiple-rescue-teams-work-together-to-rescue-it-safely",
+      "title": "சாக்கடை குழிக்குள் சிக்கிய மான்: பல மீட்பு குழுக்கள் இணைந்து பத்திரமாக மீட்பு",
       "source_id": "daily_thanthi"
     }
   }

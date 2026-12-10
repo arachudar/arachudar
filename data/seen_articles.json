@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T12:13:33.400585+00:00",
-  "count": 992,
+  "last_updated": "2026-12-10T14:11:43.317279+00:00",
+  "count": 993,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5954,6 +5954,12 @@
       "url": "https://cinema.vikatan.com/television/dubbing-artist-ishwarya-rajendran-shares",
       "title": "\"Anshithaக்கு பேச ஆரம்பிச்சப்ப பயங்கரமா திட்டினாங்க..!\" - Dubbing Artist Ishwarya Rajendran Shares",
       "source_id": "vikatan"
+    },
+    "f36f13107f4637a3c86c050921ec9b565704a8347f17512a2485e2b678b1ade6": {
+      "timestamp": "2026-12-10T14:11:43.317260+00:00",
+      "url": "https://www.dailythanthi.com/news/world/navanethem-pillay-nobel-peace-prize-oslo-speech",
+      "title": "நீதியின்றி நிலையான அமைதியை ஒருபோதும் ஏற்படுத்த முடியாது: நோபல் பரிசு விழாவில் நவநீதம் பிள்ளை பேச்சு",
+      "source_id": "daily_thanthi"
     }
   }
 }

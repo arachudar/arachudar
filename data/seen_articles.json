@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T02:29:40.866492+00:00",
-  "count": 987,
+  "last_updated": "2026-12-10T04:18:40.217157+00:00",
+  "count": 988,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5924,6 +5924,12 @@
       "url": "https://www.maalaimalar.com/spirituality/today-rasi-palan-in-tamil-10-december-2026",
       "title": "Today Rasipalan: இன்றைய ராசிபலன் 10.12.2026 - இந்த ராசிக்காரர்களுக்கு பாராட்டும், புகழும் கூடும்",
       "source_id": "maalai_malar"
+    },
+    "844ade71fd3f5a8e6b25d43c9d581c98f9ebe8fef364f735d609cae0585482b4": {
+      "timestamp": "2026-12-10T04:18:40.217135+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/alternate-day-water-supply-system-comes-into-effect-in-chennai-starting-today",
+      "title": "சென்னையில் இன்று முதல் ஒருநாள் விட்டு ஒருநாள் குடிநீர் வழங்கும் முறை அமல்",
+      "source_id": "daily_thanthi"
     }
   }
 }

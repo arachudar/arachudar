@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T18:56:28.151486+00:00",
-  "count": 996,
+  "last_updated": "2026-12-10T20:19:29.751734+00:00",
+  "count": 997,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5977,6 +5977,12 @@
       "timestamp": "2026-12-10T18:56:28.151462+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/13th-century-nadukal-discovered-in-madurai",
       "title": "மதுரையில் 13-ம் நூற்றாண்டை சேர்ந்த நடுகல் கண்டெடுப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "507494779d9c492114374dd0fb0166328784b6b2e1d5d30b1fce5c52bcdce2e0": {
+      "timestamp": "2026-12-10T20:19:29.751706+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/presidents-visit-ig-inspects-security-arrangements-at-rameswaram-temple",
+      "title": "ஜனாதிபதி வருகை: ராமேசுவரம் கோவிலில் பாதுகாப்பு ஏற்பாடுகள் குறித்து ஐ.ஜி. ஆய்வு",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T10:28:37.438406+00:00",
-  "count": 991,
+  "last_updated": "2026-12-10T12:13:33.400585+00:00",
+  "count": 992,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5948,6 +5948,12 @@
       "url": "https://www.bbc.com/tamil/articles/c9vg2je0p404o?at_medium=RSS&at_campaign=rss",
       "title": "மும்பையில் திருடப்பட்ட ரூ.61 லட்சம் மதிப்புள்ள தங்கம் உத்தரப் பிரதேச குளத்தில் கண்டுபிடிப்பு – என்ன நடந்தது?",
       "source_id": "bbc_tamil"
+    },
+    "7812b564ef7e995663df2b1f6779682dd2374f6db9a5680e32c7022b794f22e6": {
+      "timestamp": "2026-12-10T12:13:33.400566+00:00",
+      "url": "https://cinema.vikatan.com/television/dubbing-artist-ishwarya-rajendran-shares",
+      "title": "\"Anshithaக்கு பேச ஆரம்பிச்சப்ப பயங்கரமா திட்டினாங்க..!\" - Dubbing Artist Ishwarya Rajendran Shares",
+      "source_id": "vikatan"
     }
   }
 }

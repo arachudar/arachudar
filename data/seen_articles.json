@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T16:01:24.444337+00:00",
-  "count": 994,
+  "last_updated": "2026-12-10T17:33:01.088580+00:00",
+  "count": 995,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5965,6 +5965,12 @@
       "timestamp": "2026-12-10T16:01:24.444309+00:00",
       "url": "https://www.dailythanthi.com/news/sirappukatturaigal/dont-torture-embrace-with-love-not-only-humans-animals-also-have-the-right-to-life",
       "title": "வதைக்காதீர்கள்... அன்பால் அரவணையுங்கள்! மனிதர்களுக்கு மட்டுமல்ல... விலங்குகளுக்கும் வாழ்வுரிமை உண்டு",
+      "source_id": "daily_thanthi"
+    },
+    "c38c45f0241f8286e62b6a7792c8e9d9b3c7d2232ef952eae666893ccbe4b44e": {
+      "timestamp": "2026-12-10T17:33:01.088559+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/salem-pond-heron-first-sighting-panavadikku",
+      "title": "பண்ணவாடிக்கு முதன்முறையாக வந்த தாயுமான பறவை..!",
       "source_id": "daily_thanthi"
     }
   }

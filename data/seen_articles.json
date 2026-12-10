@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T00:26:03.641690+00:00",
-  "count": 986,
+  "last_updated": "2026-12-10T02:29:40.866492+00:00",
+  "count": 987,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5918,6 +5918,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/rs-34-crore-banknote-offering-at-palani-murugan-temple",
       "title": "பழனி முருகன் கோவிலில் ரூ.34 கோடி உண்டியல் காணிக்கை",
       "source_id": "daily_thanthi"
+    },
+    "d91a7a8ccf6d0120fe05e0edf3e2d131a18dfd4f8e5d5d1e0abd86e4551ae762": {
+      "timestamp": "2026-12-10T02:29:40.866474+00:00",
+      "url": "https://www.maalaimalar.com/spirituality/today-rasi-palan-in-tamil-10-december-2026",
+      "title": "Today Rasipalan: இன்றைய ராசிபலன் 10.12.2026 - இந்த ராசிக்காரர்களுக்கு பாராட்டும், புகழும் கூடும்",
+      "source_id": "maalai_malar"
     }
   }
 }

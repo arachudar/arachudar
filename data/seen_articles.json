@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T23:09:10.888432+00:00",
-  "count": 985,
+  "last_updated": "2026-12-10T00:26:03.641690+00:00",
+  "count": 986,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5912,6 +5912,12 @@
       "url": "https://www.vikatan.com/humour-and-satire/jokes/jokes-december-16-2026",
       "title": "ஜோக்ஸ்..! - மன்னிக்கணும் மை லார்ட்...",
       "source_id": "vikatan"
+    },
+    "6f4091f975b2c62a117e0e9271f241a06574cc4e24073fb5888e7874269c910d": {
+      "timestamp": "2026-12-10T00:26:03.641669+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/rs-34-crore-banknote-offering-at-palani-murugan-temple",
+      "title": "பழனி முருகன் கோவிலில் ரூ.34 கோடி உண்டியல் காணிக்கை",
+      "source_id": "daily_thanthi"
     }
   }
 }

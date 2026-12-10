@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T14:11:43.317279+00:00",
-  "count": 993,
+  "last_updated": "2026-12-10T16:01:24.444337+00:00",
+  "count": 994,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5959,6 +5959,12 @@
       "timestamp": "2026-12-10T14:11:43.317260+00:00",
       "url": "https://www.dailythanthi.com/news/world/navanethem-pillay-nobel-peace-prize-oslo-speech",
       "title": "நீதியின்றி நிலையான அமைதியை ஒருபோதும் ஏற்படுத்த முடியாது: நோபல் பரிசு விழாவில் நவநீதம் பிள்ளை பேச்சு",
+      "source_id": "daily_thanthi"
+    },
+    "c5515b3433c8d8166e8e91fde7072701e32208a4fe9a2bab3bc77703be5d5fa7": {
+      "timestamp": "2026-12-10T16:01:24.444309+00:00",
+      "url": "https://www.dailythanthi.com/news/sirappukatturaigal/dont-torture-embrace-with-love-not-only-humans-animals-also-have-the-right-to-life",
+      "title": "வதைக்காதீர்கள்... அன்பால் அரவணையுங்கள்! மனிதர்களுக்கு மட்டுமல்ல... விலங்குகளுக்கும் வாழ்வுரிமை உண்டு",
       "source_id": "daily_thanthi"
     }
   }

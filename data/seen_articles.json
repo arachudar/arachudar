@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T08:26:05.426935+00:00",
-  "count": 990,
+  "last_updated": "2026-12-10T10:28:37.438406+00:00",
+  "count": 991,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5942,6 +5942,12 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xTWxBX3pGdnZZVkFYNzRTU2x3ZzJjTU56S1VRMjVkeFBONHdCQ25iQ2JEdDNzM1pROENzZ3RPVVNyQWhadDNCVGdOOWdsOENGSDB4R1ZWYTFjemRP0gFiQVVfeXFMTUd0elR5ejJJVUFOcnVmSUV6QThBX0JtRFowT2o2alQwdTU2eUZIeDZaMGdNYkprRF9PWF96bXBETzZlT2UtVnlOQzVXbHFTd21HaW5FQVNmWTRybWJIU1NSTGc?oc=5",
       "title": "வண்டலூர்: புலியைப் பிடிக்க கும்கி யானைகளுடன் 6வது நாளாக நீடிக்கும் முயற்சிகள் - இதுவரை நடந்தது என்ன? - BBC",
       "source_id": "google_news_tamil"
+    },
+    "1e2c4be70115a6a92de6529104048c0cf9d71930c96e852f7f960071e8e4c040": {
+      "timestamp": "2026-12-10T10:28:37.438384+00:00",
+      "url": "https://www.bbc.com/tamil/articles/c9vg2je0p404o?at_medium=RSS&at_campaign=rss",
+      "title": "மும்பையில் திருடப்பட்ட ரூ.61 லட்சம் மதிப்புள்ள தங்கம் உத்தரப் பிரதேச குளத்தில் கண்டுபிடிப்பு – என்ன நடந்தது?",
+      "source_id": "bbc_tamil"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T06:07:39.889079+00:00",
-  "count": 989,
+  "last_updated": "2026-12-10T08:26:05.426935+00:00",
+  "count": 990,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5936,6 +5936,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/8-year-old-girl-murdered-and-buried-in-kallakurichi-a-shocking-incident",
       "title": "கள்ளக்குறிச்சியில் 8 வயது சிறுமி கொன்று புதைப்பு... பரபரப்பு சம்பவம்",
       "source_id": "daily_thanthi"
+    },
+    "9d4a0357eca9631b60772cbcdabca8172b8dac7218677ba2e7644e5b4f95b3d4": {
+      "timestamp": "2026-12-10T08:26:05.426913+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xTWxBX3pGdnZZVkFYNzRTU2x3ZzJjTU56S1VRMjVkeFBONHdCQ25iQ2JEdDNzM1pROENzZ3RPVVNyQWhadDNCVGdOOWdsOENGSDB4R1ZWYTFjemRP0gFiQVVfeXFMTUd0elR5ejJJVUFOcnVmSUV6QThBX0JtRFowT2o2alQwdTU2eUZIeDZaMGdNYkprRF9PWF96bXBETzZlT2UtVnlOQzVXbHFTd21HaW5FQVNmWTRybWJIU1NSTGc?oc=5",
+      "title": "வண்டலூர்: புலியைப் பிடிக்க கும்கி யானைகளுடன் 6வது நாளாக நீடிக்கும் முயற்சிகள் - இதுவரை நடந்தது என்ன? - BBC",
+      "source_id": "google_news_tamil"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T04:18:40.217157+00:00",
-  "count": 988,
+  "last_updated": "2026-12-10T06:07:39.889079+00:00",
+  "count": 989,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5929,6 +5929,12 @@
       "timestamp": "2026-12-10T04:18:40.217135+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/alternate-day-water-supply-system-comes-into-effect-in-chennai-starting-today",
       "title": "சென்னையில் இன்று முதல் ஒருநாள் விட்டு ஒருநாள் குடிநீர் வழங்கும் முறை அமல்",
+      "source_id": "daily_thanthi"
+    },
+    "edb87ec0a25cdffda79941d09d5c910d539e6320797a5e6ddb56fc79ff064da1": {
+      "timestamp": "2026-12-10T06:07:39.889055+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/8-year-old-girl-murdered-and-buried-in-kallakurichi-a-shocking-incident",
+      "title": "கள்ளக்குறிச்சியில் 8 வயது சிறுமி கொன்று புதைப்பு... பரபரப்பு சம்பவம்",
       "source_id": "daily_thanthi"
     }
   }

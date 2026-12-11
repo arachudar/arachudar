@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T20:19:29.751734+00:00",
-  "count": 997,
+  "last_updated": "2026-12-11T10:25:08.536751+00:00",
+  "count": 998,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5983,6 +5983,12 @@
       "timestamp": "2026-12-10T20:19:29.751706+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/presidents-visit-ig-inspects-security-arrangements-at-rameswaram-temple",
       "title": "ஜனாதிபதி வருகை: ராமேசுவரம் கோவிலில் பாதுகாப்பு ஏற்பாடுகள் குறித்து ஐ.ஜி. ஆய்வு",
+      "source_id": "daily_thanthi"
+    },
+    "080462ee263cd0e1c3f978f0cd0a0bf5571070d57987ef3627adcd77711c22da": {
+      "timestamp": "2026-12-11T10:25:08.536732+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/vijays-betrayal-of-hindus-is-unforgettable-and-unforgivable-nainar-nagendran",
+      "title": "இந்துக்களுக்கு விஜய் இழைத்த துரோகம் மறக்க முடியாதது, மன்னிக்க முடியாதது - நயினார் நாகேந்திரன்",
       "source_id": "daily_thanthi"
     }
   }

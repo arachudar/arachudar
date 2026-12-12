@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T03:43:42.462965+00:00",
-  "count": 999,
+  "last_updated": "2026-12-12T19:15:27.028147+00:00",
+  "count": 1000,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5995,6 +5995,12 @@
       "timestamp": "2026-12-12T03:43:42.462937+00:00",
       "url": "https://www.dailythanthi.com/news/world/zelensky-condemns-insane-russian-strike-on-bus-as-attacks-kill-29-in-ukraine",
       "title": "உக்ரைனில் பேருந்து மீது ரஷிய ராணுவம் டிரோன் தாக்குதல்: 25 பேர் பலி; ஜெலென்ஸ்கி கடும் கண்டனம்",
+      "source_id": "daily_thanthi"
+    },
+    "afd182b56b0432dd07d74a3a3e86af81e424b95e061b461f9b455bb2098e2654": {
+      "timestamp": "2026-12-12T19:15:27.028127+00:00",
+      "url": "https://www.dailythanthi.com/news/india/railway-board-decides-to-convert-ayodhya-dham-railway-station-into-a-major-terminal",
+      "title": "அயோத்தி தாம்  ரெயில் நிலையத்தை முக்கிய முனையமாக மாற்ற ரெயில்வே வாரியம் முடிவு",
       "source_id": "daily_thanthi"
     }
   }

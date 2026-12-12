@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-11T10:25:08.536751+00:00",
-  "count": 998,
+  "last_updated": "2026-12-12T03:43:42.462965+00:00",
+  "count": 999,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -5989,6 +5989,12 @@
       "timestamp": "2026-12-11T10:25:08.536732+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/vijays-betrayal-of-hindus-is-unforgettable-and-unforgivable-nainar-nagendran",
       "title": "இந்துக்களுக்கு விஜய் இழைத்த துரோகம் மறக்க முடியாதது, மன்னிக்க முடியாதது - நயினார் நாகேந்திரன்",
+      "source_id": "daily_thanthi"
+    },
+    "37bb9bcdf021b6a9c8699f7b92cee8d53e4c1b9c072feb372654fa1f1e1af83a": {
+      "timestamp": "2026-12-12T03:43:42.462937+00:00",
+      "url": "https://www.dailythanthi.com/news/world/zelensky-condemns-insane-russian-strike-on-bus-as-attacks-kill-29-in-ukraine",
+      "title": "உக்ரைனில் பேருந்து மீது ரஷிய ராணுவம் டிரோன் தாக்குதல்: 25 பேர் பலி; ஜெலென்ஸ்கி கடும் கண்டனம்",
       "source_id": "daily_thanthi"
     }
   }

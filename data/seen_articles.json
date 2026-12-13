@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-13T08:00:47.406561+00:00",
-  "count": 1001,
+  "last_updated": "2026-12-13T23:42:17.216677+00:00",
+  "count": 1002,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6008,6 +6008,12 @@
       "url": "https://www.thehindu.com/news/national/congress-will-make-aid-to-women-a-right-aap-allowed-narcotics-to-proliferate-pargat-singh/article71810106.ece",
       "title": "Congress will make aid to women a right; AAP ‘allowed narcotics to proliferate’: Pargat Singh",
       "source_id": "the_hindu"
+    },
+    "b7a5a5e7338d5c0d67fdd72a70c0ee816d7aea91e3fe07816f9469106eb9345d": {
+      "timestamp": "2026-12-13T23:42:17.216656+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cmpdw7dg884lo?at_medium=RSS&at_campaign=rss",
+      "title": "புலியை சிக்க வைத்த புதிய வியூகம்: பிடிபட்டதும் புலியின் கண்கள் துணியால் மூடப்பட்டது ஏன்?",
+      "source_id": "bbc_tamil"
     }
   }
 }

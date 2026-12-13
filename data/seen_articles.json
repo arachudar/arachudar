@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T19:15:27.028147+00:00",
-  "count": 1000,
+  "last_updated": "2026-12-13T08:00:47.406561+00:00",
+  "count": 1001,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6002,6 +6002,12 @@
       "url": "https://www.dailythanthi.com/news/india/railway-board-decides-to-convert-ayodhya-dham-railway-station-into-a-major-terminal",
       "title": "அயோத்தி தாம்  ரெயில் நிலையத்தை முக்கிய முனையமாக மாற்ற ரெயில்வே வாரியம் முடிவு",
       "source_id": "daily_thanthi"
+    },
+    "851f55c7a3d2a4d70cde69f4bf43f81eb82fd78198495bfe3f937a255b45683c": {
+      "timestamp": "2026-12-13T08:00:47.406538+00:00",
+      "url": "https://www.thehindu.com/news/national/congress-will-make-aid-to-women-a-right-aap-allowed-narcotics-to-proliferate-pargat-singh/article71810106.ece",
+      "title": "Congress will make aid to women a right; AAP ‘allowed narcotics to proliferate’: Pargat Singh",
+      "source_id": "the_hindu"
     }
   }
 }

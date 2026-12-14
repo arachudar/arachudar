@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-13T23:42:17.216677+00:00",
-  "count": 1002,
+  "last_updated": "2026-12-14T12:12:03.997648+00:00",
+  "count": 1003,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6014,6 +6014,12 @@
       "url": "https://www.bbc.com/tamil/articles/cmpdw7dg884lo?at_medium=RSS&at_campaign=rss",
       "title": "புலியை சிக்க வைத்த புதிய வியூகம்: பிடிபட்டதும் புலியின் கண்கள் துணியால் மூடப்பட்டது ஏன்?",
       "source_id": "bbc_tamil"
+    },
+    "36e2c1843ef098d5324cd8377594de57c65c889f398814231f46dd8b66d4e63e": {
+      "timestamp": "2026-12-14T12:12:03.997629+00:00",
+      "url": "https://www.hindutamil.in/news/tamilnadu/trb-rajaa-ask-question-to-communists-protest-for-their-fair-delimitation-request",
+      "title": "‘ஃபேர் டிலிமிட்டேஷன்’ பதாகை ஏந்தியது மறந்துவிட்டதா? -  இடதுசாரிகளுக்கு டிஆர்பி ராஜா கேள்வி",
+      "source_id": "hindu_tamil"
     }
   }
 }

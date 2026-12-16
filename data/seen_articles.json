@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T04:47:51.760115+00:00",
-  "count": 1005,
+  "last_updated": "2026-12-16T15:47:45.429090+00:00",
+  "count": 1006,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6031,6 +6031,12 @@
       "timestamp": "2026-12-16T04:47:51.760093+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/anbumani-urges-compensation-for-houses-damaged-in-the-srimushnam-explosion",
       "title": "ஸ்ரீமுஷ்ணம் வெடிவிபத்தில் சேதமடைந்த வீடுகளுக்கு இழப்பீடு வழங்க வேண்டும்: அன்புமணி வலியுறுத்தல்",
+      "source_id": "daily_thanthi"
+    },
+    "e8b53ea6a77f1acd54d68fe8b192ca54c9de8fe314c1d28c7bab73c66b0ab3b9": {
+      "timestamp": "2026-12-16T15:47:45.429070+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/ipl-2027-auction-rajasthan-gujarat-full-squad",
+      "title": "ஐபிஎல் 2027 : ரூ.15 கோடிக்கு நஹித் ராணா... ராஜஸ்தான், குஜராத் அணிகளின் முழு வீரர்கள் பட்டியல்!",
       "source_id": "daily_thanthi"
     }
   }

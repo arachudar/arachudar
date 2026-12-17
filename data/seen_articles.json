@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T09:27:20.146547+00:00",
-  "count": 1009,
+  "last_updated": "2026-12-17T16:02:47.169389+00:00",
+  "count": 1010,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6055,6 +6055,12 @@
       "timestamp": "2026-12-17T09:27:20.146525+00:00",
       "url": "https://www.dailythanthi.com/devotional/aalaya-varalaru/kanipakam-varasidhi-vinayagar-is-known-as-the-god-of-justice",
       "title": "பொய் சத்தியம் செய்தால் தண்டனை கொடுக்கும் விநாயகர்.. காணிப்பாக்கம் திருத்தல மகிமை",
+      "source_id": "daily_thanthi"
+    },
+    "1e35caf41af36ed50d913514a55d7aa7cb41c7540ac9e3d765c237ab3ed6e87e": {
+      "timestamp": "2026-12-17T16:02:47.169364+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/an-aiims-hospital-should-also-be-established-in-coimbatore-minister-arunraj-makes-the-request",
+      "title": "கோவையிலும் எய்ம்ஸ் மருத்துவமனை அமைக்க வேண்டும்; அமைச்சர் அருண்ராஜ் கோரிக்கை",
       "source_id": "daily_thanthi"
     }
   }

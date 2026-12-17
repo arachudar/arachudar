@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T20:38:24.825519+00:00",
-  "count": 1011,
+  "last_updated": "2026-12-17T23:53:11.377604+00:00",
+  "count": 1012,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6068,6 +6068,12 @@
       "url": "https://www.dailythanthi.com/cinema/cinemanews/rajisha-vijayan-on-thug-appan-role",
       "title": "அழுத்தமான கதாபாத்திரத்தில் நடிக்க பிடிக்கும் - ரஜிஷா விஜயன்",
       "source_id": "daily_thanthi"
+    },
+    "2ccf0f7f1941df549b82b49fed624d0e9c917d6eee4b28101ddb1aca4a5224ea": {
+      "timestamp": "2026-12-17T23:53:11.377581+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WRC02T0tWWm1LUDlNR0hLSDhYb0pHRFVSY2VjUUFXbS1hZVpmeXZoSWl6QzQxVVZmT21tZTFuYml5dm5pbDh5alNYTERvYXBGUll6NU9pV0J1ZHQt0gFiQVVfeXFMUEtienNVOWNVRnk2dXpTa0M3T3NScGRNRWRrVkFneGFUYzlXc3N5WmtQZXFrVkpzc1d5Q0lSLXh0Y2xDRWFjS0pqWXNnM0tDeTFLaFduUTZpWGZmWU9iYmN6SXc?oc=5",
+      "title": "முதல்வர் விஜய்க்கு சொந்தமான நிலம் சர்ச்சையானது ஏன்? நீதிமன்றம் கூறியது என்ன? - BBC",
+      "source_id": "google_news_tamil"
     }
   }
 }

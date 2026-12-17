@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T16:02:47.169389+00:00",
-  "count": 1010,
+  "last_updated": "2026-12-17T20:38:24.825519+00:00",
+  "count": 1011,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6061,6 +6061,12 @@
       "timestamp": "2026-12-17T16:02:47.169364+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/an-aiims-hospital-should-also-be-established-in-coimbatore-minister-arunraj-makes-the-request",
       "title": "கோவையிலும் எய்ம்ஸ் மருத்துவமனை அமைக்க வேண்டும்; அமைச்சர் அருண்ராஜ் கோரிக்கை",
+      "source_id": "daily_thanthi"
+    },
+    "46acfebf062eecb39b0a081ad988adaefdbe6d6f70e68da8eaad699a80717fd5": {
+      "timestamp": "2026-12-17T20:38:24.825499+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/rajisha-vijayan-on-thug-appan-role",
+      "title": "அழுத்தமான கதாபாத்திரத்தில் நடிக்க பிடிக்கும் - ரஜிஷா விஜயன்",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T02:59:33.476397+00:00",
-  "count": 1008,
+  "last_updated": "2026-12-17T09:27:20.146547+00:00",
+  "count": 1009,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6050,6 +6050,12 @@
       "url": "https://www.vikatan.com/spiritual/temples/madurai-meenakshi-sundareswarartemple-margazhi-month-thailakappu-festival",
       "title": "மதுரை மீனாட்சி அம்மன் திருக்கோயில்; மார்கழி தைலக்காப்பு உற்சவம் 2-ம் நாள் | Photo Album",
       "source_id": "vikatan"
+    },
+    "4c04dcb13780e0db4143a550fcfa65e0486c80e52f64e40f2b95bf7a6309df80": {
+      "timestamp": "2026-12-17T09:27:20.146525+00:00",
+      "url": "https://www.dailythanthi.com/devotional/aalaya-varalaru/kanipakam-varasidhi-vinayagar-is-known-as-the-god-of-justice",
+      "title": "பொய் சத்தியம் செய்தால் தண்டனை கொடுக்கும் விநாயகர்.. காணிப்பாக்கம் திருத்தல மகிமை",
+      "source_id": "daily_thanthi"
     }
   }
 }

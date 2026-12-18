@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T23:53:11.377604+00:00",
-  "count": 1012,
+  "last_updated": "2026-12-18T03:46:42.475169+00:00",
+  "count": 1013,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6074,6 +6074,12 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WRC02T0tWWm1LUDlNR0hLSDhYb0pHRFVSY2VjUUFXbS1hZVpmeXZoSWl6QzQxVVZmT21tZTFuYml5dm5pbDh5alNYTERvYXBGUll6NU9pV0J1ZHQt0gFiQVVfeXFMUEtienNVOWNVRnk2dXpTa0M3T3NScGRNRWRrVkFneGFUYzlXc3N5WmtQZXFrVkpzc1d5Q0lSLXh0Y2xDRWFjS0pqWXNnM0tDeTFLaFduUTZpWGZmWU9iYmN6SXc?oc=5",
       "title": "முதல்வர் விஜய்க்கு சொந்தமான நிலம் சர்ச்சையானது ஏன்? நீதிமன்றம் கூறியது என்ன? - BBC",
       "source_id": "google_news_tamil"
+    },
+    "e2e45a25a4c3295a1e6b1e7ac7fc766629dd5482247f8f3a537685f3d97791dc": {
+      "timestamp": "2026-12-18T03:46:42.475152+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cqz0kk2ge1nno?at_medium=RSS&at_campaign=rss",
+      "title": "எப்ஸ்டீன் ஆவணங்கள் தொடர்பான மசோதா: வீட்டோ அதிகாரத்தை ரத்து செய்த நாடாளுமன்றம்; டிரம்புக்கு பின்னடைவா?",
+      "source_id": "bbc_tamil"
     }
   }
 }

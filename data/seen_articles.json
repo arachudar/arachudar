@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T03:46:42.475169+00:00",
-  "count": 1013,
+  "last_updated": "2026-12-18T10:17:49.159902+00:00",
+  "count": 1014,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6080,6 +6080,12 @@
       "url": "https://www.bbc.com/tamil/articles/cqz0kk2ge1nno?at_medium=RSS&at_campaign=rss",
       "title": "எப்ஸ்டீன் ஆவணங்கள் தொடர்பான மசோதா: வீட்டோ அதிகாரத்தை ரத்து செய்த நாடாளுமன்றம்; டிரம்புக்கு பின்னடைவா?",
       "source_id": "bbc_tamil"
+    },
+    "6e7152bbef554fbcf1292b4aaa2543576e1069a23b5e1ffa82a07b6aa14559fa": {
+      "timestamp": "2026-12-18T10:17:49.159874+00:00",
+      "url": "https://www.dinamani.com/tamilnadu/2026/Dec/18/why-do-the-communists-not-question-the-chief-ministers-mistakes-rs-bharathi-asks",
+      "title": "தவெகவின் தவறுகளுக்கு கம்யூனிஸ்ட்கள் கண்களை மூடிக் கொள்வது ஏன்? - ஆா்.எஸ்.பாரதி கேள்வி",
+      "source_id": "dinamani"
     }
   }
 }

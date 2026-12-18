@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T16:22:57.781614+00:00",
-  "count": 1015,
+  "last_updated": "2026-12-18T20:53:55.085488+00:00",
+  "count": 1016,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6091,6 +6091,12 @@
       "timestamp": "2026-12-18T16:22:57.781587+00:00",
       "url": "https://www.dailythanthi.com/cinema/cinemanews/rajinikanths-kabali-film-re-release-date-announced",
       "title": "ரஜினியின் ‘கபாலி’ படத்தின் ரீ-ரிலீஸ் தேதி அறிவிப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "4b41567810231be9baaf4fcf4e79d8a4148d37473800a1e93a77c65c64f8c816": {
+      "timestamp": "2026-12-18T20:53:55.085468+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/fisherman-kills-friend-over-affair-with-wife",
+      "title": "மனைவியுடன் கள்ளத்தொடர்பில் இருந்த நண்பன்... ஆத்திரத்தில் குத்திக் கொன்ற மீனவர்",
       "source_id": "daily_thanthi"
     }
   }

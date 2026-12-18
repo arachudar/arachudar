@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T10:17:49.159902+00:00",
-  "count": 1014,
+  "last_updated": "2026-12-18T16:22:57.781614+00:00",
+  "count": 1015,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6086,6 +6086,12 @@
       "url": "https://www.dinamani.com/tamilnadu/2026/Dec/18/why-do-the-communists-not-question-the-chief-ministers-mistakes-rs-bharathi-asks",
       "title": "தவெகவின் தவறுகளுக்கு கம்யூனிஸ்ட்கள் கண்களை மூடிக் கொள்வது ஏன்? - ஆா்.எஸ்.பாரதி கேள்வி",
       "source_id": "dinamani"
+    },
+    "055465ec21beafcdc644b8fb33d519354ce946cfe3cc6ef342541d94b12a64a0": {
+      "timestamp": "2026-12-18T16:22:57.781587+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/rajinikanths-kabali-film-re-release-date-announced",
+      "title": "ரஜினியின் ‘கபாலி’ படத்தின் ரீ-ரிலீஸ் தேதி அறிவிப்பு",
+      "source_id": "daily_thanthi"
     }
   }
 }

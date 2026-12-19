@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T20:53:55.085488+00:00",
-  "count": 1016,
+  "last_updated": "2026-12-19T00:07:45.756484+00:00",
+  "count": 1017,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6098,6 +6098,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/fisherman-kills-friend-over-affair-with-wife",
       "title": "மனைவியுடன் கள்ளத்தொடர்பில் இருந்த நண்பன்... ஆத்திரத்தில் குத்திக் கொன்ற மீனவர்",
       "source_id": "daily_thanthi"
+    },
+    "b307104c2f40d9e3e786f1dbbf537e8fc3a60bb7ecc095dca9d52b55395776a1": {
+      "timestamp": "2026-12-19T00:07:45.756462+00:00",
+      "url": "https://tamil.asianetnews.com/gallery/sports-cricket/ipl-2027-auction-prashant-veer-returns-to-csk-for-just-rs-30-lakh-after-rs-14-2-crore-deal-2fdvw28",
+      "title": "IPL 2027 Auction: 14 கோடியிலிருந்து 30 லட்சத்திற்கு சரிந்த பிரஷாந்த் வீர்.. CSKவின் ஸ்மார்ட் மூவ்",
+      "source_id": "asianet_tamil"
     }
   }
 }

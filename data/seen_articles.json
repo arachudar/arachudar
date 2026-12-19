@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T05:26:50.098531+00:00",
-  "count": 1018,
+  "last_updated": "2026-12-19T11:02:03.634385+00:00",
+  "count": 1019,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6110,6 +6110,12 @@
       "url": "https://tamil.oneindia.com/cinema/actress-ramya-raises-questions-regarding-the-death-of-the-elephant-pencil-kore-853873.html",
       "title": "காயத்தோடு ஏன் லாரியில் ஏற்றினீங்க? \"பென்சில் கோரே” யானை இறப்புக்கு.. நடிகை ரம்யா கேள்விகள்!",
       "source_id": "oneindia_tamil"
+    },
+    "0c2564dde22d062b6b706081db7303a56ce916c59f4454d37b7db1a76f9757c3": {
+      "timestamp": "2026-12-19T11:02:03.634364+00:00",
+      "url": "https://www.dailythanthi.com/news/india/order-to-register-a-case-against-sonia-gandhi-congress-terms-it-political-vendetta-by-modi-and-amit-shah",
+      "title": "சோனியா காந்தி மீது வழக்கு பதிய உத்தரவு; மோடி, அமித்ஷாவின் அரசியல் பழிவாங்கல் - காங்கிரஸ் விமர்சனம்",
+      "source_id": "daily_thanthi"
     }
   }
 }

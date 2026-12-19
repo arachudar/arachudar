@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T11:02:03.634385+00:00",
-  "count": 1019,
+  "last_updated": "2026-12-19T15:48:06.666311+00:00",
+  "count": 1020,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6115,6 +6115,12 @@
       "timestamp": "2026-12-19T11:02:03.634364+00:00",
       "url": "https://www.dailythanthi.com/news/india/order-to-register-a-case-against-sonia-gandhi-congress-terms-it-political-vendetta-by-modi-and-amit-shah",
       "title": "சோனியா காந்தி மீது வழக்கு பதிய உத்தரவு; மோடி, அமித்ஷாவின் அரசியல் பழிவாங்கல் - காங்கிரஸ் விமர்சனம்",
+      "source_id": "daily_thanthi"
+    },
+    "5e2edb3d7bd62004dca0d76c4ea92de9f56ccfb3fc2bff51eeb5aadde084f93d": {
+      "timestamp": "2026-12-19T15:48:06.666290+00:00",
+      "url": "https://www.dailythanthi.com/news/sirappukatturaigal/a-paradise-in-the-middle-of-the-ocean-the-astonishing-faroe-islands",
+      "title": "கடலின் நடுவில் ஒரு சொர்க்கம் - வியக்க வைக்கும் பரோ தீவுகள்",
       "source_id": "daily_thanthi"
     }
   }

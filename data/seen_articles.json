@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T13:31:35.583897+00:00",
-  "count": 1025,
+  "last_updated": "2026-12-20T17:58:36.459872+00:00",
+  "count": 1026,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6152,6 +6152,12 @@
       "url": "https://www.hindutamil.in/news/tamilnadu/those-joined-the-we-the-leaders-organization-should-return-to-the-bjp-says-rama-srinivasan",
       "title": "‘வீ த லீடர்ஸ்’ அமைப்புக்கு சென்றவர்கள் மீண்டும் பாஜகவுக்கு வர ராம சீனிவாசன் அழைப்பு",
       "source_id": "hindu_tamil"
+    },
+    "b77bbc4268699d974581eb2997da18c5487d30f5f34a5e706a0161629fd7f8c9": {
+      "timestamp": "2026-12-20T17:58:36.459850+00:00",
+      "url": "https://www.maalaimalar.com/news/national/pm-modi-says-new-trade-deals-open-50-of-worlds-economy-to-india",
+      "title": "வர்த்தக ஒப்பந்தங்கள், உலக பொருளாதாரத்தின் பாதியை நாட்டிற்கு திறந்துவிட்டுள்ளது - பிரதமர் மோடி",
+      "source_id": "maalai_malar"
     }
   }
 }

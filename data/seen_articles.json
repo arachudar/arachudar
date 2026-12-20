@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T01:28:13.911826+00:00",
-  "count": 1023,
+  "last_updated": "2026-12-20T07:07:14.711252+00:00",
+  "count": 1024,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6140,6 +6140,12 @@
       "url": "https://www.dinamalar.com/news/latest-tamil-news/gill-kohli-score-centuries-as-india-win-odi-series-against-sri-lanka/4407867",
       "title": "கில், கோலி அதிரடி சதம்: இலங்கைக்கு எதிரான ஒரு நாள் தொடரை இந்தியா வென்றது",
       "source_id": "dinamalar"
+    },
+    "a7276373f8e8ef2bdc7b854e0b4a2abfc05eb5fdd813682a3188976f74650b1a": {
+      "timestamp": "2026-12-20T07:07:14.711225+00:00",
+      "url": "https://www.bbc.com/tamil/articles/c68080je1ejro?at_medium=RSS&at_campaign=rss",
+      "title": "கொளத்தூர் வீடுகள் இடிப்பு விவகாரம்: மக்களுக்கு மாற்று வீடுகள் ஒதுக்கீடு செய்ய முதல்வர் விஜய் உத்தரவு",
+      "source_id": "bbc_tamil"
     }
   }
 }

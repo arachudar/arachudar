@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T07:07:14.711252+00:00",
-  "count": 1024,
+  "last_updated": "2026-12-20T13:31:35.583897+00:00",
+  "count": 1025,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6146,6 +6146,12 @@
       "url": "https://www.bbc.com/tamil/articles/c68080je1ejro?at_medium=RSS&at_campaign=rss",
       "title": "கொளத்தூர் வீடுகள் இடிப்பு விவகாரம்: மக்களுக்கு மாற்று வீடுகள் ஒதுக்கீடு செய்ய முதல்வர் விஜய் உத்தரவு",
       "source_id": "bbc_tamil"
+    },
+    "fc78faba4174ca185a47c78141bdbc41dcc0db3d548aecddc48c143df63b2799": {
+      "timestamp": "2026-12-20T13:31:35.583880+00:00",
+      "url": "https://www.hindutamil.in/news/tamilnadu/those-joined-the-we-the-leaders-organization-should-return-to-the-bjp-says-rama-srinivasan",
+      "title": "‘வீ த லீடர்ஸ்’ அமைப்புக்கு சென்றவர்கள் மீண்டும் பாஜகவுக்கு வர ராம சீனிவாசன் அழைப்பு",
+      "source_id": "hindu_tamil"
     }
   }
 }

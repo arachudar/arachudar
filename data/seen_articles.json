@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T15:42:13.013828+00:00",
-  "count": 1030,
+  "last_updated": "2026-12-21T22:47:45.732575+00:00",
+  "count": 1031,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6181,6 +6181,12 @@
       "timestamp": "2026-12-21T15:42:13.013805+00:00",
       "url": "https://www.dailythanthi.com/sports/cricket/india-sri-lanka-first-t20-match-preview",
       "title": "முதல் டி20: இந்தியா - இலங்கை நாளை மோதல்",
+      "source_id": "daily_thanthi"
+    },
+    "6a324e91a77268dfce7b431457995288674874fc3383da13c9552e6fca82735a": {
+      "timestamp": "2026-12-21T22:47:45.732552+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/a-ferocious-storm-an-entire-city-wiped-out-the-tragedy-of-dhanushkodi-remains-unhealed-even-after-62-years",
+      "title": "ஒரு கோரப்புயல்... ஒட்டுமொத்த நகரமும் அழிந்தது! 62 ஆண்டுகளாக ஆறாத தனுஷ்கோடி சோகம்",
       "source_id": "daily_thanthi"
     }
   }

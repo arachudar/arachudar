@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T21:05:14.921139+00:00",
-  "count": 1027,
+  "last_updated": "2026-12-21T00:30:48.685919+00:00",
+  "count": 1028,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6163,6 +6163,12 @@
       "timestamp": "2026-12-20T21:05:14.921112+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/chennai-port-sets-a-new-record-by-handling-413-million-tonnes-of-cargo-in-8-months",
       "title": "8 மாதங்களில் 4.13 கோடி டன் சரக்குகளை கையாண்டு சென்னை துறைமுகம் புதிய சாதனை!",
+      "source_id": "daily_thanthi"
+    },
+    "8cfaf8b045b7f23eb321fb852f30bd1f947d3164bc7096f050b221daaacb607e": {
+      "timestamp": "2026-12-21T00:30:48.685842+00:00",
+      "url": "https://www.dailythanthi.com/astrology/today-rasi-palan/daily-horoscope-december-21-2026",
+      "title": "உழைப்புக்கான பலனை உணரத் தொடங்கும் நாள்... இன்றைய ராசிபலன் டிசம்பர் 21, 2026",
       "source_id": "daily_thanthi"
     }
   }

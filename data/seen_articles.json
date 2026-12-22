@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T10:51:16.001343+00:00",
-  "count": 1033,
+  "last_updated": "2026-12-22T17:53:26.111732+00:00",
+  "count": 1034,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6200,6 +6200,12 @@
       "url": "https://www.dailythanthi.com/cinema/cinemanews/devi-sri-prasads-yellamma-film-first-single-out",
       "title": "தேவி ஸ்ரீ பிரசாத் நடிக்கும்  “எல்லம்மா” படத்தின் பர்ஸ்ட் சிங்கிள் வெளியீடு",
       "source_id": "daily_thanthi"
+    },
+    "27c62f5bcab599db35877fb861835e56168f4ad46aa2106c5d48e1469907ffbf": {
+      "timestamp": "2026-12-22T17:53:26.111710+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mNHVjTzlIc1VoRmJnSDhTZFZQbWUxbHpZVFU1RzFHdnBGY0htajl4S1ZNVEwwTllTOVlWMmRRa2RrdnhISVJOR0dJS3JabldDbHRaM0doWUhDMWlOUkJJ?oc=5",
+      "title": "முன்னோட்டம்: அண்மைச் செய்திகள் - Quick News & Shorts by Tamil Murasu - Tamil Murasu",
+      "source_id": "google_news_tamil"
     }
   }
 }

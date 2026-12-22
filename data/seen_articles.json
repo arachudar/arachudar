@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T17:53:26.111732+00:00",
-  "count": 1034,
+  "last_updated": "2026-12-22T22:45:54.041294+00:00",
+  "count": 1035,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6206,6 +6206,12 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mNHVjTzlIc1VoRmJnSDhTZFZQbWUxbHpZVFU1RzFHdnBGY0htajl4S1ZNVEwwTllTOVlWMmRRa2RrdnhISVJOR0dJS3JabldDbHRaM0doWUhDMWlOUkJJ?oc=5",
       "title": "முன்னோட்டம்: அண்மைச் செய்திகள் - Quick News & Shorts by Tamil Murasu - Tamil Murasu",
       "source_id": "google_news_tamil"
+    },
+    "5d7edc977be8a279f588fe0736954268a18d67c34ad1381a85ab18ce957f9416": {
+      "timestamp": "2026-12-22T22:45:54.041271+00:00",
+      "url": "https://www.bbc.com/tamil/articles/cq800rpnex0yo?at_medium=RSS&at_campaign=rss",
+      "title": "குடிநீர், மின் இணைப்பு துண்டிப்பு: வீடுகளை காலி செய்யுமாறு மக்களுக்கு நெருக்கடி - கொளத்தூரில் என்ன நடக்கிறது?",
+      "source_id": "bbc_tamil"
     }
   }
 }

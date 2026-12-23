@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T17:29:51.589942+00:00",
-  "count": 1038,
+  "last_updated": "2026-12-23T22:12:26.125531+00:00",
+  "count": 1039,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6230,6 +6230,12 @@
       "url": "https://www.dailythanthi.com/news/tamilnadu/christmas-festival-security-8000-police-personnel-deployed-in-chennai",
       "title": "கிறிஸ்துமஸ் பண்டிகை பாதுகாப்பு: சென்னையில் 8,000 போலீசார்  பாதுகாப்பு",
       "source_id": "daily_thanthi"
+    },
+    "bd8c5c2b21d2ad213647ea3e5d9023ea0ed7b83856a9b4f4a68e22a5c829519a": {
+      "timestamp": "2026-12-23T22:12:26.125506+00:00",
+      "url": "https://tamil.asianetnews.com/gallery/sports-cricket/top-five-record-breaking-signings-in-ipl-auction-history-b78e272",
+      "title": "IPL Auction: IPL ஏலத்தில் பணமழை.. வரலாற்றிலேயே அதிக விலைக்கு விற்கப்பட்ட டாப் 5 வீரர்கள்!",
+      "source_id": "asianet_tamil"
     }
   }
 }

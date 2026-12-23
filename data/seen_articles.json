@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T03:06:21.835140+00:00",
-  "count": 1036,
+  "last_updated": "2026-12-23T10:21:07.878964+00:00",
+  "count": 1037,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6218,6 +6218,12 @@
       "url": "https://www.vikatan.com/government-and-politics/kanyakumari-christmas-tree-placed-at-collectors-office-has-been-removed",
       "title": "கன்னியாகுமரி: பாஜக தொடர் போராட்டம்; ஆட்சியர் அலுவலகத்தில் வைக்கப்பட்ட கிறிஸ்துமஸ் மரம் அகற்றம்",
       "source_id": "vikatan"
+    },
+    "0a600370fdca3a7f756e8f3976ed662f89b98813b907833add1feadb0a424359": {
+      "timestamp": "2026-12-23T10:21:07.878936+00:00",
+      "url": "https://www.dailythanthi.com/news/sirappukatturaigal/2027-budget-income-tax-relief-expectations",
+      "title": "2027 பட்ஜெட்டில் வருமான வரிச் சலுகை கிடைக்குமா? மக்களின் முக்கிய எதிர்பார்ப்புகள்",
+      "source_id": "daily_thanthi"
     }
   }
 }

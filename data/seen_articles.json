@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T10:21:07.878964+00:00",
-  "count": 1037,
+  "last_updated": "2026-12-23T17:29:51.589942+00:00",
+  "count": 1038,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6223,6 +6223,12 @@
       "timestamp": "2026-12-23T10:21:07.878936+00:00",
       "url": "https://www.dailythanthi.com/news/sirappukatturaigal/2027-budget-income-tax-relief-expectations",
       "title": "2027 பட்ஜெட்டில் வருமான வரிச் சலுகை கிடைக்குமா? மக்களின் முக்கிய எதிர்பார்ப்புகள்",
+      "source_id": "daily_thanthi"
+    },
+    "58d0e023671b1448a706e226f521cc7f8583299788c98df1aed06a6b1051deeb": {
+      "timestamp": "2026-12-23T17:29:51.589925+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/christmas-festival-security-8000-police-personnel-deployed-in-chennai",
+      "title": "கிறிஸ்துமஸ் பண்டிகை பாதுகாப்பு: சென்னையில் 8,000 போலீசார்  பாதுகாப்பு",
       "source_id": "daily_thanthi"
     }
   }

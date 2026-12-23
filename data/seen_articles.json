@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T22:45:54.041294+00:00",
-  "count": 1035,
+  "last_updated": "2026-12-23T03:06:21.835140+00:00",
+  "count": 1036,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6212,6 +6212,12 @@
       "url": "https://www.bbc.com/tamil/articles/cq800rpnex0yo?at_medium=RSS&at_campaign=rss",
       "title": "குடிநீர், மின் இணைப்பு துண்டிப்பு: வீடுகளை காலி செய்யுமாறு மக்களுக்கு நெருக்கடி - கொளத்தூரில் என்ன நடக்கிறது?",
       "source_id": "bbc_tamil"
+    },
+    "2a68dcfc3c816c4bcba35877593930cf777d5c56c77398ff1511225617ec1161": {
+      "timestamp": "2026-12-23T03:06:21.835112+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/kanyakumari-christmas-tree-placed-at-collectors-office-has-been-removed",
+      "title": "கன்னியாகுமரி: பாஜக தொடர் போராட்டம்; ஆட்சியர் அலுவலகத்தில் வைக்கப்பட்ட கிறிஸ்துமஸ் மரம் அகற்றம்",
+      "source_id": "vikatan"
     }
   }
 }

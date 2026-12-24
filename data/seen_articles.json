@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T17:02:34.393023+00:00",
-  "count": 1042,
+  "last_updated": "2026-12-24T21:57:46.217623+00:00",
+  "count": 1043,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6253,6 +6253,12 @@
       "timestamp": "2026-12-24T17:02:34.393001+00:00",
       "url": "https://www.dailythanthi.com/news/sirappukatturaigal/tamil-nadu-2026-welfare-schemes-announcements",
       "title": "ப்ளாஷ்பேக் 2026: தமிழகத்தில் அறிமுகமான மக்கள் நலன் சார்ந்த முக்கிய திட்டங்களும், அறிவிப்புகளும்... ஒரு பார்வை",
+      "source_id": "daily_thanthi"
+    },
+    "c06657944d468ce89414591eaf084f97527e646b22b130eb783e54eb1992bd9c": {
+      "timestamp": "2026-12-24T21:57:46.217603+00:00",
+      "url": "https://www.dailythanthi.com/news/india/to-avoid-overcrowding-spot-booking-at-sabarimala-is-suspended-starting-todaywhat-are-the-alternative-arrangements",
+      "title": "கூட்ட நெரிசலை தவிர்க்க.. சபரிமலையில் 'ஸ்பாட் புக்கிங்' இன்று முதல் நிறுத்தம்: மாற்று ஏற்பாடு என்ன?",
       "source_id": "daily_thanthi"
     }
   }

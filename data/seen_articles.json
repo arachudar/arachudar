@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T22:12:26.125531+00:00",
-  "count": 1039,
+  "last_updated": "2026-12-24T02:45:40.023275+00:00",
+  "count": 1040,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6236,6 +6236,12 @@
       "url": "https://tamil.asianetnews.com/gallery/sports-cricket/top-five-record-breaking-signings-in-ipl-auction-history-b78e272",
       "title": "IPL Auction: IPL ஏலத்தில் பணமழை.. வரலாற்றிலேயே அதிக விலைக்கு விற்கப்பட்ட டாப் 5 வீரர்கள்!",
       "source_id": "asianet_tamil"
+    },
+    "017e5e528823fd74c07c652769e759e7a365fa2d7004501623ef709f68156c3e": {
+      "timestamp": "2026-12-24T02:45:40.023261+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/the-final-trailer-for-the-film-jumanji-open-world-has-been-released",
+      "title": "‘ஜுமாஞ்சி: ஓபன் வேர்ல்டு’ திரைப்படத்தின் கடைசி டிரெய்லர் வெளியானது",
+      "source_id": "daily_thanthi"
     }
   }
 }

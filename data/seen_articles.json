@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T02:45:40.023275+00:00",
-  "count": 1040,
+  "last_updated": "2026-12-24T09:50:34.588408+00:00",
+  "count": 1041,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6241,6 +6241,12 @@
       "timestamp": "2026-12-24T02:45:40.023261+00:00",
       "url": "https://www.dailythanthi.com/cinema/cinemanews/the-final-trailer-for-the-film-jumanji-open-world-has-been-released",
       "title": "‘ஜுமாஞ்சி: ஓபன் வேர்ல்டு’ திரைப்படத்தின் கடைசி டிரெய்லர் வெளியானது",
+      "source_id": "daily_thanthi"
+    },
+    "4c70fe7582eb83ac8f4d76619ac2b78d83977922328d95e4e471a0f242970738": {
+      "timestamp": "2026-12-24T09:50:34.588386+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/new-rules-for-the-sport-of-silambam-feedback-can-be-submitted-by-dec-31",
+      "title": "சிலம்பம் விளையாட்டுக்கு புதிய விதிமுறைகள்: டிச.31-க்குள் கருத்து தெரிவிக்கலாம்",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T09:50:34.588408+00:00",
-  "count": 1041,
+  "last_updated": "2026-12-24T17:02:34.393023+00:00",
+  "count": 1042,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6247,6 +6247,12 @@
       "timestamp": "2026-12-24T09:50:34.588386+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/new-rules-for-the-sport-of-silambam-feedback-can-be-submitted-by-dec-31",
       "title": "சிலம்பம் விளையாட்டுக்கு புதிய விதிமுறைகள்: டிச.31-க்குள் கருத்து தெரிவிக்கலாம்",
+      "source_id": "daily_thanthi"
+    },
+    "5f863cc7f749e437e4828327a6b7058f95a89b667ab5ac72445cd07640fa65fd": {
+      "timestamp": "2026-12-24T17:02:34.393001+00:00",
+      "url": "https://www.dailythanthi.com/news/sirappukatturaigal/tamil-nadu-2026-welfare-schemes-announcements",
+      "title": "ப்ளாஷ்பேக் 2026: தமிழகத்தில் அறிமுகமான மக்கள் நலன் சார்ந்த முக்கிய திட்டங்களும், அறிவிப்புகளும்... ஒரு பார்வை",
       "source_id": "daily_thanthi"
     }
   }

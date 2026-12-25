@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T02:10:29.755969+00:00",
-  "count": 1044,
+  "last_updated": "2026-12-25T09:10:54.658286+00:00",
+  "count": 1045,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6266,6 +6266,12 @@
       "url": "https://www.dailythanthi.com/sports/cricket/big-bash-league-melbourne-renegades-defeat-hobart-hurricanes",
       "title": "பிக் பாஷ் லீக்: ஹோபர்ட்டை வீழ்த்தி மெல்போர்ன் அபார வெற்றி",
       "source_id": "daily_thanthi"
+    },
+    "8dfa2a9d0433ec1dadbc60177dcb15ac577fac35fc8ad36cd64c78c63821000f": {
+      "timestamp": "2026-12-25T09:10:54.658264+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/judiciary/delhi-judge-pours-out-his-anguish-on-his-final-day",
+      "title": "\"கொலீஜியம் செய்த அவமதிப்பால் தற்கொலைக்கு முயன்றேன்\" - ஓய்வுபெறும் நாளில் டெல்லி நீதிபதி வேதனை",
+      "source_id": "vikatan"
     }
   }
 }

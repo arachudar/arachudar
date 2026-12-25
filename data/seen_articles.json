@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T16:43:07.757462+00:00",
-  "count": 1046,
+  "last_updated": "2026-12-25T21:40:08.878864+00:00",
+  "count": 1047,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6278,6 +6278,12 @@
       "url": "https://www.bbc.com/tamil/articles/cq077g95vmdjo?at_medium=RSS&at_campaign=rss",
       "title": "கோவை பெண் ஐ.டி. ஊழியர் கொலை வழக்கில் சந்தேக நபர் கோவாவில் கைது - இன்னும் விடை தெரியாத கேள்விகள்",
       "source_id": "bbc_tamil"
+    },
+    "6fdd233bc2b772a6615cbe71c4f5b834ec04d46fccb1e5f7e012cfad97b4d483": {
+      "timestamp": "2026-12-25T21:40:08.878839+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/water-released-from-poondi-reservoir-to-chembarambakkam-stock-sufficient-for-only-5-days",
+      "title": "பூண்டி ஏரியில் இருந்து செம்பரம்பாக்கத்துக்கு தண்ணீர் திறப்பு: 5 நாட்களுக்கு மட்டுமே இருப்பு",
+      "source_id": "daily_thanthi"
     }
   }
 }

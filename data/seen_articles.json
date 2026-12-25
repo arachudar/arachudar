@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T21:57:46.217623+00:00",
-  "count": 1043,
+  "last_updated": "2026-12-25T02:10:29.755969+00:00",
+  "count": 1044,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6259,6 +6259,12 @@
       "timestamp": "2026-12-24T21:57:46.217603+00:00",
       "url": "https://www.dailythanthi.com/news/india/to-avoid-overcrowding-spot-booking-at-sabarimala-is-suspended-starting-todaywhat-are-the-alternative-arrangements",
       "title": "கூட்ட நெரிசலை தவிர்க்க.. சபரிமலையில் 'ஸ்பாட் புக்கிங்' இன்று முதல் நிறுத்தம்: மாற்று ஏற்பாடு என்ன?",
+      "source_id": "daily_thanthi"
+    },
+    "841010fa68a901a1352e3c356dcf6a2fb09975e9245a21f2757070908f198ed7": {
+      "timestamp": "2026-12-25T02:10:29.755945+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/big-bash-league-melbourne-renegades-defeat-hobart-hurricanes",
+      "title": "பிக் பாஷ் லீக்: ஹோபர்ட்டை வீழ்த்தி மெல்போர்ன் அபார வெற்றி",
       "source_id": "daily_thanthi"
     }
   }

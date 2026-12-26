@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T19:20:25.536295+00:00",
-  "count": 1051,
+  "last_updated": "2026-12-26T22:54:22.641419+00:00",
+  "count": 1052,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6308,6 +6308,12 @@
       "url": "https://tamil.asianetnews.com/gallery/cinema/madhampatty-rangaraj-joy-crizildaa-reunite-with-son-raga-0bdm51u",
       "title": "மகனால் மீண்டும் ஒன்று சேர்ந்த மாதம்பட்டி ரங்கராஜ் - ஜாய் கிரிஸில்டா; வைரலாகும் குடும்பப் புகைப்படம்!",
       "source_id": "asianet_tamil"
+    },
+    "d6268e74c6d836af0c7e95d732352129d527ba5775d17205985c6d22dbc5925d": {
+      "timestamp": "2026-12-26T22:54:22.641398+00:00",
+      "url": "https://www.hindutamil.in/news/tamilnadu/will-sabarimala-temple-open-for-additional-days",
+      "title": "சபரிமலை கோயிலில் கூடுதல் நாட்கள் நடை திறக்கப்படுமா? - தேவபிரசன்னம் கேட்டு முடிவு செய்வதாக அமைச்சர் தகவல்",
+      "source_id": "hindu_tamil"
     }
   }
 }

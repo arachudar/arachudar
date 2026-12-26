@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T01:51:03.460682+00:00",
-  "count": 1048,
+  "last_updated": "2026-12-26T08:08:01.756747+00:00",
+  "count": 1049,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6289,6 +6289,12 @@
       "timestamp": "2026-12-26T01:51:03.460662+00:00",
       "url": "https://www.dailythanthi.com/ampstories/photo-story/priya-varrier-latest-clicks-5",
       "title": "நடிகை பிரியா வாரியரின் லேட்டஸ்ட் கிளிக்ஸ்..!",
+      "source_id": "daily_thanthi"
+    },
+    "065e161d6645a4373fa8f13e34a45d7c2899ca48c79932e469b645d85ac46b5e": {
+      "timestamp": "2026-12-26T08:08:01.756725+00:00",
+      "url": "https://www.dailythanthi.com/cinema/cinemanews/dhanush-political-entry-jeeva-comments",
+      "title": "தனுஷ் அரசியலுக்கு வருவது நல்ல விஷயம் தான்... எங்களுக்கு நிறைய பட வாய்ப்புகள் வரும் - நடிகர் ஜீவா",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T22:54:22.641419+00:00",
-  "count": 1052,
+  "last_updated": "2026-12-27T02:15:54.400792+00:00",
+  "count": 1053,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6314,6 +6314,12 @@
       "url": "https://www.hindutamil.in/news/tamilnadu/will-sabarimala-temple-open-for-additional-days",
       "title": "சபரிமலை கோயிலில் கூடுதல் நாட்கள் நடை திறக்கப்படுமா? - தேவபிரசன்னம் கேட்டு முடிவு செய்வதாக அமைச்சர் தகவல்",
       "source_id": "hindu_tamil"
+    },
+    "87bf4facbecc65448bca214c6c747888795496e6e34701fd206e2561ac0f7ba7": {
+      "timestamp": "2026-12-27T02:15:54.400772+00:00",
+      "url": "https://www.maalaimalar.com/astrology/today-rasipalan-27122026-in-tamil",
+      "title": "Today Rasipalan | இன்றைய ராசிபலன் 27.12.2026: இவர்களுக்கு வருமானம் திருப்தி தரும்",
+      "source_id": "maalai_malar"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T02:15:54.400792+00:00",
-  "count": 1053,
+  "last_updated": "2026-12-27T08:59:55.122267+00:00",
+  "count": 1054,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6320,6 +6320,12 @@
       "url": "https://www.maalaimalar.com/astrology/today-rasipalan-27122026-in-tamil",
       "title": "Today Rasipalan | இன்றைய ராசிபலன் 27.12.2026: இவர்களுக்கு வருமானம் திருப்தி தரும்",
       "source_id": "maalai_malar"
+    },
+    "38faf32fa7d88113789910caaee3998c826bfc6448e56e795774b04d00344e7a": {
+      "timestamp": "2026-12-27T08:59:55.122232+00:00",
+      "url": "https://www.dailythanthi.com/sports/cricket/my-familys-safety-comes-first-furious-virat-kohli-calls-out-fans-for-banging-on-car-windows",
+      "title": "“குடும்பத்தின் பாதுகாப்புதான் எனக்கு முக்கியம்” - ரசிகர்களின் செயலால் கோபமடைந்த விராட் கோலி",
+      "source_id": "daily_thanthi"
     }
   }
 }

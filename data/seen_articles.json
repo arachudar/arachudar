@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T00:05:32.500715+00:00",
-  "count": 1057,
+  "last_updated": "2026-12-28T06:53:57.288365+00:00",
+  "count": 1058,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6344,6 +6344,12 @@
       "url": "https://www.bbc.com/tamil/articles/ckjww4ve8ep2o?at_medium=RSS&at_campaign=rss",
       "title": "ஷேக் ஹசீனா தாயகம் திரும்புவாரா? இந்தியாவை எச்சரித்த வங்கதேச தலைவர் - இருநாட்டு எல்லையில் என்ன நடக்கிறது?",
       "source_id": "bbc_tamil"
+    },
+    "ea49679d5f5d088014f3b53207e27753edb0c8d46a835a04a62f7d91e370afd4": {
+      "timestamp": "2026-12-28T06:53:57.288340+00:00",
+      "url": "https://www.vikatan.com/government-and-politics/that-was-not-an-aiadmk-general-council-meeting-it-was-a-meeting-of-eps-supporters-cv-shanmugams-interview",
+      "title": "\"திமுக எதிர்ப்பை என்று உடைத்தீர்களோ அன்றே அழிவு தொடங்கிவிட்டது\" - சி.வி. சண்முகம் பேட்டி",
+      "source_id": "vikatan"
     }
   }
 }

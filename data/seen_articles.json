@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T06:53:57.288365+00:00",
-  "count": 1058,
+  "last_updated": "2026-12-28T17:31:26.176800+00:00",
+  "count": 1059,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6350,6 +6350,12 @@
       "url": "https://www.vikatan.com/government-and-politics/that-was-not-an-aiadmk-general-council-meeting-it-was-a-meeting-of-eps-supporters-cv-shanmugams-interview",
       "title": "\"திமுக எதிர்ப்பை என்று உடைத்தீர்களோ அன்றே அழிவு தொடங்கிவிட்டது\" - சி.வி. சண்முகம் பேட்டி",
       "source_id": "vikatan"
+    },
+    "08e89163a2f66349e4670be1cd40b0556cf9b074f6164555cf017942669364d2": {
+      "timestamp": "2026-12-28T17:31:26.176750+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/no-flags-were-hoisted-no-banners-were-put-up-a-form-of-governance-never-before-seen-in-the-history-of-tamil-nadu-isakki-subbaiah",
+      "title": "கொடியும் கட்டவில்லை, பேனரும் வைக்கவில்லை; தமிழக வரலாற்றில் இதுவரை பார்த்திராத ஆட்சி - இசக்கி சுப்பையா",
+      "source_id": "daily_thanthi"
     }
   }
 }

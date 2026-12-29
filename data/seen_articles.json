@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T17:31:26.176800+00:00",
-  "count": 1059,
+  "last_updated": "2026-12-29T01:18:11.794066+00:00",
+  "count": 1060,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6355,6 +6355,12 @@
       "timestamp": "2026-12-28T17:31:26.176750+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/no-flags-were-hoisted-no-banners-were-put-up-a-form-of-governance-never-before-seen-in-the-history-of-tamil-nadu-isakki-subbaiah",
       "title": "கொடியும் கட்டவில்லை, பேனரும் வைக்கவில்லை; தமிழக வரலாற்றில் இதுவரை பார்த்திராத ஆட்சி - இசக்கி சுப்பையா",
+      "source_id": "daily_thanthi"
+    },
+    "d35db0f6e3d5356f7fa2255619dcd11c7381641b4dc3e85c0ef0ae511aebe0c2": {
+      "timestamp": "2026-12-29T01:18:11.794053+00:00",
+      "url": "https://www.dailythanthi.com/sports/othersports/world-rapid-chess-tamil-nadu-player-pranav-champion",
+      "title": "உலக ரேபிட் செஸ்: தமிழக வீரர் பிரணவ் 'சாம்பியன்'",
       "source_id": "daily_thanthi"
     }
   }

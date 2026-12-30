@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T18:02:11.877489+00:00",
-  "count": 1066,
+  "last_updated": "2026-12-30T23:29:15.231082+00:00",
+  "count": 1067,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6397,6 +6397,12 @@
       "timestamp": "2026-12-30T18:02:11.877465+00:00",
       "url": "https://www.dailythanthi.com/news/tamilnadu/the-municipal-administration-department-previously-held-by-chief-minister-vijay-has-been-allocated-to-adhav-arjuna",
       "title": "முதல்-அமைச்சர் விஜய் வசம் இருந்த நகராட்சி நிர்வாகத்துறை ஆதவ் அர்ஜுனாவுக்கு ஒதுக்கீடு",
+      "source_id": "daily_thanthi"
+    },
+    "7fa68892045840f5b4ddca496626fef474671b1aad98eb44338bc44b8519dfe9": {
+      "timestamp": "2026-12-30T23:29:15.231061+00:00",
+      "url": "https://www.dailythanthi.com/news/india/selection-of-the-first-female-driver-for-the-mumbai-ahmedabad-bullet-train-set-to-launch-on-independence-day",
+      "title": "சுதந்திர தினத்தன்று தொடங்க இருக்கும் மும்பை-ஆமதாபாத் புல்லட் ரெயிலின் முதல் பெண் டிரைவர் தேர்வு",
       "source_id": "daily_thanthi"
     }
   }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T10:30:56.911212+00:00",
-  "count": 1065,
+  "last_updated": "2026-12-30T18:02:11.877489+00:00",
+  "count": 1066,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6392,6 +6392,12 @@
       "url": "https://www.hindutamil.in/news/tamilnadu/how-were-34-mps-elected-unopposed-arun-nehrus-question-to-manickam-tagore",
       "title": "“34 அமைப்புகளுக்கு காங். எம்பிக்கள் தேர்வானது எப்படி?” - மாணிக்கம் தாகூருக்கு அருண் நேரு கேள்வி",
       "source_id": "hindu_tamil"
+    },
+    "142cbdd73298e38a1011f9f97d55b28485bc6205a325bc740c1f924803688f4b": {
+      "timestamp": "2026-12-30T18:02:11.877465+00:00",
+      "url": "https://www.dailythanthi.com/news/tamilnadu/the-municipal-administration-department-previously-held-by-chief-minister-vijay-has-been-allocated-to-adhav-arjuna",
+      "title": "முதல்-அமைச்சர் விஜய் வசம் இருந்த நகராட்சி நிர்வாகத்துறை ஆதவ் அர்ஜுனாவுக்கு ஒதுக்கீடு",
+      "source_id": "daily_thanthi"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T22:37:14.080714+00:00",
-  "count": 1063,
+  "last_updated": "2026-12-30T03:02:31.333105+00:00",
+  "count": 1064,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6379,6 +6379,12 @@
       "timestamp": "2026-12-29T22:37:14.080694+00:00",
       "url": "https://www.dailythanthi.com/news/india/popular-female-youtuber-arrested-in-cannabis-smuggling-case",
       "title": "கஞ்சா கடத்திய வழக்கில் பிரபல பெண் யூடியூபர் கைது",
+      "source_id": "daily_thanthi"
+    },
+    "cc7417bddf7d63f89c452994aa41c7f7a8292b94579ee407779d00e020a48b86": {
+      "timestamp": "2026-12-30T03:02:31.333087+00:00",
+      "url": "https://www.dailythanthi.com/business/car-prices-set-to-see-a-sharp-hike-from-the-new-year-a-shock-for-auto-enthusiasts",
+      "title": "புத்தாண்டு முதல் அதிரடியாக  உயரப்போகும் கார்கள் விலை: வாகன பிரியர்களுக்கு அதிர்ச்சி",
       "source_id": "daily_thanthi"
     }
   }

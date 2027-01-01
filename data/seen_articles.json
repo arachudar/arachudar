@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T19:30:45.452575+00:00",
-  "count": 1070,
+  "last_updated": "2027-01-01T00:58:30.436147+00:00",
+  "count": 1071,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6421,6 +6421,12 @@
       "timestamp": "2026-12-31T19:30:45.452548+00:00",
       "url": "https://www.dailythanthi.com/news/india/joy-hope-anticipation-2027-has-arrived-people-welcome-the-new-year-with-enthusiasm",
       "title": "மகிழ்ச்சி, நம்பிக்கை, எதிர்பார்ப்பு... பிறந்தது 2027 - புத்தாண்டை உற்சாகமாக வரவேற்ற மக்கள்",
+      "source_id": "daily_thanthi"
+    },
+    "fe0331be0c11bc4a5ba67d5f0ff6418709a3e94f7ecaf34961e139d375371b75": {
+      "timestamp": "2027-01-01T00:58:30.436127+00:00",
+      "url": "https://www.dailythanthi.com/others/thalayangam/lets-bid-farewell-to-2026-lets-welcome-2027",
+      "title": "விடை கொடுப்போம் 2026; வரவேற்போம் 2027!",
       "source_id": "daily_thanthi"
     }
   }

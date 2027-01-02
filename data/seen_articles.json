@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T22:24:17.466109+00:00",
-  "count": 1074,
+  "last_updated": "2027-01-02T02:57:51.617043+00:00",
+  "count": 1075,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6445,6 +6445,12 @@
       "timestamp": "2027-01-01T22:24:17.466094+00:00",
       "url": "https://www.dailythanthi.com/news/world/120-houthis-killed-in-a-military-offensive-in-yemen",
       "title": "ஏமனில் ராணுவம் நடத்திய அதிரடி தாக்குதலில் 120 ஹவுதிகள் உயிரிழப்பு",
+      "source_id": "daily_thanthi"
+    },
+    "a875dc8bb4c7b3163dc7d19474d7a37bdc78d24df13422c432920b552a0a30e5": {
+      "timestamp": "2027-01-02T02:57:51.617030+00:00",
+      "url": "https://www.dailythanthi.com/news/world/if-a-retaliatory-attack-is-launched-irans-energy-infrastructure-will-be-completely-destroyed-trumps-warning",
+      "title": "பதிலடி தாக்குதல் நடத்தினால் ஈரானின் எரிசக்தி கட்டமைப்புகள் முற்றிலும் அழிக்கப்படும்: டிரம்ப்  எச்சரிக்கை",
       "source_id": "daily_thanthi"
     }
   }

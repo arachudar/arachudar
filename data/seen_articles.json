@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2027-01-02T02:57:51.617043+00:00",
-  "count": 1075,
+  "last_updated": "2027-01-02T09:54:35.265748+00:00",
+  "count": 1076,
   "hashes": {
     "bd085f467a1a31a8da04636537a2f50ace627c24ce7435f2f0f6e21c08dbeb61": {
       "timestamp": "2026-11-11T00:20:27.894289+00:00",
@@ -6451,6 +6451,12 @@
       "timestamp": "2027-01-02T02:57:51.617030+00:00",
       "url": "https://www.dailythanthi.com/news/world/if-a-retaliatory-attack-is-launched-irans-energy-infrastructure-will-be-completely-destroyed-trumps-warning",
       "title": "பதிலடி தாக்குதல் நடத்தினால் ஈரானின் எரிசக்தி கட்டமைப்புகள் முற்றிலும் அழிக்கப்படும்: டிரம்ப்  எச்சரிக்கை",
+      "source_id": "daily_thanthi"
+    },
+    "a368f41ed4b0c606564f9c120c3fa3f0fbdd7aec7aad6e6a73eb2e84ec0aa7fe": {
+      "timestamp": "2027-01-02T09:54:35.265724+00:00",
+      "url": "https://www.dailythanthi.com/news/world/drone-attacks-on-us-diplomatic-missions-in-saudi-arabia-and-iraq-iran-retaliates",
+      "title": "சவுதி, ஈராக்கில் உள்ள அமெரிக்க தூதரகங்கள் மீது டிரோன் தாக்குதல்:  ஈரான் பதிலடி",
       "source_id": "daily_thanthi"
     }
   }
